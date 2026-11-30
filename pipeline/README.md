@@ -8,7 +8,7 @@ Instagram page: @the_section_cut. One construction detail a day, shown as a cut-
 | --- | --- |
 | `post-slide-1.jpg` ... | Carousel, 5 to 7 slides, 1080x1350 JPG. Slide 1 is the hook plus a "Hint:" line. One idea per slide. Last slide is a recap with "Save + follow". |
 | `story.jpg` | 1080x1920 JPG. A quiz or teaser that points to the post. Keep content between y=250 and y=1670. |
-| `reel.mp4` | 1080x1920, 30 fps, H.264 + AAC, 25 to 40 s, narrated. The opening title card is the cover. On-screen cards repeat the narration for sound-off viewing. Ends with "Follow for one detail a day / @the_section_cut". |
+| `reel.mp4` | 1080x1920, 30 fps, H.264 + AAC, 25 to 30 s, narrated. The hook lands in the first second. The opening title card is the cover. On-screen cards repeat the narration for sound-off viewing. Ends with "Follow for one detail a day / @the_section_cut". |
 | `captions.txt` | Captions for the post and the reel, 6 to 8 hashtags each. |
 
 `day01/` is the reference for look and quality. Match it.
@@ -37,3 +37,4 @@ Instagram page: @the_section_cut. One construction detail a day, shown as a cut-
 - No real people, no brand logos, no copyrighted characters or music.
 - Do not rename or delete files in past `dayNN/` folders: scheduled posts load their media from here.
 - Topics: see `TOPICS.md`. Move a topic to Done when its set is pushed.
+- Benchmarks: read `BENCHMARKS.md` before writing each day's hook and script, and apply its lessons. Refresh it on Mondays. Learn the format only; never copy another account's content.
