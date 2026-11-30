@@ -1,4 +1,5 @@
-// Renders Day assets. Usage: node render.mjs stills | frames 1.5,4,7 | reel
+// Renders Day assets. Usage: [DAY=day02] node render.mjs stills | frames 1.5,4,7 | reel
+// DAY picks out/<DAY>/ and src/scene-<DAY>.js (day01 uses src/scene.js). OUT_DIR and TMP_DIR override the folders.
 import { createRequire } from 'module';
 import fs from 'fs';
 import path from 'path';
@@ -7,15 +8,18 @@ const require = createRequire('/opt/npm-tools/node_modules/');
 const { chromium } = require('playwright');
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
-const OUT = path.join(ROOT, 'out/day01');
-const TMP = path.join(ROOT, 'tmp');
+const DAY = process.env.DAY || 'day01';
+const SCENE = process.env.SCENE || (DAY === 'day01' ? 'scene.js' : `scene-${DAY}.js`);
+const OUT = process.env.OUT_DIR || path.join(ROOT, 'out', DAY);
+const TMP = process.env.TMP_DIR || path.join(ROOT, 'tmp');
+fs.mkdirSync(OUT, { recursive: true }); fs.mkdirSync(TMP, { recursive: true });
 const logo = 'data:image/png;base64,' + fs.readFileSync(path.join(ROOT, 'assets/logo.png')).toString('base64');
 const mode = process.argv[2] || 'stills';
 
 const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox', '--font-render-hinting=none'] });
 async function open(w, h) {
   const page = await browser.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: 1 });
-  await page.goto('file://' + path.join(ROOT, 'src/page.html'));
+  await page.goto('file://' + path.join(ROOT, 'src/page.html') + '?scene=' + SCENE);
   await page.evaluate(l => { window.LOGO = l; }, logo);
   const tl = path.join(TMP, 'timeline.json');
   if (fs.existsSync(tl)) await page.evaluate(T => { window.REEL_T = T; window.REEL_LEN = T.len; }, JSON.parse(fs.readFileSync(tl, 'utf8')).T);
@@ -25,7 +29,8 @@ async function open(w, h) {
 
 if (mode === 'stills') {
   const p = await open(1080, 1350);
-  for (let n = 1; n <= 6; n++) { await p.evaluate(k => window.drawSlide(k), n); await p.screenshot({ path: path.join(OUT, `post-slide-${n}.jpg`), type: 'jpeg', quality: 93 }); }
+  const slides = await p.evaluate(() => window.SLIDES || 6);
+  for (let n = 1; n <= slides; n++) { await p.evaluate(k => window.drawSlide(k), n); await p.screenshot({ path: path.join(OUT, `post-slide-${n}.jpg`), type: 'jpeg', quality: 93 }); }
   await p.close();
   const s = await open(1080, 1920);
   await s.evaluate(() => window.drawStory()); await s.screenshot({ path: path.join(OUT, 'story.jpg'), type: 'jpeg', quality: 93 });

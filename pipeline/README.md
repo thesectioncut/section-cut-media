@@ -29,6 +29,25 @@ Instagram page: @the_section_cut. One construction detail a day, shown as a cut-
 - `timeline.py` sets the animation timing from the narration lengths and mixes the voice track.
 - Final mux: `ffmpeg -i reel.video.mp4 -i mix.wav -map 0:v -map 1:a -c:v copy -af "loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100" -c:a aac -b:a 160k -ac 2 -shortest -movflags +faststart reel.mp4`
 
+## Later days (Day 2 onward)
+
+Day 1's files stay as the reference. Each new day adds two files and reuses the same scripts:
+
+- `src/scene-dayNN.js`: a copy of the helpers and UI pieces with that day's illustration, slides, story and reel. It sets `window.SLIDES` (5 to 7).
+- `days/dayNN.json`: the narration segments (`hook`, `s1`, `s2`, ..., `out1`, `out2`) and, if needed, shorter pauses under `gaps` to keep the reel at 25 to 30 s.
+
+Commands, run from `pipeline/` (`OUT_DIR` and `TMP_DIR` are optional and keep render output out of the repo):
+
+```
+DAY=day02 node render.mjs stills
+python3 -I tts.py <kokoro-v1.0.onnx> <voices-v1.0.bin> <vo_dir> af_heart 1.0 days/day02.json
+python3 -I timeline.py <vo_dir> tmp/timeline.json tmp/mix.wav days/day02.json
+DAY=day02 node render.mjs frames 0,1.8,9,15     # check frames before the full render
+DAY=day02 node render.mjs reel                  # then the ffmpeg mux above
+```
+
+From Day 2 the reel closes with a real-life payoff line, then a save or send prompt with "Follow @the_section_cut" under it (see `BENCHMARKS.md`).
+
 ## Rules
 
 - Check every technical claim against a building code or another reputable source before drawing it.

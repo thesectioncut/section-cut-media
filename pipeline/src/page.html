@@ -9,6 +9,10 @@
 </head>
 <body>
 <svg id="stage" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"></svg>
-<script src="scene.js"></script>
+<script>
+  // ?scene=scene-day02.js picks the day's scene file; the default is the Day 1 reference.
+  var scene = new URLSearchParams(location.search).get('scene') || 'scene.js';
+  document.write('<script src="' + scene.replace(/[^\w.\-]/g, '') + '"><\/script>');
+</script>
 </body>
 </html>

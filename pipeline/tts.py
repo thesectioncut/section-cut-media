@@ -1,4 +1,6 @@
-"""Generate narration segments. Usage: python3 -I tts.py <model.onnx> <voices.bin> <outdir> [voice] [speed]"""
+"""Generate narration segments.
+Usage: python3 -I tts.py <model.onnx> <voices.bin> <outdir> [voice] [speed] [days/dayNN.json]
+Without a day file the Day 1 narration below is used."""
 import sys, json, os
 import numpy as np
 import soundfile as sf
@@ -18,6 +20,9 @@ SEGMENTS = [
     ("out1", "Four layers. One solid floor."),
     ("out2", "Follow The Section Cut, for one construction detail a day."),
 ]
+
+if len(sys.argv) > 6:
+    SEGMENTS = [tuple(x) for x in json.load(open(sys.argv[6]))["segments"]]
 
 k = Kokoro(model, voices)
 info = {}

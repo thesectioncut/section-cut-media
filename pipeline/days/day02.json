@@ -1,0 +1,49 @@
+{
+ "day": "day02",
+ "topic": "What's inside your wall?",
+ "segments": [
+  [
+   "hook",
+   "What's inside your wall? Hint: it's not just studs."
+  ],
+  [
+   "s1",
+   "First, drywall. The half-inch panel you see and paint."
+  ],
+  [
+   "s2",
+   "Behind it, studs about sixteen inches apart, with insulation between."
+  ],
+  [
+   "s3",
+   "Next, sheathing. Wood panels that brace the frame against wind."
+  ],
+  [
+   "s4",
+   "Then house wrap. It sheds rain, but lets the wall dry out."
+  ],
+  [
+   "s5",
+   "Last, siding. It takes the sun and the storms."
+  ],
+  [
+   "out1",
+   "Hanging something heavy? Find a stud."
+  ],
+  [
+   "out2",
+   "Save this, and send it to someone building a house."
+  ]
+ ],
+ "gaps": {
+  "lead": 0.25,
+  "hook_tail": 0.15,
+  "tear": 0.45,
+  "vo": 0.15,
+  "step": 0.3,
+  "fin": 0.25,
+  "out1": 0.5,
+  "out2": 0.25,
+  "tail": 0.7
+ }
+}
