@@ -1,0 +1,14 @@
+{
+ "day": "day03",
+ "topic": "Why is this pipe bent? (how a P-trap stops sewer gas)",
+ "segments": [
+  ["hook", "Why is the pipe under your sink bent? Hint: it's not a mistake."],
+  ["s1", "It's a P-trap. A U-shaped bend that holds water."],
+  ["s2", "That's the water seal. It stays in the bend, two to four inches deep."],
+  ["s3", "Sewer gas rises up the drain, but can't get past the water."],
+  ["s4", "A vent lets air in, so the drain can't suck the trap dry."],
+  ["out1", "Drain smells? The trap may be dry. Run the water."],
+  ["out2", "Save this, and send it to a new homeowner."]
+ ],
+ "gaps": {"lead": 0.25, "hook_tail": 0.15, "tear": 0.45, "vo": 0.15, "step": 0.3, "fin": 0.25, "out1": 0.5, "out2": 0.25, "tail": 0.7}
+}
