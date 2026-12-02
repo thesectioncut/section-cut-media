@@ -1,0 +1,29 @@
+THE SECTION CUT - DAY 4 CAPTIONS (two videos: morning and night)
+
+==============================
+MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file
+Topic: What's under your shingles? (why your roof has layers: deck, drip edge, underlayment, shingles, flashing)
+==============================
+Your shingles are not the only thing keeping the rain out.
+
+A roof goes on in layers: a wood deck, a metal drip edge, underlayment, shingles, and flashing where the roof meets a wall. Each one has the same job, keeping water moving down and off the house. Did you know there was a backup under your shingles?
+
+Missing a shingle? Fix it fast. The underlayment is only a backup.
+
+Typical detail. Specifics vary with soil, climate and local code.
+
+Save this and send it to someone getting a new roof. Follow @the_section_cut for a new construction detail every day.
+
+#construction #roofing #roof #shingles #howitsbuilt #buildingscience #homebuilding #sectioncut
+
+Cover frame: the opening title card ("What's under your shingles?"), about 2.2 seconds in.
+
+FACTS CHECKED, MORNING VIDEO (not for posting)
+- The deck: "Asphalt shingles shall be fastened to solidly sheathed decks": International Residential Code R905.2.1, read in the 2021 Seattle Residential Code (the IRC as adopted), Chapter 9. The sheathing is plywood or OSB: U.S. Department of Energy / PNNL Building America Solution Center, "Roof Deck Sheathing and Sealing for Sloped Roofs".
+- Drip edge: required at eaves and rake edges of shingle roofs, at least 1/4 inch below the sheathing and 2 inches back onto the deck, with the underlayment over it along the eaves: IRC R905.2.8.5 (2021 Seattle Residential Code). What it is for ("protects the top of the fascia and edge of the roof deck from water"): Building America Solution Center, "Roof Edge Protection".
+  The order at the edge varies: high-wind guidance (IBHS, quoted on the same Building America page) puts the drip edge over the underlayment, and some places require a drip edge only where the shingle maker does (South Carolina amendment to R905.2.8.5). The video shows the IRC order and says "typical".
+- Underlayment is required under asphalt shingles: IRC R905.2.3 and R905.1.1 (2021 Seattle Residential Code). It is the backup: a sealed deck is a "second line of defense" if the roof covering blows off, and lost shingles leave "the underlayment and the sheathing as the only protection against rainwater": Building America Solution Center, "Roof Deck Sheathing and Sealing for Sloped Roofs" and "Asphalt Shingle Roofs".
+- Shingles: for slopes of 2:12 or steeper (IRC R905.2.2); laid in courses from the eave up, each on top of the one below: Building America Solution Center, "Asphalt Shingle Roofs".
+- Flashing: required at wall and roof intersections (IRC R903.2.1). Against a sidewall it is continuous or step flashing that must "direct water away from the vertical sidewall onto the roof or into the gutter" (IRC R905.2.8.3). The pieces overlap like shingles and the siding comes down over them, stopping at least 1 inch above the roof: Building America Solution Center, "Step and Kick-Out Flashing at Roof-Wall Intersections".
+- "Fix it fast": with shingles gone, "exposed sheathing will eventually succumb to water damage": Building America Solution Center, "Asphalt Shingle Roofs".
+- The drawing is simplified: the layers are cut back in steps so each one shows, and the starter strip, ice barrier and kick-out flashing are left out.

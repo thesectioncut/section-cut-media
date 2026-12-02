@@ -1,0 +1,15 @@
+{
+ "day": "day04am",
+ "topic": "What's under your shingles? (why your roof has layers: deck, drip edge, underlayment, shingles, flashing)",
+ "segments": [
+  ["hook", "What's under your shingles? Hint: your roof has a backup."],
+  ["s1", "First, the deck. Wood panels nailed to the framing."],
+  ["s2", "At the edge, a metal drip edge keeps water off the wood."],
+  ["s3", "Then underlayment. A backup layer under the shingles."],
+  ["s4", "Next, shingles. Each row overlaps the last, so rain runs off."],
+  ["s5", "Where the roof meets a wall, flashing steers water away."],
+  ["out1", "Missing a shingle? Fix it fast. The underlayment is only a backup."],
+  ["out2", "Save this, and send it to someone getting a new roof."]
+ ],
+ "gaps": {"lead": 0.25, "hook_tail": 0.15, "tear": 0.4, "vo": 0.1, "step": 0.25, "fin": 0.25, "out1": 0.4, "out2": 0.25, "tail": 0.6}
+}
