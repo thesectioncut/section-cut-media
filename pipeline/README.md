@@ -1,17 +1,30 @@
 # The Section Cut: daily content pipeline
 
-Instagram page: @the_section_cut. One construction detail a day, shown as a cut-open ("section cut") drawing. English. The owner approves every piece before it is published.
+Instagram page: @the_section_cut. Construction details shown as cut-open ("section cut") drawings, explained in short narrated videos. English. The owner has approved automatic posting.
 
-## What a day's set contains (folder `dayNN/`)
+## Current format (from December 2, 2026): video only, two a day
+
+The owner asked for videos only. Do not make carousels, still images or quiz stories any more.
+
+Each day has two different videos on two different topics: one for the morning and one for the night. Each video goes out twice: as a reel that is also shared to the feed (on Instagram a video in the feed is a reel), and as a story using the same file.
+
+Folder `dayNN/`:
 
 | File | Spec |
 | --- | --- |
-| `post-slide-1.jpg` ... | Carousel, 5 to 7 slides, 1080x1350 JPG. Slide 1 is the hook plus a "Hint:" line. One idea per slide. Last slide is a recap with "Save + follow". |
-| `story.jpg` | 1080x1920 JPG. A quiz or teaser that points to the post. Keep content between y=250 and y=1670. |
-| `reel.mp4` | 1080x1920, 30 fps, H.264 + AAC, 25 to 30 s, narrated. The hook lands in the first second. The opening title card is the cover. On-screen cards repeat the narration for sound-off viewing. Ends with "Follow for one detail a day / @the_section_cut". |
-| `captions.txt` | Captions for the post and the reel, 6 to 8 hashtags each. |
+| `am-reel.mp4` | Morning video. 1080x1920, 30 fps, H.264 + AAC, 25 to 30 s, narrated. The hook lands in the first second. The opening title card is the cover. On-screen cards repeat the narration for sound-off viewing. Closes with a real-life payoff line, then a save or send prompt with "Follow @the_section_cut". |
+| `pm-reel.mp4` | Night video. Same spec, a different topic. |
+| `captions.txt` | One caption per video, 6 to 8 hashtags each. |
 
-`day01/` is the reference for look and quality. Match it.
+Each video is its own key for the scripts: `dayNNam` and `dayNNpm` (for example `src/scene-day04am.js`, `days/day04am.json`, `DAY=day04am node render.mjs reel`). The scene file needs only the reel; skip slides and story drawings.
+
+In `TOPICS.md`, record them as "Day N AM: ..." and "Day N PM: ...".
+
+## Earlier format (Days 1 to 3, no longer made)
+
+Days 1 to 3 also had a carousel (`post-slide-N.jpg`, 1080x1350) and a still quiz story (`story.jpg`). Their files stay in place.
+
+`day01/reel.mp4`, `day02/reel.mp4` and `day03/reel.mp4` are the reference for look and quality. Match them.
 
 ## Look
 
