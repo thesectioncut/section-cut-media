@@ -12,7 +12,7 @@
 3. What a GFCI outlet actually does
 4. How water gets to your faucet
 5. Why concrete needs rebar (compression vs. tension)
-6. How a window keeps water out (flashing and sill pan)
+6. How a tower crane builds itself taller (climbing frame, hydraulic jack, new mast sections)
 7. What makes a wall load-bearing?
 8. How attic ventilation works (soffit to ridge)
 9. What a French drain does
@@ -30,3 +30,6 @@
 21. How grading moves water away from a house
 22. How a septic system works
 23. What a vapor barrier does in a wall
+
+## Removed by the owner (do not add back)
+- How a window keeps water out (flashing and sill pan). Removed December 1, 2026: the owner wanted something more entertaining and complex in its place.
