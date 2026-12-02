@@ -27,3 +27,32 @@ FACTS CHECKED, MORNING VIDEO (not for posting)
 - Flashing: required at wall and roof intersections (IRC R903.2.1). Against a sidewall it is continuous or step flashing that must "direct water away from the vertical sidewall onto the roof or into the gutter" (IRC R905.2.8.3). The pieces overlap like shingles and the siding comes down over them, stopping at least 1 inch above the roof: Building America Solution Center, "Step and Kick-Out Flashing at Roof-Wall Intersections".
 - "Fix it fast": with shingles gone, "exposed sheathing will eventually succumb to water damage": Building America Solution Center, "Asphalt Shingle Roofs".
 - The drawing is simplified: the layers are cut back in steps so each one shows, and the starter strip, ice barrier and kick-out flashing are left out.
+
+==============================
+NIGHT VIDEO (pm-reel.mp4): reel, also posted as a story with the same file
+Topic: Why doesn't your house sink? (how a footing spreads the load)
+==============================
+A house is heavy. So why doesn't it sink?
+
+All that weight runs down the walls. A wall on its own is narrow, and it would press too hard on the soil. So the wall sits on a footing: a wider strip of concrete that spreads the load. Three times the width means one third of the pressure. Softer soil? The footing gets wider. Did you know your house had feet?
+
+Cracked walls or sloping floors? Get the foundation checked.
+
+Typical detail. Specifics vary with soil, climate and local code. The numbers in the video are an example, not a design.
+
+Save this and send it to someone building a house. Follow @the_section_cut for a new construction detail every day.
+
+#construction #foundation #footing #concrete #howitsbuilt #buildingscience #homebuilding #sectioncut
+
+Cover frame: the opening title card ("Why doesn't your house sink?"), about 2.2 seconds in.
+
+FACTS CHECKED, NIGHT VIDEO (not for posting)
+- Footings sit on "undisturbed natural soils or engineered fill" and are there "to transmit the resulting loads to the soil": International Residential Code R403.1, read in the 2015 IRC, Chapter 4 (ICC Digital Codes).
+- "The footing width shall be based on the load-bearing value of the soil": IRC R403.1.1 with Table R401.4.1 (2015 IRC). The smallest footing in Tables R403.1(1) to (3) is 12 inches wide and 6 inches thick.
+- What soil can carry, in pounds per square foot: clay 1,500, sand 2,000, sandy gravel 3,000 (IRC Table R401.4.1, 2015). The "soil limit" in the video starts at the clay value, 1,500.
+- A footing spreads "the weight of a house so it doesn't sink into the ground", and "some soils need bigger footings": InterNACHI, "Inspecting Footings: The Unsung Heroes Beneath a House (IRC R403)". Weaker soil usually needs a wider footing: The Home Depot, "Concrete Footing Size and Depth by Load and Soil" (August 31, 2026).
+- Cracked walls and uneven floors as signs of footing trouble: the same InterNACHI article.
+- The numbers are our own example arithmetic, not a design: 2,000 pounds on each foot of wall, divided by the width. 8-inch wall: 2,000 / (8/12) = 3,000 lb per sq ft. 24-inch footing: 2,000 / 2 = 1,000. 40-inch footing: 2,000 / (40/12) = 600. The lower limit for the "softer soil" (800) is only for the picture; the code table stops at 1,500 and sends weaker soils to a soils investigation (Table R401.4.1, footnote b).
+- Not said in the video, but drawn that way: exterior footings go at least 12 inches below undisturbed ground and below the frost line (IRC R403.1.4 and R403.1.4.1).
+- The two steel bars in the footing are common practice, not a rule everywhere (the 2015 IRC requires footing reinforcement in Seismic Design Categories D0 to D2, R403.1.3).
+- The drawing is simplified: a crawl-space house, with drains, anchor bolts and waterproofing left out.
