@@ -5,6 +5,7 @@
 - Day 1: What's under your floor? (slab-on-grade, layer by layer)
 - Day 2: What's inside your wall? (drywall, studs + insulation, sheathing, house wrap, siding)
 - Day 3: Why is this pipe bent? (how a P-trap stops sewer gas: trap, water seal, vent)
+- Bonus (December 1, 2026, night): Why does your breaker keep tripping? (overload, the metal strip and the magnet). Files: `bonus-breaker/`, key `bonus-breaker`.
 
 ## Backlog (take the first one that is not done)
 1. Why your roof has layers (deck, underlayment, shingles, drip edge, flashing)

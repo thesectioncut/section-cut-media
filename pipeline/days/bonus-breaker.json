@@ -1,0 +1,14 @@
+{
+ "day": "bonus-breaker",
+ "topic": "Why does your breaker keep tripping? (overload, the metal strip and the magnet)",
+ "segments": [
+  ["hook", "Why does your breaker keep tripping? Hint: it's doing its job."],
+  ["s1", "Every circuit has a limit. This one, fifteen amps."],
+  ["s2", "Plug in too much, and the wire in your wall heats up."],
+  ["s3", "Inside the breaker, a metal strip bends with the heat, and snaps the power off."],
+  ["s4", "A short circuit? A magnet trips it in an instant."],
+  ["out1", "Keeps tripping? Unplug something. Still tripping? Call an electrician."],
+  ["out2", "Save this, and send it to a new homeowner."]
+ ],
+ "gaps": {"lead": 0.25, "hook_tail": 0.15, "tear": 0.45, "vo": 0.15, "step": 0.3, "fin": 0.25, "out1": 0.5, "out2": 0.25, "tail": 0.7}
+}

@@ -1,0 +1,29 @@
+THE SECTION CUT - BONUS VIDEO (December 1, 2026, night)
+Topic: Why does your breaker keep tripping? (overload, the metal strip and the magnet)
+Made at the owner's request as our own take on a breaker reel that was going viral. Format and topic only; nothing copied.
+
+==============================
+REEL (also posted as a story, same file)
+==============================
+Your breaker is not broken. It is doing its job.
+
+Every circuit has a limit. Plug in too much and the wire in your wall heats up, so a metal strip inside the breaker bends and snaps the power off. A short circuit trips it faster, with a magnet. Did you know it had two ways to trip?
+
+Keeps tripping? Unplug something. Still tripping? Stop resetting it and call a licensed electrician.
+
+Typical detail. Specifics vary with soil, climate and local code.
+
+Save this and send it to a new homeowner. Follow @the_section_cut for one construction detail a day.
+
+#construction #electrical #circuitbreaker #howitsbuilt #buildingscience #homebuilding #sectioncut
+
+Cover frame: the opening title card ("Why does your breaker keep tripping?"), about 2.7 seconds in.
+
+==============================
+FACTS CHECKED (not for posting)
+==============================
+- A thermal-magnetic breaker has two trip mechanisms, a bimetal and an electromagnet. Overload current heats the bimetal until it bends and moves the trip bar; a short circuit makes the electromagnet pull an armature that trips it: Machine Design, "Thermal-magnetic circuit breakers" (Feb. 9, 2006).
+- Small residential breakers use this thermal-magnetic trip, the bimetal for a persistent overload and the magnetic armature for a short circuit: background section of U.S. patent 6,876,532, "Circuit interrupter trip unit".
+- A 15-amp circuit at 120 volts is 1,800 watts, and amps = watts / 120: Family Handyman, "How Circuit Breakers Work". The 12.5 A shown for the heater is a 1,500-watt heater by that formula; the 22.5 A total adds a 10-amp vacuum (illustrative figure).
+- If it keeps tripping after you unplug things and reset it once, call an electrician; frequent tripping can point to a more dangerous fault: Angi, "Electricians explain why circuit breakers trip"; Bob Vila, "Why Is My Circuit Breaker Tripping?".
+- The drawing is simplified: the parts inside the breaker are laid out so the current path can be followed, not to match one manufacturer's breaker.
