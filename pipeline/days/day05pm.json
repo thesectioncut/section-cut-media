@@ -1,0 +1,15 @@
+{
+ "day": "day05pm",
+ "topic": "How does water reach your faucet? (the tower, the water main, the service line and meter, the main shutoff, hot and cold)",
+ "segments": [
+  ["hook", "How does water reach your faucet? Hint: it starts in a tower."],
+  ["s1", "A water tower sits up high, so gravity keeps the pipes under pressure."],
+  ["s2", "It fills the water main, a big pipe buried along your street."],
+  ["s3", "A smaller service line runs to your house, through a meter."],
+  ["s4", "Inside, one main shutoff valve can stop it all."],
+  ["s5", "Then it splits. One pipe stays cold, one feeds the water heater."],
+  ["out1", "Find your main shutoff now, before a pipe bursts."],
+  ["out2", "Save this, and send it to a new homeowner."]
+ ],
+ "gaps": {"lead": 0.25, "hook_tail": 0.15, "tear": 0.4, "vo": 0.1, "step": 0.25, "fin": 0.25, "out1": 0.45, "out2": 0.25, "tail": 0.65}
+}

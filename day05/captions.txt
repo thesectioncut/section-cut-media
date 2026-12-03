@@ -27,3 +27,32 @@ FACTS CHECKED, MORNING VIDEO (not for posting)
 - Where they go (caption only): "Most homes will have GFCI protection in bathrooms, kitchens, garages, crawl spaces, unfinished basements, and in outdoor locations", depending on the edition of the National Electrical Code the home was built under: IAEI, same article. CPSC lists outdoors (since 1973), bathrooms (1975), garages (1978) and kitchens (1987).
 - Not said in the video: a GFCI does not protect against touching hot and neutral at the same time ("line contact hazards", OSHA, same page), and a GFCI outlet is not an overload device; the breaker does that job (see the bonus breaker reel).
 - The drawing is simplified: the trip is shown in slow motion, the parts inside the GFCI are laid out so the current path can be followed, and the leak is drawn going to ground through a metal sink drain. Real GFCIs differ by manufacturer.
+
+==============================
+NIGHT VIDEO (pm-reel.mp4): reel, also posted as a story with the same file
+Topic: How does water reach your faucet? (the tower, the water main, the service line and meter, the main shutoff, hot and cold)
+==============================
+Turn the tap and water just shows up. Here is the trip it took.
+
+A water tower sits up high, so gravity keeps the pipes below it under pressure. That pressure fills the water main, a big pipe buried along your street. A smaller service line runs from the main to your house, through a meter that measures what you use. Just inside, one main shutoff valve can stop all of it. Then the line splits: one pipe stays cold, the other feeds the water heater. Do you know where your shutoff is?
+
+Find your main shutoff now, before a pipe bursts. It is usually where the water line comes into the house.
+
+Typical detail. Specifics vary with soil, climate and local code. Homes on a private well use their own pump and pressure tank instead.
+
+Save this and send it to a new homeowner. Follow @the_section_cut for a new construction detail every day.
+
+#construction #plumbing #waterlines #homeowner #howitsbuilt #buildingscience #homebuilding #sectioncut
+
+Cover frame: the opening title card ("How does water reach your faucet?"), about 1 second in.
+
+FACTS CHECKED, NIGHT VIDEO (not for posting)
+- The tower and gravity: water is pumped "into a water tower, which often sits on high points in the town", and "Using gravity (free!), the water flows through pipes all the way to the last house": U.S. Geological Survey, Water Science School, "Water Q&A: How is water supplied to our homes?".
+- The main and the service line: treated water travels through "water mains—large, buried pipes" and then "water lines (smaller pipes that run from the main to a residence or business)": U.S. EPA, "How Does Your Water System Work?". The main is "The large pipe laid in or along a street" and the service line is "The pipe from your house to our main": Metropolitan Utilities District (Omaha), "Mains and Services: What's Yours? What's Ours?".
+- The meter: "Measures the amount of water used" (M.U.D., same page). "Meter pits are usually located in the front yard, and are sometimes installed in the sidewalk"; some meters are inside the building: Denver Water, "Homeowner Responsibility".
+- The main shutoff: the International Plumbing Code calls for a full-open valve "On the water distribution supply pipe at the entrance into the structure" (IPC 2012, section 606.1, ICC Digital Codes). "Each house should have an accessible main water shutoff near the entrance of the water service": InterNACHI, "Ball and Gate Water Shutoff Valves" (citing the 2021 IRC). It is "typically located in the lower level of your home or business", close to where the water line enters: Louisville Water, "Where is Your Water Shut-Off Valve?". It is "usually identifiable as a red or yellow wheel attached to a riser pipe": City of Greensboro, "Home Safety, Utilities & Water" (that is how it is drawn).
+- Hot and cold: "The main supply line usually runs to the water heater, where it divides into cold and hot water pipes", and "supply pipes almost always travel in pairs, hot and cold": HomeTips, "Water Supply Systems".
+- The payoff: "find your water shutoff valve now to try to minimize damage in case a water line bursts inside your home or business": Louisville Water, same page. "Be sure to shut off your water when there is a severe leak in your building": City of Greensboro, same page.
+- Not said in the video: pressure is capped. "Where water pressure within a building exceeds 80 psi (552 kPa) static", a pressure-reducing valve is required (IPC 2012, section 604.8). Homes on wells are different: they "often still fill up a tank which supplies the water used in their home" (USGS, same page).
+- Checked and left out: a "40 psi minimum" figure. The sources read did not support it as a code floor, so no pressure number is shown.
+- The drawing is simplified: not every system has a tower (utilities also "use pumps and pumping stations to boost water supply pressures in supply mains", U.S. DOE / PNNL Building America Solution Center, "Service Water Pressure"); the tower is drawn next to the street and the main is drawn end-on; the pipes are drawn on the wall, not inside it; the water heater is shown filling so the water can be followed, but a real one stays full; where the meter and the shutoff sit varies by region.
