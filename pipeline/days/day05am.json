@@ -1,0 +1,14 @@
+{
+ "day": "day05am",
+ "topic": "Why does this outlet have buttons? (what a GFCI outlet does: out and back, the sensor, a leak, power off)",
+ "segments": [
+  ["hook", "Why does this outlet have buttons? Hint: it can save your life."],
+  ["s1", "Power flows out on one wire, and comes back on the other."],
+  ["s2", "Inside, a sensor checks that both currents match."],
+  ["s3", "If current leaks out, through water or through you, they don't match."],
+  ["s4", "So the GFCI cuts the power, in a fraction of a second."],
+  ["out1", "Press test once a month. The power should shut off. If it doesn't, replace it."],
+  ["out2", "Save this, and send it to someone who's never pressed it."]
+ ],
+ "gaps": {"lead": 0.25, "hook_tail": 0.15, "tear": 0.45, "vo": 0.15, "step": 0.3, "fin": 0.25, "out1": 0.5, "out2": 0.25, "tail": 0.7}
+}

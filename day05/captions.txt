@@ -1,0 +1,29 @@
+THE SECTION CUT - DAY 5 CAPTIONS (two videos: morning and night)
+
+==============================
+MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file
+Topic: Why does this outlet have buttons? (what a GFCI outlet does: out and back, the sensor, a leak, power off)
+==============================
+Those two buttons are not decoration. They belong to a GFCI, and its job is to stop a shock.
+
+Power flows out to your hair dryer on one wire and comes back on the other. Inside the outlet, a sensor checks that the two currents match. If some of it leaks away, through water or through a person, they stop matching, and the GFCI cuts the power in a fraction of a second. That is why you find these outlets near water: bathrooms, kitchens, garages and outdoors. Have you ever pressed yours?
+
+Press TEST once a month. The power should shut off. If it doesn't, have the outlet replaced. Press RESET to turn it back on.
+
+Typical detail. Specifics vary with soil, climate and local code.
+
+Save this and send it to someone who has never pressed it. Follow @the_section_cut for a new construction detail every day.
+
+#construction #electrical #gfci #homesafety #howitsbuilt #buildingscience #homebuilding #sectioncut
+
+Cover frame: the opening title card ("Why does this outlet have buttons?"), about 1 second in (night-light on, before the TEST button is pressed).
+
+FACTS CHECKED, MORNING VIDEO (not for posting)
+- How it senses: a GFCI "works by comparing the amount of current going to and returning from equipment along the circuit conductors": OSHA Construction eTool, "Ground-Fault Circuit Interrupters". It monitors "the current balance in the ungrounded (hot) conductor and the grounded (neutral) conductor": IAEI Magazine, "Homeowner, Meet the Ground-Fault Circuit Interrupter" (November 2018).
+- The sensor and the trip: "The hot and neutral wires are passed through the sensing coil", with "a net zero current in the coil if the two currents are exactly equal", and a "trip coil which opens both the hot and neutral wires": HyperPhysics (Georgia State University), "Ground Fault Interrupter".
+- How little and how fast: it interrupts when the difference is "approximately 5 milliamperes", "within as little as 1/40 of a second": OSHA, same page. "With a current imbalance as low as 4-6 mA, the GFCI will interrupt the circuit": IAEI, same article. The 5.000 A out, 4.995 A back and 0.005 A leak in the video are our own example at that 5 mA level.
+- What a ground fault is: "an unintentional electrical path between a power source and a grounded surface"; "If your body provides a path to the ground for this current, you could be burned, severely shocked or electrocuted": U.S. Consumer Product Safety Commission, GFCI Fact Sheet (Pub. 099).
+- The test: test every GFCI "at least once a month"; press TEST and the light should go out, and if it does not "the GFCI is not working or has not been correctly installed"; press RESET to restore power: CPSC, same fact sheet (the night-light in the video is the CPSC test). "If the test or reset functions do not work, the GFCI should be replaced": Electrical Safety Foundation International, "How to Use GFCIs".
+- Where they go (caption only): "Most homes will have GFCI protection in bathrooms, kitchens, garages, crawl spaces, unfinished basements, and in outdoor locations", depending on the edition of the National Electrical Code the home was built under: IAEI, same article. CPSC lists outdoors (since 1973), bathrooms (1975), garages (1978) and kitchens (1987).
+- Not said in the video: a GFCI does not protect against touching hot and neutral at the same time ("line contact hazards", OSHA, same page), and a GFCI outlet is not an overload device; the breaker does that job (see the bonus breaker reel).
+- The drawing is simplified: the trip is shown in slow motion, the parts inside the GFCI are laid out so the current path can be followed, and the leak is drawn going to ground through a metal sink drain. Real GFCIs differ by manufacturer.
