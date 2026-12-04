@@ -1,0 +1,15 @@
+{
+ "day": "day06am",
+ "topic": "Why is there steel inside concrete? (why concrete needs rebar: squeeze, pull, a loaded beam, steel where it stretches)",
+ "segments": [
+  ["hook", "Why is there steel inside concrete? Hint: concrete has a weak side."],
+  ["s1", "Squeeze concrete, and it's incredibly strong."],
+  ["s2", "But pull on it, and it cracks. It's about ten times weaker."],
+  ["s3", "Load a plain concrete beam. The top gets squeezed, but the bottom gets stretched."],
+  ["s4", "So steel bars go where it stretches. The steel takes the pull."],
+  ["out1", "That's why reebar sits on little chairs before the pour, so it ends up inside the concrete."],
+  ["out2", "Save this, and send it to someone pouring concrete."]
+ ],
+ "gaps": {"lead": 0.2, "hook_tail": 0.15, "tear": 0.35, "vo": 0.1, "step": 0.25, "fin": 0.25, "out1": 0.4, "out2": 0.25, "tail": 0.65},
+ "note": "\"reebar\" is spelled that way for the voice only, so it says REE-bar. On screen and in captions it is \"rebar\"."
+}

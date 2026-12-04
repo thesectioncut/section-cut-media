@@ -1,0 +1,32 @@
+THE SECTION CUT - DAY 6 CAPTIONS (two videos: morning and night)
+
+==============================
+MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file
+Topic: Why is there steel inside concrete? (why concrete needs rebar: squeeze, pull, a loaded beam, steel where it stretches)
+==============================
+Concrete looks solid, but beams, columns and bridges have steel hidden inside. Here is why.
+
+Squeeze concrete and it is incredibly strong. Pull on it and it cracks: it is only about a tenth as strong that way. Now load a beam. It bends, so the top gets squeezed and the bottom gets stretched, and the stretched side is where plain concrete cracks. So steel bars, called rebar, go where the concrete stretches, and the steel takes the pull. The ribs on the bars help them grip the concrete. Did you know concrete had a weak side?
+
+That is also why rebar sits on little supports called chairs before the pour. They hold it in place so it ends up inside the concrete, with concrete all around it.
+
+Typical detail. Specifics vary with soil, climate and local code. How much steel, and where, is an engineer's call.
+
+Save this and send it to someone pouring concrete. Follow @the_section_cut for a new construction detail every day.
+
+#construction #concrete #rebar #reinforcedconcrete #howitsbuilt #civilengineering #buildingscience #sectioncut
+
+Cover frame: the opening title card ("Why is there steel inside concrete?"), about 2 seconds in (the truck on the bridge, the steel bar labelled).
+
+FACTS CHECKED, MORNING VIDEO (not for posting)
+- Strong one way, weak the other: "concrete is very strong in compression but very weak in tension": Practical Engineering, "Why Does Concrete Need Reinforcement?" (August 2018). "Concrete without reinforcement is weak in tension": American Concrete Institute, Frequently Asked Questions (faqid 666). "Concrete is strong under compression, but has low tensile strength": Wikipedia, "Rebar".
+- About ten times weaker: "The tensile strength of concrete is about 10% of its compressive strength": American Concrete Institute, same FAQ. The force meter in the video is a picture of that ratio, not a measurement.
+- The loaded beam: "the top of the beam experiences compressive stress. And the bottom of the beam experiences tensile stress", and "the crack forms on the bottom of the beam, where tensile stress is highest and propagates upward until the beam fails": Practical Engineering, same article.
+- Steel takes the pull: "the concrete providing strength against compressive stress while the reinforcement provides strength against tensile stress": Practical Engineering, same article. "rebar is cast into it to carry the tensile loads": Wikipedia, "Rebar". "concrete is used with reinforcement when tensile stresses exceeding the tensile strength of concrete are expected": American Concrete Institute, same FAQ.
+- The ribs (caption only): "Rebar surfaces feature a continuous series of ribs, lugs or indentations to promote a better bond with the concrete and reduce the risk of slippage": Wikipedia, "Rebar".
+- The chairs: "Reinforcement, or rebar, in concrete is required to be supported and secured against displacement before concrete is poured in accordance with Chapter 7 of ACI 318", and "Metal chairs, metal hangers, spacers, concrete chairs, and other approved devices can be used to support the reinforcement": Texas Department of Licensing and Regulation, Technical Bulletin IHB TB 15-01, "Support and Fastening of Reinforcement in Concrete" (October 2014). "Various types of bar-chairs are used to support the reinforcement. In turn, these provide the minimum amount of concrete edge cover": RMIT University Learning Lab, "Supporting the reinforcement". Bar supports and spacers are there "to establish concrete cover and ensure that proper embedment is achieved": Wikipedia, "Rebar".
+- Checked and left out: a cover dimension. A contractor bulletin (AECOM Hunt, "Rebar Coverage", April 2026) lists 3 inches for concrete against earth "per ACI 318", and the Texas bulletin points to section 7.7 of ACI 318-08 without giving the number. ACI 318 itself was not read, so no number is shown.
+- Checked and left out: the idea that steel left lying on the ground "does nothing". No source read says that in so many words, so the video only says the steel has to end up inside the concrete.
+- Not said in the video: the beam shown rests on two supports, so its stretched side is the bottom. Other shapes stretch in other places, which is why the narration says "where it stretches", not "at the bottom".
+- The drawing is simplified: one bar stands for the several a real beam has; the sag is exaggerated; the cracks close when the steel goes in because the drawing swaps a plain beam for a reinforced one; the chairs appear only at the end, though in a real beam they are there from the start.
+- The voice file spells the word "reebar" so the synthetic voice says REE-bar. On screen and in the caption it is "rebar".
