@@ -30,3 +30,36 @@ FACTS CHECKED, MORNING VIDEO (not for posting)
 - Not said in the video: the beam shown rests on two supports, so its stretched side is the bottom. Other shapes stretch in other places, which is why the narration says "where it stretches", not "at the bottom".
 - The drawing is simplified: one bar stands for the several a real beam has; the sag is exaggerated; the cracks close when the steel goes in because the drawing swaps a plain beam for a reinforced one; the chairs appear only at the end, though in a real beam they are there from the start.
 - The voice file spells the word "reebar" so the synthetic voice says REE-bar. On screen and in the caption it is "rebar".
+
+==============================
+NIGHT VIDEO (pm-reel.mp4): reel, also posted as a story with the same file
+Topic: How does a tower crane get taller? (the mast sections, the climbing frame, a new section, the hydraulic jack, slide in and bolt)
+==============================
+A mobile crane puts up the first part of a tower crane. After that, the tower crane can make itself taller. Here is how.
+
+The tower, called the mast, is a stack of steel sections bolted together. A climbing frame wraps around the top of it. To grow, the crane lifts a new section with its own hook and hangs it on the frame. Then a hydraulic jack in the frame pushes the top of the crane up, opening a gap one section tall. The new section slides into the gap and gets bolted in. Then the crew does it all again. Have you ever caught one mid-climb?
+
+So that crane above the skyline grew there, one section at a time. Past a certain height, the mast is tied to the building as the building rises.
+
+Typical detail. Specifics vary with soil, climate and local code, and every crane maker has its own climbing procedure.
+
+Save this and send it to someone who has always wondered. Follow @the_section_cut for a new construction detail every day.
+
+#construction #towercrane #crane #engineering #howitsbuilt #civilengineering #buildingsite #sectioncut
+
+Cover frame: the opening title card ("How does a tower crane get taller?"), about 1.5 seconds in.
+
+FACTS CHECKED, NIGHT VIDEO (not for posting)
+- The mast is a stack of sections: "the tower, also called the mast, which consists of lattice sections stacked on top of one another": BigRentz, "How Do Cranes Work?". "Sections can be added or removed to reach the desired height of the crane": Heavy Equipment College, "How Tower Cranes Are Put Together for Construction Sites". Samsung C&T Newsroom, "Climbing High Safely with Construction Cranes" (November 2022), says the mast is made up of several sections, "the first of which is secured to the foundation with anchor bolts".
+- The climbing frame: "The crew uses a top climber or climbing frame that fits between the slewing unit and the top of the mast": HowStuffWorks, "How Tower Cranes Work" (the page "How Do Tower Cranes Grow?"). "Tower cranes grow using a hydraulic climbing frame that wraps around the mast": Heavy Equipment College, same article. "A climbing frame is attached to the outside of the mast and rises just below the cathead": Samsung C&T, same article.
+- The crane lifts the new section itself: "A new tower section is raised up by the hook, then travels by a trolley to attach to the climbing unit": BigRentz, same article. "The new mast section is lifted off the ground by a hook and placed between the cathead and the mast": Samsung C&T, same article.
+- The jack: "Large hydraulic rams in the top climber push the slewing unit up 20 feet (6 meters)": HowStuffWorks, same page. "the frame jacks the top of the crane up by the height of one mast section": Heavy Equipment College. "When the climbing frame lifts the top of the crane via hydraulics, a space is created between the cathead and the mast": Samsung C&T.
+- Slide in and bolt: "the crew slides a new section into the gap and bolts it in place": Heavy Equipment College. "Once bolted in place, the crane is 20 feet taller!": HowStuffWorks.
+- Repeat: "the crane grows itself one mast section at a time!": HowStuffWorks. "The process can be repeated to add new sections of the mast one after another": Samsung C&T.
+- How it starts (caption only): "A mobile crane is used to lift the initial tower crane components into place": BigRentz. "A mobile crane will erect the mast to a predetermined height": Heavy Equipment College.
+- The tie to the building (caption, and the brace in the last scene): "The crane can have a total height much greater than 265 feet if it is tied into the building as the building rises around the crane": HowStuffWorks.
+- The order of the steps differs between sources. BigRentz has the new section hooked and attached to the climbing unit before the jack lifts; HowStuffWorks and Samsung C&T describe the section being lifted into the gap after the jack has opened it. The video follows the BigRentz order.
+- Not shown: balancing the top before the climb. "The crew hangs a weight on the jib to balance the counterweight" is the first step in the HowStuffWorks list, and Samsung C&T adds that "when a tower crane is climbing, it is important that the jib does not slew".
+- Checked and left out: numbers. The 20 feet (6 m) per climb and "Maximum unsupported height: 265 feet (80 meters)" both come from HowStuffWorks (Heavy Equipment College says "around 265 feet or higher"). Section sizes vary by crane and only one source gives the 20 feet, so no number is shown or said.
+- Not read: Cranebriefing, "The BIG climb" (behind a paywall). No manufacturer manual was read.
+- The drawing is simplified: the front of the climbing frame is cut away to show the mast and the jack; one jack is drawn, on one side; the mast starts only four sections tall so the parts are large enough to see; the last scene runs three more climbs at high speed; the building and the skyline are generic. Some cranes instead "climb inside the building as it rises, supported by the floors themselves" (Heavy Equipment College); that type is not shown.
