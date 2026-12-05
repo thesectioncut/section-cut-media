@@ -1,0 +1,14 @@
+{
+ "day": "day07pm",
+ "topic": "How attic ventilation works (soffit to ridge): air in at the soffit vents, baffles keep the path open, warm air out at the ridge, winter and summer",
+ "segments": [
+  ["hook", "Why does your roof have holes in it? Hint: your attic has to breathe."],
+  ["s1", "Air comes in low, through soffit vents under the eaves."],
+  ["s2", "Baffles hold the insulation back, to keep the path open."],
+  ["s3", "Warm air rises, and wind helps pull it out at the ridge."],
+  ["s4", "In winter, that carries out moisture, and keeps the roof cold. In summer, it dumps heat."],
+  ["out1", "So when you add insulation, never cover the soffit vents."],
+  ["out2", "Save this, and send it to someone insulating their attic."]
+ ],
+ "gaps": {"lead": 0.2, "hook_tail": 0.15, "tear": 0.35, "vo": 0.1, "step": 0.25, "fin": 0.25, "out1": 0.4, "out2": 0.25, "tail": 0.65}
+}
