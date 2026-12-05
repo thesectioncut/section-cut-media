@@ -1,0 +1,33 @@
+THE SECTION CUT - DAY 7 CAPTIONS (two videos: morning and night)
+
+==============================
+MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file
+Topic: What makes a wall load-bearing? (weight comes down, joists cross it and rest on it, joists run alongside a partition, look below for a beam or another wall)
+==============================
+Thinking of opening up a room? Not every wall is just a wall. Here is what makes one load-bearing.
+
+A house is heavy. The roof and the floors push down, and that weight has to travel all the way to the ground. A load-bearing wall is part of that path: it carries the floor or roof above it, on top of its own weight. The quickest clue is the floor joists. If they cross the wall and rest on it, the wall is probably load-bearing. If they run alongside it, it is usually just a partition that divides the room. Then look below: a bearing wall usually sits over a beam, a post or another wall, all the way down to the footing. Which wall in your home do you think is doing the heavy lifting?
+
+So before you knock out a wall, find out what it is holding up. These are clues, not proof: some walls that run the same way as the joists still carry load, and outside walls almost always do. If you are not sure, ask a structural engineer before you cut. A bearing wall can come out, but only with a properly sized beam in its place.
+
+Typical detail. Specifics vary with soil, climate and local code.
+
+Save this and send it to someone planning a remodel. Follow @the_section_cut for a new construction detail every day.
+
+#construction #loadbearingwall #framing #remodel #homerenovation #howitsbuilt #buildingscience #sectioncut
+
+Cover frame: the opening title card ("What makes a wall load-bearing?"), about 1.5 seconds in (the two question marks on the middle wall, the sledgehammer beside it).
+
+FACTS CHECKED, MORNING VIDEO (not for posting)
+- What a bearing wall is: "Wall that carries the load of floors and roof above in addition to its own weight": Britannica, "bearing wall". "These walls help distribute the weight from the roof through the floors and down to the foundation": This Old House, "How To Identify and Remove a Load-Bearing Wall" (updated May 2026). The building code's own line, as quoted by WoodWorks ("How to Determine if Exterior Walls are Load or Non-Load Bearing and Why That's Important", September 2022) from IBC Section 202: a stud wall that "supports more than 100 pounds per linear foot of vertical load in addition to its own weight". The IBC itself was not read, so the number is not shown or said.
+- A partition: "Nonload-bearing walls do not support any portion of the building or structure except the weight of the wall itself": IBC commentary as quoted by WoodWorks, same page. "You can remove partition walls and the structure will remain intact": The Home Depot, "How to Tell If a Wall Is Load Bearing" (updated August 2026).
+- Joists that cross the wall: "if the wall sits perpendicular to the joists, it's most likely load-bearing": This Old House, same article. "most walls that run perpendicular to the joists above and below them are structural": Bob Vila, "4 Ways to Identify a Load-Bearing Wall". Ask the Builder, "Load Bearing Wall Identification", says such walls "are almost always load-bearing walls" and adds that "there are many a wall such as this in a home that are not bearing any weight whatsoever". That is why the video says "probably".
+- Joists that run alongside: "If a wall sits parallel to the joists, it's likely not load-bearing", and it "is simply a partition wall": This Old House, same article. The exceptions: "Walls that are parallel to the joists rarely are, but sometimes a bearing wall will be aligned directly under a single joist": The Home Depot. "Walls parallel to floor joists can be load bearing!": Ask the Builder. That is why the video says "usually".
+- Look below: "Load-bearing walls typically align with support structures in the foundation", and one place to find them is "Walls directly above foundation walls or beams in the basement": This Old House. "If a wall has a beam, column or other wall directly below or following its same path, it's a load-bearing wall": The Home Depot. "if there's a load-bearing wall on the first floor, there's likely one directly above it on the second floor": This Old House. The exception: "Bearing walls are not always stacked one on top of another": Ask the Builder. That is why the video says "usually".
+- All the way to the ground: "In a properly designed home, the loads eventually get transmitted to a foundation": Ask the Builder.
+- Outside walls (caption only): "Exterior walls are almost always load-bearing walls", but "Some homes built in the past 50 years only use the front and back exterior walls as load-bearing walls": The Home Depot. Bob Vila says "all exterior walls are load-bearing"; Ask the Builder says "Not all exterior walls are bearing walls though". The caption follows the more careful wording.
+- Taking one out (caption, and the "ask an engineer first" label): "Consult a structural engineer to design a beam system to replace the wall", "Obtain necessary permits from your local building department", and "Start by adding temporary support walls to either side of the wall you're removing": This Old House. "Removing a load-bearing wall requires replacing it with a header", sized by "a structural engineer": Bob Vila.
+- Checked and left out: wall thickness as a clue. Bob Vila and The Home Depot both mention it, but Bob Vila adds that walls holding pipes or ducts "might be wider than the rest of the walls in the home", so it is not shown.
+- Checked and left out: blueprints, and walls near the centre of the house, as clues (Bob Vila, The Home Depot, This Old House). True, but there was no room for them in 28 seconds.
+- Not read: the full text of "Structural Design Basics" (Journal of Light Construction, December 2021), which is behind a sign-in; only its summary was read. The IBC and IRC were not read directly.
+- The drawing is simplified: one cut through a two-storey house with a basement. The floor joists are drawn lapping over the middle wall. The steel beam is seen end-on on a single post; a real beam has several supports along its length. The roof framing is reduced to rafters and ceiling joists. The panel in steps 2 and 3 shows the floor frame from above with six joists each side and one partition; real joists are closer together. The moving dots and arrows are a picture of where the weight goes, not a measurement. The sledgehammer never hits anything hard enough to matter.

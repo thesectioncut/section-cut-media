@@ -13,25 +13,25 @@
 - Day 6 AM: Why is there steel inside concrete? (why concrete needs rebar: squeeze, pull, a loaded beam, steel where it stretches). Files: `day06/am-reel.mp4`, key `day06am`.
 - Day 6 PM: How does a tower crane get taller? (the mast sections, the climbing frame, a new section, the hydraulic jack, slide in and bolt). Files: `day06/pm-reel.mp4`, key `day06pm`.
 - Bonus (December 4, 2026, night): How does a fire damper work? (the duct through a fire-rated wall, the folded curtain, the fusible link, the curtain drops). Files: `bonus-firedamper/`, key `bonus-firedamper`.
+- Day 7 AM: What makes a wall load-bearing? (weight comes down, joists cross it and rest on it, joists run alongside a partition, look below for a beam or another wall). Files: `day07/am-reel.mp4`, key `day07am`.
 
 ## Backlog (take the first one that is not done)
-1. What makes a wall load-bearing?
-2. How attic ventilation works (soffit to ridge)
-3. What a French drain does
-4. How a breaker panel is organized
-5. Stem wall vs. monolithic slab
-6. How a heat pump heats in winter
-7. What control joints do in a concrete slab
-8. How stairs are laid out (rise and run)
-9. How a retaining wall holds back soil
-10. How a roof truss carries the load
-11. What hurricane straps do
-12. How a tank water heater works
-13. Where roof leaks start (flashing)
-14. How a crawl space works
-15. How grading moves water away from a house
-16. How a septic system works
-17. What a vapor barrier does in a wall
+1. How attic ventilation works (soffit to ridge)
+2. What a French drain does
+3. How a breaker panel is organized
+4. Stem wall vs. monolithic slab
+5. How a heat pump heats in winter
+6. What control joints do in a concrete slab
+7. How stairs are laid out (rise and run)
+8. How a retaining wall holds back soil
+9. How a roof truss carries the load
+10. What hurricane straps do
+11. How a tank water heater works
+12. Where roof leaks start (flashing)
+13. How a crawl space works
+14. How grading moves water away from a house
+15. How a septic system works
+16. What a vapor barrier does in a wall
 
 ## Removed by the owner (do not add back)
 - How a window keeps water out (flashing and sill pan). Removed December 1, 2026: the owner wanted something more entertaining and complex in its place.
