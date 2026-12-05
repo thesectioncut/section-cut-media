@@ -1,0 +1,32 @@
+THE SECTION CUT - BONUS VIDEO (December 4, 2026, night)
+Topic: How does a fire damper work? (the duct through a fire-rated wall, the folded curtain, the fusible link, the curtain drops)
+Made at the owner's request as our own take on a fire-damper reel he sent. Format and topic only; nothing copied.
+
+==============================
+REEL (also posted as a story, same file)
+==============================
+Walls between apartments, offices and hallways are often built to hold back fire. But the air ducts still have to pass through them. Here is how that hole gets closed.
+
+Inside the wall, a steel curtain sits folded up at the top of the duct, out of the airflow. A small metal link, held together with solder, keeps it there. Most links are made to let go at about 165°F. When hot air from a fire reaches it, the solder melts, the link snaps apart, and the curtain drops shut. The fire and heat stay on their side of the wall. Ever noticed the little access door on a duct above a ceiling?
+
+Once it closes, it stays closed. A technician has to put in a new link and reset it, and fire codes call for testing these dampers a year after they go in, then every few years.
+
+Typical detail. Specifics vary with soil, climate and local code. Where dampers are required is set by the building code and the engineer.
+
+Save this and send it to someone in HVAC. Follow @the_section_cut for a new construction detail every day.
+
+#construction #firesafety #hvac #firedamper #mechanicalengineering #howitsbuilt #buildingscience #sectioncut
+
+Cover frame: the opening title card ("How does a fire damper work?"), about 1.5 seconds in.
+
+==============================
+FACTS CHECKED (not for posting)
+==============================
+- Fusible link holds the blades open and lets go at a set temperature, minimum 165°F; the link material melts and separates and the damper closes: Greenheck, "Fire Dampers 101: Types, Testing and Ratings". "Most commonly 165°F (74°C)": ACHR News, "Life Safety Dampers: Types and Applications". "Fire dampers normally close when the temperature of the fusible link reaches 165°F", with higher links (e.g. 212°F) in some cases: HPAC Engineering, "Fire- and Smoke-Damper Control".
+- Curtain blades fold up like an accordion at the top of the damper, out of the airflow: Greenheck (same article); Greenheck fusible link replacement instructions ("blades fold up like an accordion").
+- Curtain dampers close by gravity, by a spring, or both: Greenheck (same article); ACHR News (vertical static curtain dampers close by gravity; horizontal and dynamic ones are spring-loaded). The video says "drops shut", which covers both.
+- About 90 percent of fire dampers are the curtain type: HPAC Engineering (same article). That is why the video shows a curtain damper.
+- Fire dampers protect duct penetrations of fire-resistance-rated walls; IBC Section 717 and IMC Section 607; listed to UL 555: ICC CodeNotes, "Fire, Smoke and Combination Fire/Smoke Damper Fundamentals in the I-Codes"; North Carolina OSFM, "Duct Penetrations through Fire-Resistance-Rated Vertical Assemblies". The code has exceptions, so the caption says the code and engineer decide where they go.
+- Once closed, a technician has to replace the link and reset the blades: EngineerFix, "How Does a Fire Damper Work?"; Minnesota Department of Health damper maintenance guide (link replaced with one of the same size, temperature and load rating).
+- Testing (caption only): NFPA 80 calls for testing and inspection one year after installation, then every 4 years (6 in hospitals): Minnesota State Fire Marshal (NFPA 80-2007, 19.4); ACHR News, "Life Safety Damper Maintenance and Inspection". The caption says "every few years" because local codes adopt different editions.
+- The drawing is simplified: the curtain is shown in section as a zigzag that straightens when it drops; real blades interlock and run the full width of the duct; one link at the bottom of the stack stands for the link and straps; retaining angles are shown on both faces of the wall; the fire, room layout and grilles are generic. No smoke damper or combination fire/smoke damper is shown.

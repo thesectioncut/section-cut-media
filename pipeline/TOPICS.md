@@ -12,6 +12,7 @@
 - Day 5 PM: How does water reach your faucet? (the tower, the water main, the service line and meter, the main shutoff, hot and cold). Files: `day05/pm-reel.mp4`, key `day05pm`.
 - Day 6 AM: Why is there steel inside concrete? (why concrete needs rebar: squeeze, pull, a loaded beam, steel where it stretches). Files: `day06/am-reel.mp4`, key `day06am`.
 - Day 6 PM: How does a tower crane get taller? (the mast sections, the climbing frame, a new section, the hydraulic jack, slide in and bolt). Files: `day06/pm-reel.mp4`, key `day06pm`.
+- Bonus (December 4, 2026, night): How does a fire damper work? (the duct through a fire-rated wall, the folded curtain, the fusible link, the curtain drops). Files: `bonus-firedamper/`, key `bonus-firedamper`.
 
 ## Backlog (take the first one that is not done)
 1. What makes a wall load-bearing?
