@@ -1,0 +1,14 @@
+{
+ "day": "day08pm",
+ "topic": "How a breaker panel is organized (the main breaker, the two hot bars, single and double breakers, the neutral bar)",
+ "segments": [
+  ["hook", "What do all these switches do? Hint: each one guards one circuit."],
+  ["s1", "Power comes in through the main breaker. It shuts off the whole house."],
+  ["s2", "It feeds two metal bars, and every breaker snaps onto them."],
+  ["s3", "A single breaker gives one twenty volts. A double gives two forty, for big appliances."],
+  ["s4", "The current comes back on the white wires, to the neutral bar."],
+  ["out1", "So label every breaker, and leave the cover on."],
+  ["out2", "Save this, and send it to someone who just bought a house."]
+ ],
+ "gaps": {"lead": 0.2, "hook_tail": 0.15, "tear": 0.35, "vo": 0.1, "step": 0.25, "fin": 0.25, "out1": 0.4, "out2": 0.25, "tail": 0.65}
+}
