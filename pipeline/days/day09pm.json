@@ -1,0 +1,14 @@
+{
+ "day": "day09pm",
+ "topic": "How a heat pump heats in winter (outside, the refrigerant is colder than the air, so heat flows in; the compressor squeezes the gas and makes it hot; the indoor coil gives the heat to the room air; a valve drops the pressure and it turns cold again)",
+ "segments": [
+  ["hook", "How do you get heat from freezing air? Hint: get even colder."],
+  ["s1", "Outside, the refrigerant is colder than the air. So heat flows into it."],
+  ["s2", "The compressor squeezes that gas, and squeezing makes it hot."],
+  ["s3", "Inside, the hot coil gives its heat to the room air."],
+  ["s4", "A valve drops the pressure. It turns cold again, and goes back out."],
+  ["out1", "It moves heat instead of making it. Up to three times more than the power it uses."],
+  ["out2", "Save this, and send it to someone with a big heating bill."]
+ ],
+ "gaps": {"lead": 0.2, "hook_tail": 0.15, "tear": 0.35, "vo": 0.1, "step": 0.2, "fin": 0.25, "out1": 0.35, "out2": 0.25, "tail": 0.6}
+}

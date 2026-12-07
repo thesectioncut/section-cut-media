@@ -18,20 +18,20 @@
 - Day 8 AM: Why bury a pipe full of holes? (what a French drain does: water takes the easy path into the gravel, filter fabric keeps the soil out, the pipe with holes collects the water, the slope carries it away from the house). Files: `day08/am-reel.mp4`, key `day08am`.
 - Day 8 PM: What do all these switches do? (how a breaker panel is organized: the main breaker, the two hot bars, single and double breakers, the neutral bar). Files: `day08/pm-reel.mp4`, key `day08pm`.
 - Day 9 AM: Is your foundation one piece or three? (stem wall vs. monolithic slab: one pour with the floor and its thick edge in one piece, quicker and cheaper on flat lots with mild winters, a stem wall in three parts, the footing below the frost line and the wall taller on a slope). Files: `day09/am-reel.mp4`, key `day09am`.
+- Day 9 PM: How do you get heat from freezing air? (how a heat pump heats in winter: outside, the refrigerant is colder than the air, so heat flows in; the compressor squeezes the gas and makes it hot; the indoor coil gives the heat to the room air; a valve drops the pressure and it turns cold again). Files: `day09/pm-reel.mp4`, key `day09pm`.
 
 ## Backlog (take the first one that is not done)
-1. How a heat pump heats in winter
-2. What control joints do in a concrete slab
-3. How stairs are laid out (rise and run)
-4. How a retaining wall holds back soil
-5. How a roof truss carries the load
-6. What hurricane straps do
-7. How a tank water heater works
-8. Where roof leaks start (flashing)
-9. How a crawl space works
-10. How grading moves water away from a house
-11. How a septic system works
-12. What a vapor barrier does in a wall
+1. What control joints do in a concrete slab
+2. How stairs are laid out (rise and run)
+3. How a retaining wall holds back soil
+4. How a roof truss carries the load
+5. What hurricane straps do
+6. How a tank water heater works
+7. Where roof leaks start (flashing)
+8. How a crawl space works
+9. How grading moves water away from a house
+10. How a septic system works
+11. What a vapor barrier does in a wall
 
 ## Removed by the owner (do not add back)
 - How a window keeps water out (flashing and sill pan). Removed December 1, 2026: the owner wanted something more entertaining and complex in its place.
