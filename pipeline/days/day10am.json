@@ -1,0 +1,14 @@
+{
+ "day": "day10am",
+ "topic": "What control joints do in a concrete slab (concrete shrinks as it dries and cracks at random; a control joint is a groove cut one quarter of the slab deep; the crack forms under the groove, straight and out of sight; on a typical 4-inch slab the joints are 8 to 12 feet apart and are cut within hours of the pour)",
+ "segments": [
+  ["hook", "Why is your driveway cut into squares? Hint: it's cracking on purpose."],
+  ["s1", "Concrete shrinks as it dries. It pulls apart, and cracks at random."],
+  ["s2", "So we cut a control joint. A groove, one quarter of the slab deep."],
+  ["s3", "Now the crack forms under the groove. Straight, and out of sight."],
+  ["s4", "On a typical four inch slab: every eight to twelve feet, cut within hours of the pour."],
+  ["out1", "Those lines aren't decoration. They tell the crack where to go."],
+  ["out2", "Save this, and send it to someone pouring a driveway."]
+ ],
+ "gaps": {"lead": 0.2, "hook_tail": 0.15, "tear": 0.35, "vo": 0.1, "step": 0.2, "fin": 0.25, "out1": 0.35, "out2": 0.25, "tail": 0.5}
+}

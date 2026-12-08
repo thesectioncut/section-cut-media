@@ -1,0 +1,33 @@
+THE SECTION CUT - DAY 10 CAPTIONS (two videos: morning and night)
+
+==============================
+MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file
+Topic: What control joints do in a concrete slab (concrete shrinks as it dries and cracks at random; a control joint is a groove cut one quarter of the slab deep; the crack forms under the groove, straight and out of sight; on a typical 4-inch slab the joints are 8 to 12 feet apart and are cut within hours of the pour)
+==============================
+Why is your driveway cut into squares? Those lines are control joints, and they are there because the concrete was going to crack anyway.
+
+Concrete shrinks a little as it dries and hardens. As it shrinks, the stress in the slab becomes more than the concrete can take, and it cracks. Left alone, that is a random, wandering crack across the surface.
+
+A control joint (also called a contraction joint) is a groove made on purpose: about one quarter of the slab's thickness, and at least 1 inch deep. That thin line is the weakest place in the slab, so when the concrete shrinks, the crack forms there, under the groove. From above you only see a straight line.
+
+For a typical 4-inch slab, the usual guidance is a joint every 8 to 12 feet (24 to 36 times the slab thickness, and never more than 15 feet), laid out in panels that are close to square. Timing matters too: with a conventional saw the cut is made about 4 to 12 hours after the concrete is finished. Wait too long and the slab picks its own crack first. Joints can also be tooled or formed into the fresh concrete instead of sawn.
+
+Typical detail. Specifics vary with soil, climate and local code.
+
+Save this and send it to someone about to pour a driveway. Follow @the_section_cut for a new construction detail every day.
+
+#construction #concrete #driveway #controljoints #concreteslab #buildingscience #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Why is your driveway cut into squares?"), about 1.2 seconds in (the cut-open driveway in front of the garage door, the three joints lit orange, a question mark on each).
+
+FACTS CHECKED, MORNING VIDEO (not for posting)
+- Concrete shrinks and cracks: "Concrete expands and shrinks with changes in moisture and temperature. The overall tendency is to shrink", and "most cracking is caused by temperature changes or by the slight contraction that takes place as the concrete sets and hardens": NRMCA (National Ready Mixed Concrete Association), "CIP 6 - Joints in Concrete Slabs on Grade". "as it shrinks, the stresses become greater than its tensile strength, resulting in cracks": Journal of Light Construction (JLC), "Joints in Concrete Slabs" (June 2018), which says most of its answer comes from CIP 6.
+- What the joint does: "Contraction joints are intended to create weakened planes in the concrete and control the location where cracks, resulting from dimensional changes, will occur": NRMCA CIP 6. "Contraction joints are lines cut or formed into a slab that create a weak point in the slab profile, forcing a place for the cracking to occur", and "the cracking should happen below the joint where the slab is the weakest": JLC. The video says "control joint"; both sources say "contraction joint", and the caption gives both names.
+- One quarter deep: "the joint groove should have a minimum depth of 1/4 the thickness of the slab, but not less than 1 inch": NRMCA CIP 6. "Contraction joints should be one-fourth the depth of the concrete, so for a 4-inch-thick slab, the contraction joint should be 1 inch deep": JLC. The video shows "4 in. slab" and "1 in. deep".
+- Every 8 to 12 feet on a 4-inch slab: "the joints should be spaced no more than 24 to 36 times the thickness of the slab; for a 4-inch slab, for instance, contraction joints should be 8 to 12 feet apart", and "spacing should never exceed 15 feet": JLC. "The maximum joint spacing should be 24 to 36 times the thickness of the slab. For example, the joint spacing for a 4-inch thick slab should be about 10 feet", and "limited to a maximum of 15 feet": NRMCA CIP 6.
+- Cut within hours: conventional saw cuts "should be run within 4 to 12 hours after the concrete has been finished"; early-entry dry-cut saws are "generally run 1 to 4 hours after completion of finishing"; "If the joint edges ravel during sawing, it must be delayed", and if it is delayed too long "uncontrolled cracking may occur": NRMCA CIP 6. "Saw-cut joints should be made four to 12 hours after finishing": JLC. The video says "within hours of the pour" and gives no number; the caption gives the 4 to 12 hours.
+- Panels close to square (caption only): "All panels should be square or nearly so. The length should not exceed 1.5 times the width. Avoid L-shaped panels": NRMCA CIP 6.
+- Tooled or formed joints (caption only): "Make contraction joints with a hand groover or by inserting strips of plastic, wood, metal, or preformed joint material into the unhardened concrete": American Cement Association, "Working with Concrete". "Contraction joints can be formed into a slab with a jointing tool early in the finishing process": JLC. The video shows only the saw.
+- Checked and left out: the other two kinds of joint in a slab (isolation joints against walls and columns, and construction joints where one day's pour stops) are in the same sources. There was no room for them in 29 seconds. Why the slab cannot simply shrink without cracking (the ground under it holds it back) is not said in the pages read, so the video and the caption do not say it.
+- Not read: the American Cement Association page on contraction joints. Its address loaded the general "Working with Concrete" page instead, which has only "Jointing eliminates unsightly random cracks" and the tooling line above.
+- The drawing is simplified and not to scale. The slab is drawn far thicker than it would be next to joints 8 to 12 feet apart, so the groove and the crack can be seen. The cracks are drawn as dark lines and form in a second or two; real ones are hairline and take days or weeks to show. The "shrinks" arrows are a picture of the slab pulling away from the crack, not a measurement. The saw is a cartoon of a walk-behind concrete saw seen from the front. The slab sits on a gravel base; no reinforcing steel is drawn, and real driveways may have it. The slab turning lighter is a picture of it drying.
