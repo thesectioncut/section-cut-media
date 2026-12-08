@@ -1,0 +1,14 @@
+{
+ "day": "day10pm",
+ "topic": "How stairs are laid out, rise and run (measure the total rise, floor to floor; divide by the tallest riser allowed, 7 3/4 inches, and round up to get the number of risers; divide the total rise by that number to get the exact riser; there is always one tread fewer than risers, each at least 10 inches deep)",
+ "segments": [
+  ["hook", "Why is every step the same height? Hint: it's one division."],
+  ["s1", "Measure the total rise, floor to floor. Here, forty five inches."],
+  ["s2", "Divide by the tallest riser allowed, seven and three quarters. Round up: six."],
+  ["s3", "Divide again: forty five by six. Each riser: seven and a half inches."],
+  ["s4", "Treads: always one fewer. Five, each at least ten inches deep."],
+  ["out1", "Divide first, then cut. Every step comes out the same."],
+  ["out2", "Save this, and send it to someone building stairs."]
+ ],
+ "gaps": {"lead": 0.2, "hook_tail": 0.15, "tear": 0.35, "vo": 0.1, "step": 0.15, "fin": 0.25, "out1": 0.35, "out2": 0.25, "tail": 0.4}
+}
