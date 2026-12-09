@@ -1,0 +1,14 @@
+{
+ "day": "day11pm",
+ "topic": "How a roof truss carries the load (the roof's weight pushes down on the two top chords and squeezes them; that tries to push the walls apart, so the bottom chord ties the two ends together and is pulled; the webs in between make triangles, and a triangle cannot change shape; the load travels out to the two outside walls, so a typical truss needs no wall in the middle)",
+ "segments": [
+  ["hook", "How do two-by-fours hold up your roof? Hint: it's all triangles."],
+  ["s1", "The roof's weight pushes down on the top chords. They get squeezed."],
+  ["s2", "That tries to push the walls apart. So the bottom chord ties them together."],
+  ["s3", "The webs in between make triangles. And a triangle can't change shape."],
+  ["s4", "So the load travels out to the outside walls. No wall needed in the middle."],
+  ["out1", "That's why you never cut a truss. Every piece is working."],
+  ["out2", "Save this, and send it to someone remodeling an attic."]
+ ],
+ "gaps": {"lead": 0.2, "hook_tail": 0.15, "tear": 0.35, "vo": 0.1, "step": 0.2, "fin": 0.25, "out1": 0.35, "out2": 0.25, "tail": 0.5}
+}
