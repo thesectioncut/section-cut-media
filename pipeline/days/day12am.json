@@ -1,0 +1,14 @@
+{
+ "day": "day12am",
+ "topic": "What hurricane straps do (high wind lifts a roof; some older roofs are held down only by toenails, nails driven at an angle, which can pull out; a hurricane strap is a steel tie that goes over the truss and nails into the wall; more connectors tie the walls down to the foundation, one continuous load path to the ground)",
+ "segments": [
+  ["hook", "What keeps your roof on in a storm? Hint: it's this little strap."],
+  ["s1", "High wind doesn't just push on a roof. It lifts it."],
+  ["s2", "Some older roofs are held down only by angled nails, called toenails. They can pull out."],
+  ["s3", "A hurricane strap is a steel tie. It goes over the truss, and nails into the wall."],
+  ["s4", "More connectors tie the walls down to the foundation. One path to the ground."],
+  ["out1", "In high-wind areas, every truss should have one."],
+  ["out2", "Save this, and send it to someone who lives on the coast."]
+ ],
+ "gaps": {"lead": 0.2, "hook_tail": 0.15, "tear": 0.35, "vo": 0.1, "step": 0.2, "fin": 0.25, "out1": 0.35, "out2": 0.25, "tail": 0.5}
+}
