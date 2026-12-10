@@ -1,0 +1,14 @@
+{
+ "day": "day12pm",
+ "topic": "How a tank water heater works (cold water goes down the dip tube to the bottom of the tank; a burner heats it from below and a thermostat turns the heat on and off; hot water rises, so the outlet takes it from the top; open a tap and hot water leaves while cold comes in to replace it; use it faster than it heats and the shower goes cold)",
+ "segments": [
+  ["hook", "Why does your shower go cold? Hint: look inside this tank."],
+  ["s1", "Cold water goes down a long tube, to the bottom of the tank."],
+  ["s2", "A burner heats it from below. A thermostat turns the heat on and off."],
+  ["s3", "Hot water rises. So the outlet takes it from the top."],
+  ["s4", "Open a tap, and hot water leaves. Cold comes in to replace it."],
+  ["out1", "Use it faster than it heats, and the shower goes cold."],
+  ["out2", "Save this, and send it to someone who takes long showers."]
+ ],
+ "gaps": {"lead": 0.2, "hook_tail": 0.15, "tear": 0.35, "vo": 0.1, "step": 0.2, "fin": 0.25, "out1": 0.35, "out2": 0.25, "tail": 0.5}
+}

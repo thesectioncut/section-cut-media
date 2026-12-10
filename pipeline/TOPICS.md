@@ -24,14 +24,14 @@
 - Day 11 AM: Why doesn't this wall tip over? (how a retaining wall holds back soil: soil pushes sideways, harder the deeper it goes; a wall can tip over or slide out; the footing runs back under the soil, so the soil's weight holds the wall down; trapped water pushes harder, so gravel and a drain pipe let it out). Files: `day11/am-reel.mp4`, key `day11am`.
 - Day 11 PM: How do 2x4s hold up your roof? (how a roof truss carries the load: the roof's weight squeezes the two top chords; that tries to push the walls apart, so the bottom chord ties the ends together and is pulled; the webs make triangles, and a triangle cannot change shape; the load travels out to the outside walls, so a typical truss needs no wall in the middle; never cut a truss). Files: `day11/pm-reel.mp4`, key `day11pm`.
 - Day 12 AM: What keeps your roof on in a storm? (what hurricane straps do: high wind lifts a roof; some older roofs are held down only by toenails, nails driven at an angle, which can pull out; a steel strap goes over the truss and nails into the wall; more connectors tie the walls down to the foundation, one path to the ground). Files: `day12/am-reel.mp4`, key `day12am`.
+- Day 12 PM: Why does your shower go cold? (how a tank water heater works: cold water goes down the dip tube to the bottom of the tank; a burner heats it from below and a thermostat turns the heat on and off; hot water rises, so the outlet takes it from the top; open a tap and hot water leaves while cold comes in to replace it; use it faster than it heats and the shower goes cold). Files: `day12/pm-reel.mp4`, key `day12pm`.
 
 ## Backlog (take the first one that is not done)
-1. How a tank water heater works
-2. Where roof leaks start (flashing)
-3. How a crawl space works
-4. How grading moves water away from a house
-5. How a septic system works
-6. What a vapor barrier does in a wall
+1. Where roof leaks start (flashing)
+2. How a crawl space works
+3. How grading moves water away from a house
+4. How a septic system works
+5. What a vapor barrier does in a wall
 
 ## Removed by the owner (do not add back)
 - How a window keeps water out (flashing and sill pan). Removed December 1, 2026: the owner wanted something more entertaining and complex in its place.
