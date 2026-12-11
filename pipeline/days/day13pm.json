@@ -1,0 +1,14 @@
+{
+ "day": "day13pm",
+ "topic": "How a crawl space works (the house sits on short walls and piers, and the space below holds pipes and ducts; damp soil gives off moisture, so a plastic sheet covers the ground; vents were meant to air it out, but humid summer air can make it wetter; so many are now sealed, with plastic up the walls, insulation and dry air)",
+ "segments": [
+  ["hook", "Why is there a gap under your house? Hint: it's called a crawl space."],
+  ["s1", "The house sits on short walls and piers. The space below holds pipes and ducts."],
+  ["s2", "But damp soil gives off moisture. So a plastic sheet covers the ground."],
+  ["s3", "Vents were meant to air it out. But humid summer air can make it wetter."],
+  ["s4", "So many are now sealed. Plastic up the walls, insulation, and dry air."],
+  ["out1", "A dry crawl space keeps mold and rot away from your floor."],
+  ["out2", "Save this, and send it to someone with a crawl space."]
+ ],
+ "gaps": {"lead": 0.15, "hook_tail": 0.1, "tear": 0.3, "vo": 0.1, "step": 0.15, "fin": 0.2, "out1": 0.3, "out2": 0.2, "tail": 0.4}
+}
