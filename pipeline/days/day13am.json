@@ -1,0 +1,14 @@
+{
+ "day": "day13am",
+ "topic": "Where roof leaks start (flashing: most leaks start at a joint, like where the roof meets a wall; the joint gets step flashing, L-shaped metal with one piece at every row of shingles; each piece overlaps the one below, so water steps down from piece to piece; house wrap and siding cover the top edge, and at the bottom a kick-out turns the water into the gutter)",
+ "segments": [
+  ["hook", "Where do roof leaks start? Hint: usually not in the shingles."],
+  ["s1", "Most start at a joint. Like here, where the roof meets a wall."],
+  ["s2", "So it gets flashing. L-shaped metal, one piece for every row of shingles."],
+  ["s3", "Each piece overlaps the one below, so water steps down, piece to piece."],
+  ["s4", "House wrap and siding cover the top. At the bottom, a kick-out turns water into the gutter."],
+  ["out1", "A stain near a wall or chimney? Check the flashing first."],
+  ["out2", "Save this, and send it to someone with a leaky roof."]
+ ],
+ "gaps": {"lead": 0.15, "hook_tail": 0.1, "tear": 0.3, "vo": 0.1, "step": 0.15, "fin": 0.2, "out1": 0.3, "out2": 0.2, "tail": 0.4}
+}
