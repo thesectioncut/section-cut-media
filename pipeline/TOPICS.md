@@ -27,11 +27,11 @@
 - Day 12 PM: Why does your shower go cold? (how a tank water heater works: cold water goes down the dip tube to the bottom of the tank; a burner heats it from below and a thermostat turns the heat on and off; hot water rises, so the outlet takes it from the top; open a tap and hot water leaves while cold comes in to replace it; use it faster than it heats and the shower goes cold). Files: `day12/pm-reel.mp4`, key `day12pm`.
 - Day 13 AM: Where do roof leaks start? (flashing: most leaks start at a joint, like where the roof meets a wall; the joint gets flashing, L-shaped metal with one piece for every row of shingles; each piece overlaps the one below, so water steps down piece to piece; house wrap and siding cover the top, and at the bottom a kick-out turns the water into the gutter). Files: `day13/am-reel.mp4`, key `day13am`.
 - Day 13 PM: Why is there a gap under your house? (how a crawl space works: the house sits on short walls and piers, and the space below holds pipes and ducts; damp soil gives off moisture, so a plastic sheet covers the ground; vents were meant to air it out, but humid summer air can make it wetter; so many are now sealed, with plastic up the walls, insulation and dry air). Files: `day13/pm-reel.mp4`, key `day13pm`.
+- Day 14 AM: Why isn't your yard flat? (how grading moves water away from a house: rain that pools by a house soaks the soil around the foundation and can leak inside; so the ground slopes away, at least 6 inches of fall in the first 10 feet; downspouts should let the roof water out at least 5 feet away; with no room to slope, a swale, a channel dug in the yard, carries the water away). Files: `day14/am-reel.mp4`, key `day14am`.
 
 ## Backlog (take the first one that is not done)
-1. How grading moves water away from a house
-2. How a septic system works
-3. What a vapor barrier does in a wall
+1. How a septic system works
+2. What a vapor barrier does in a wall
 
 ## Removed by the owner (do not add back)
 - How a window keeps water out (flashing and sill pan). Removed December 1, 2026: the owner wanted something more entertaining and complex in its place.

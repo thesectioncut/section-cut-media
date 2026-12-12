@@ -1,0 +1,14 @@
+{
+ "day": "day14am",
+ "topic": "How grading moves water away from a house (rain that pools by a house soaks the soil around the foundation and can leak inside; so the ground is graded to slope away, at least 6 inches of fall in the first 10 feet; downspouts should let the roof water out at least 5 feet from the house; where there is no room to slope, a swale, a channel dug in the yard, carries the water away)",
+ "segments": [
+  ["hook", "Why isn't your yard flat? Hint: it's on purpose."],
+  ["s1", "Rain that pools by a house soaks the soil, and can leak inside."],
+  ["s2", "So the ground slopes away. At least six inches of fall in the first ten feet."],
+  ["s3", "Downspouts help too. They should let water out at least five feet away."],
+  ["s4", "No room to slope? A swale, a channel dug in the yard, carries the water away."],
+  ["out1", "Puddles by your wall after rain? The slope needs fixing."],
+  ["out2", "Save this, and send it to someone with a wet basement."]
+ ],
+ "gaps": {"lead": 0.15, "hook_tail": 0.1, "tear": 0.3, "vo": 0.1, "step": 0.15, "fin": 0.2, "out1": 0.3, "out2": 0.2, "tail": 0.4}
+}
