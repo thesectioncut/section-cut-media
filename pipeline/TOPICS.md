@@ -28,10 +28,10 @@
 - Day 13 AM: Where do roof leaks start? (flashing: most leaks start at a joint, like where the roof meets a wall; the joint gets flashing, L-shaped metal with one piece for every row of shingles; each piece overlaps the one below, so water steps down piece to piece; house wrap and siding cover the top, and at the bottom a kick-out turns the water into the gutter). Files: `day13/am-reel.mp4`, key `day13am`.
 - Day 13 PM: Why is there a gap under your house? (how a crawl space works: the house sits on short walls and piers, and the space below holds pipes and ducts; damp soil gives off moisture, so a plastic sheet covers the ground; vents were meant to air it out, but humid summer air can make it wetter; so many are now sealed, with plastic up the walls, insulation and dry air). Files: `day13/pm-reel.mp4`, key `day13pm`.
 - Day 14 AM: Why isn't your yard flat? (how grading moves water away from a house: rain that pools by a house soaks the soil around the foundation and can leak inside; so the ground slopes away, at least 6 inches of fall in the first 10 feet; downspouts should let the roof water out at least 5 feet away; with no room to slope, a swale, a channel dug in the yard, carries the water away). Files: `day14/am-reel.mp4`, key `day14am`.
+- Day 14 PM: Where does it go when you flush? (how a septic system works: with no sewer, everything drains through one pipe into a buried tank; inside, solids sink to the bottom as sludge and grease floats to the top as scum; the liquid in the middle flows out into pipes with holes, laid in gravel; it seeps down through the soil, which removes harmful bacteria and viruses; the sludge stays behind, so the tank is pumped every three to five years). Files: `day14/pm-reel.mp4`, key `day14pm`.
 
 ## Backlog (take the first one that is not done)
-1. How a septic system works
-2. What a vapor barrier does in a wall
+1. What a vapor barrier does in a wall
 
 ## Removed by the owner (do not add back)
 - How a window keeps water out (flashing and sill pan). Removed December 1, 2026: the owner wanted something more entertaining and complex in its place.

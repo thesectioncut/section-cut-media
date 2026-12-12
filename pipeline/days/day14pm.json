@@ -1,0 +1,14 @@
+{
+ "day": "day14pm",
+ "topic": "How a septic system works (with no sewer, everything drains through one pipe into a buried tank; inside, solids sink to the bottom as sludge and grease floats to the top as scum; the liquid in the middle flows out into pipes with holes, laid in gravel; it seeps down through the soil, which removes harmful bacteria and viruses; the sludge stays behind, so the tank is pumped every three to five years)",
+ "segments": [
+  ["hook", "Where does it go when you flush? Hint: maybe your own backyard."],
+  ["s1", "With no sewer, everything drains through one pipe, into a buried tank."],
+  ["s2", "Inside, solids sink to the bottom as sludge. Grease floats to the top as scum."],
+  ["s3", "The liquid in the middle flows out, into pipes with holes, laid in gravel."],
+  ["s4", "It seeps down through the soil, which removes harmful bacteria and viruses."],
+  ["out1", "The sludge stays behind. So pump the tank every three to five years."],
+  ["out2", "Save this, and send it to someone with a septic tank."]
+ ],
+ "gaps": {"lead": 0.15, "hook_tail": 0.1, "tear": 0.3, "vo": 0.1, "step": 0.15, "fin": 0.2, "out1": 0.3, "out2": 0.2, "tail": 0.4}
+}
