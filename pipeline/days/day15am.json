@@ -1,0 +1,14 @@
+{
+ "day": "day15am",
+ "topic": "What a vapor barrier does in a wall (warm indoor air holds moisture, and in winter that vapor pushes out through the wall; inside the wall it meets the cold sheathing and turns to water, which can mean mold and rot; so in cold climates a vapor barrier goes on the warm side, behind the drywall; in hot, humid climates the vapor flows the other way, and plastic on the inside would trap it)",
+ "segments": [
+  ["hook", "Why put plastic inside a wall? Hint: it's not for rain."],
+  ["s1", "In winter, moisture in warm indoor air pushes out through the wall."],
+  ["s2", "At the cold sheathing, it turns to water. That can mean mold and rot."],
+  ["s3", "So in cold climates, a vapor barrier goes on the warm side, behind the drywall."],
+  ["s4", "In hot, humid climates, vapor flows the other way. Plastic inside would trap it."],
+  ["out1", "Opening a wall? Check your climate before adding plastic."],
+  ["out2", "Save this, and send it to someone who's remodeling."]
+ ],
+ "gaps": {"lead": 0.15, "hook_tail": 0.1, "tear": 0.3, "vo": 0.1, "step": 0.15, "fin": 0.2, "out1": 0.3, "out2": 0.2, "tail": 0.4}
+}
