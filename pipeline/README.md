@@ -20,6 +20,12 @@ Each video is its own key for the scripts: `dayNNam` and `dayNNpm` (for example 
 
 In `TOPICS.md`, record them as "Day N AM: ..." and "Day N PM: ...".
 
+## Second format (from December 17, 2026): "Parts of ..." reels
+
+The owner sent a benchmark reel (a photoreal stair, one part at a time lit up and labelled) and asked for posts like it. A topic in `TOPICS.md` that starts with "Parts of" is made this way: a photoreal 3D model in a white room instead of a flat cut-away drawing, with the same size, length, narrator, brand colours, captions and posting steps. Everything about it is in `parts/README.md`; `parts01-stair/reel.mp4` is the reference. Any other topic is a section-cut video as described here.
+
+A "Parts of" video made by the daily routine is still filed as `dayNN/am-reel.mp4` or `dayNN/pm-reel.mp4`, with its scene file at `parts/scene_<object>.py` and its words at `parts/specs/dayNNam.json` or `parts/specs/dayNNpm.json`.
+
 ## Earlier format (Days 1 to 3, no longer made)
 
 Days 1 to 3 also had a carousel (`post-slide-N.jpg`, 1080x1350) and a still quiz story (`story.jpg`). Their files stay in place.

@@ -1,0 +1,153 @@
+{
+ "key": "parts01-stair",
+ "title": "Parts of a Stair",
+ "segments": [
+  [
+   "hook",
+   "Can you name every part of a stair?"
+  ],
+  [
+   "p1",
+   "The tread. The part you step on."
+  ],
+  [
+   "p2",
+   "The riser. The vertical face between treads."
+  ],
+  [
+   "p3",
+   "The nosing. The tread's front edge, past the riser."
+  ],
+  [
+   "p4",
+   "The landing. Where a stair starts, stops, or turns."
+  ],
+  [
+   "p5",
+   "The handrail. What your hand holds."
+  ],
+  [
+   "p6",
+   "The balusters. Spaced so a four-inch ball can't pass."
+  ],
+  [
+   "p7",
+   "The newel post. It anchors the railing."
+  ],
+  [
+   "p8",
+   "And the waist slab. It carries every step."
+  ],
+  [
+   "out1",
+   "Eight parts. One stair."
+  ],
+  [
+   "out2",
+   "Save this, and send it to someone who's building one."
+  ]
+ ],
+ "hero": "hero",
+ "hook_lines": [
+  "Can you name every",
+  "part of a stair?"
+ ],
+ "hook_hint": "There are 8. Count the ones you know.",
+ "recap_title": "8 parts, 1 stair",
+ "cta": "Save + send to a builder",
+ "parts": [
+  {
+   "key": "p1",
+   "part": "tread",
+   "shot": "steps",
+   "name": "Tread",
+   "def": "The part you step on.",
+   "fact": "U.S. homes: at least 10 in. deep",
+   "zoom": 0.9,
+   "label": "above"
+  },
+  {
+   "key": "p2",
+   "part": "riser",
+   "shot": "steps",
+   "name": "Riser",
+   "def": "The vertical face between treads.",
+   "fact": "U.S. homes: no taller than 7¾ in.",
+   "zoom": 1.0,
+   "label": "above"
+  },
+  {
+   "key": "p3",
+   "part": "nosing",
+   "shot": "nosing",
+   "name": "Nosing",
+   "def": "The tread's front edge, sticking out past the riser.",
+   "fact": "Typically ¾ to 1¼ in.",
+   "label": "above"
+  },
+  {
+   "key": "p4",
+   "part": "landing",
+   "shot": "landing",
+   "name": "Landing",
+   "def": "The flat platform where a stair starts, stops or turns.",
+   "label": "above"
+  },
+  {
+   "key": "p5",
+   "part": "handrail",
+   "shot": "railing",
+   "name": "Handrail",
+   "def": "What your hand holds on the way up.",
+   "fact": "34 to 38 in. above the nosings",
+   "label": "left",
+   "zoom": 0.9,
+   "anchor": [
+    0.27,
+    0.73
+   ],
+   "focus": [
+    0.36,
+    0.66
+   ],
+   "label_gap": 110
+  },
+  {
+   "key": "p6",
+   "part": "balusters",
+   "shot": "railing",
+   "name": "Balusters",
+   "def": "The bars under the rail, spaced so a 4-inch ball can't pass.",
+   "label": "left",
+   "zoom": 0.9,
+   "anchor": [
+    0.05,
+    0.55
+   ],
+   "label_gap": 90
+  },
+  {
+   "key": "p7",
+   "part": "newel",
+   "shot": "railing",
+   "name": "Newel post",
+   "def": "The big post that anchors the railing.",
+   "label": "right",
+   "zoom": 0.9,
+   "anchor": [
+    0.5,
+    0.42
+   ],
+   "label_gap": 110
+  },
+  {
+   "key": "p8",
+   "part": "waist",
+   "shot": "side",
+   "name": "Waist slab",
+   "def": "The sloped concrete slab that carries every step.",
+   "label": "below",
+   "label_dx": 150
+  }
+ ]
+}

@@ -31,8 +31,21 @@
 - Day 14 PM: Where does it go when you flush? (how a septic system works: with no sewer, everything drains through one pipe into a buried tank; inside, solids sink to the bottom as sludge and grease floats to the top as scum; the liquid in the middle flows out into pipes with holes, laid in gravel; it seeps down through the soil, which removes harmful bacteria and viruses; the sludge stays behind, so the tank is pumped every three to five years). Files: `day14/pm-reel.mp4`, key `day14pm`.
 - Day 15 AM: Why put plastic inside a wall? (what a vapor barrier does in a wall: in winter, moisture in warm indoor air pushes out through the wall; at the cold sheathing it turns to water, which can mean mold and rot; so in cold climates a vapor barrier goes on the warm side, behind the drywall; in hot, humid climates the vapor flows the other way, and plastic on the inside would trap it). Files: `day15/am-reel.mp4`, key `day15am`. One video this day: the Backlog had a single topic left.
 
+- Parts 1 (December 17, 2026, morning): Can you name every part of a stair? (parts of a stair: tread, riser, nosing, landing, handrail, balusters, newel post, waist slab). First reel in the "Parts of ..." format. Files: `parts01-stair/reel.mp4`, key `parts01-stair`.
+
 ## Backlog (take the first one that is not done)
-(empty since December 13, 2026. Do not invent topics: the owner has been asked for new ones.)
+Added December 17, 2026. The Backlog had been empty since December 13. On December 17 the owner sent a benchmark reel ("Component of stair": a photoreal stair, one part at a time lit up and labelled) and said to start making posts like it. A topic that starts with "Parts of" is made in that format: see `pipeline/parts/README.md`. The parts in brackets are a starting list, not checked yet: confirm each name against a reputable source and keep the 6 to 9 that matter most.
+
+1. Parts of a roof (ridge, rafter, sheathing, underlayment, shingles, eave, fascia, soffit)
+2. Parts of a wall frame (top plate, stud, bottom plate, header, king stud, jack stud, cripple stud, sill)
+3. Parts of a door (jamb, head, stop, hinge, door slab, threshold, casing, strike plate)
+4. Parts of a foundation (footing, stem wall, slab, rebar, anchor bolt, sill plate, vapor barrier, gravel base)
+5. Parts of a window (head, jamb, sill, sash, stile, rail, glazing, stool and apron)
+6. Parts of a deck (ledger, joist, beam, post, footing, decking, joist hanger, guard)
+7. Parts of a roof truss (top chord, bottom chord, webs, gusset plates, heel, peak, bearing)
+8. Parts of a brick wall (stretcher, header, bed joint, head joint, lintel, weep hole, wall tie, flashing)
+9. Parts of a gutter (gutter, hanger, end cap, outlet, downspout, elbow, strap, splash block)
+10. Parts of a steel beam (flange, web, fillet, stiffener, end plate, bolts)
 
 ## Removed by the owner (do not add back)
 - How a window keeps water out (flashing and sill pan). Removed December 1, 2026: the owner wanted something more entertaining and complex in its place.

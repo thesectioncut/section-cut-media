@@ -1,0 +1,67 @@
+# "Parts of ..." reels
+
+A second video format for @the_section_cut, started on December 17, 2026. The owner sent a benchmark reel ("Component of stair": a photoreal stair with one part at a time outlined in light and labelled) and asked for posts like it.
+
+What it is: one everyday construction object as a photoreal 3D model in a white room. The camera settles on one part at a time. A white glow traces the part, an orange label points at it, and the navy card at the top gives its name and what it does. It ends on a recap of every part, then the save or send prompt.
+
+Why: the benchmark had almost as many saves as likes. People keep a "name the parts" reel as a reference and send it on.
+
+`parts01-stair/reel.mp4` is the reference for look and quality. Match it.
+
+## What stays the same as the section-cut reels
+
+- 1080x1920, 30 fps, H.264 + AAC, 25 to 30 seconds.
+- The same narrator: `kokoro-onnx`, voice `af_heart`, speed 1.0 (`../tts.py`).
+- The hook lands in the first second as on-screen text and voice together. The opening card is the cover.
+- Navy cards `#141B34`, orange `#F7941D`, hint text `#FFC56B`, Poppins, numbered orange badges, the logo and `@the_section_cut`.
+- Every name and number is checked against a building code or another reputable source before it goes on screen. The caption says "typical" and where the numbers come from.
+- Original work only: our own model, script and voice. Learn the format from a benchmark; never copy its footage, wording or music.
+- Posting, captions and the Buffer steps are the same as for any other video.
+
+## What is different
+
+- The picture is a 3D render (Blender's Cycles, on the CPU), not a flat drawing. Concrete, steel, wood and so on should look real; the room is plain white so the object is all there is to look at.
+- 6 to 9 parts. One short line each: the name, then what it is. Aim for about 25 seconds of speech.
+- No arrows and no drawn cut-away. The only graphics over the picture are the glow, the label and its leader line.
+- One label per part, spelled right, on the part it names. (The benchmark showed the same label twice; that is the kind of slip to look for.)
+
+## Files
+
+| File | What it does |
+| --- | --- |
+| `scene_stair.py` | The stair: model, materials, light, camera shots, and which surface is which part. Copy it for a new object. |
+| `compose.py` | Turns the stills, the masks and the narration into the video. The same for every topic. |
+| `specs/parts01-stair.json` | The words: hook, narration, each part's name, line, code fact and where its label goes. |
+
+## How to make one
+
+Install once per session: `pip install bpy kokoro-onnx soundfile cairocffi opencv-python-headless` (add `--break-system-packages` if pip asks). `bpy` is Blender as a Python module and needs no display. Download the two voice files as described in `../README.md`.
+
+Run from `pipeline/parts/`. `R` is a folder for renders and `VO` a folder for the voice, both outside the repository.
+
+```
+python3 scene_<object>.py R mask all 0.9 8        # part masks, a few seconds per shot
+python3 scene_<object>.py R beauty all 0.25 16    # small previews first: check framing and light
+python3 scene_<object>.py R beauty all 0.9 20     # the real stills: about 2 to 4 minutes per shot on two cores
+python3 -I ../tts.py <kokoro-v1.0.onnx> <voices-v1.0.bin> VO af_heart 1.0 specs/<key>.json
+python3 -I compose.py specs/<key>.json R VO OUT frames=1,3.5,6,12   # look at frames before the full video
+python3 -I compose.py specs/<key>.json R VO OUT                      # writes OUT/reel.video.mp4 and OUT/mix.wav
+ffmpeg -i OUT/reel.video.mp4 -i OUT/mix.wav -map 0:v -map 1:a -c:v copy -af "loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100" -c:a aac -b:a 160k -ac 2 -shortest -movflags +faststart reel.mp4
+```
+
+Start the real stills in the background and write the script and caption while they render. Render the masks at the same scale as the stills.
+
+### A new object
+
+1. Check the part names and any numbers first (step 2 of the daily routine). Pick the 6 to 9 parts people are most likely to have heard of or to need, in an order the camera can follow.
+2. Copy `scene_stair.py` to `scene_<object>.py`. Keep the helpers (materials, `box`, `tube`, lights, render settings, the shot loop). Replace the geometry, `PARTS` and `SHOT`.
+   - Model at real size, in metres, from boxes, tubes and extruded profiles. Use real dimensions that meet the code you quote.
+   - `PARTS` maps a part name to the objects that are that part. For a surface of a bigger object (a tread, a riser), add a thin proxy just off the surface with `quad` or `box`; proxies are only rendered in mask mode.
+   - `SHOT` lists the camera angles. Each shot shows up to three parts (red, green and blue in its mask). Give a part its own close shot when it is small. Keep the camera where nothing stands between it and the part.
+   - One shot named `hero` shows the whole object, with clear wall above it for the title card. It is used for the hook and the outro.
+3. Copy the spec. For each part: `key` (`p1`, `p2`, ... matching the narration segments), `part` and `shot` (names from the scene file), `name`, `def` (one line, the same idea as the narration), optional `fact` (a checked number), and optional `label` (`above`, `below`, `left`, `right`), `zoom`, `focus`, `anchor`, `label_dx`, `label_dy` to place things.
+4. Look at a frame for every part before the full video: the glow is on the right surface, the label does not cover the part, nothing sits under the top card or below `y = 1470` (Instagram's own buttons cover the bottom of a reel).
+
+## Topics
+
+"Parts of ..." topics are written that way in `../TOPICS.md` (for example "Parts of a roof"). A topic that does not start with "Parts of" is a section-cut video and uses the scripts one folder up.

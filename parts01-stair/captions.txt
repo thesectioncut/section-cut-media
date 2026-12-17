@@ -1,0 +1,43 @@
+THE SECTION CUT - PARTS 1: PARTS OF A STAIR
+
+First reel in the "Parts of ..." format (December 17, 2026): a photoreal 3D model, one part lit up and labelled at a time. The owner asked for posts in this style after sending a benchmark reel. Files: `parts01-stair/reel.mp4`, key `parts01-stair`.
+
+==============================
+REEL (reel.mp4): reel, also posted as a story with the same file
+==============================
+Can you name every part of a stair? This one has eight.
+
+1. Tread: the part you step on. In a U.S. home the model code asks for at least 10 inches of depth.
+
+2. Riser: the vertical face between two treads. No taller than 7 3/4 inches in a U.S. home, and no riser in a flight more than 3/8 inch different from another. Your feet notice less than that.
+
+3. Nosing: the front edge of the tread, where it sticks out past the riser. Typically 3/4 inch to 1 1/4 inches.
+
+4. Landing: the flat platform where a stair starts, stops or turns.
+
+5. Handrail: what your hand holds. Its top sits 34 to 38 inches above the line of the nosings.
+
+6. Balusters: the bars under the rail. They are spaced so a 4-inch ball cannot pass between them.
+
+7. Newel post: the big post that anchors the railing at the end.
+
+8. Waist slab: on a concrete stair, the sloped slab under the steps. It carries every one of them.
+
+Typical stair. The numbers are from the U.S. model residential code (IRC R311.7 and R312); commercial buildings and local codes differ.
+
+Save this and send it to someone who's building one. Follow @the_section_cut for a new construction detail every day.
+
+#construction #stairs #staircase #concrete #architecture #homeowner #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Can you name every part of a stair?"), about 1 second in (the whole concrete stair with its steel railing, in a white room).
+
+FACTS CHECKED (not for posting)
+- Riser and tread: "The maximum riser height is 7 3/4" and the minimum tread depth shall be 10"": City of Saint Paul handout on IRC R311.7 (2015). Same figures in the 2018 and 2021 IRC handouts read (Knox County; Coeur d'Alene) and in the Florida Building Code, Residential handout from Putnam County, Florida (2026).
+- 3/8 inch: "The greatest riser height within any flight of stairs shall not exceed the smallest by more than 3/8"": the same handouts. "Your feet notice less than that" is our wording, not a quote.
+- Nosing: "A nosing not less than 3/4" and not more than 1 1/4"", and not required where the tread depth is 11 inches or more: Muscatine County and Winnebago County handouts on the IRC. The model's treads are 11 inches with a 1-inch nosing.
+- Handrail height: "not less than 34 inches (864 mm) and not more than 38 inches (965 mm)", measured vertically from the sloped plane adjoining the tread nosings: IRC R311.7.8 as quoted in the Knox County and City of Boise handouts.
+- Balusters: openings that do not allow a 4-inch sphere to pass: IRC R312 as quoted in the same handouts. The IRC allows 4 3/8 inches for guards on the open side of a stair (Stairbuilders and Manufacturers Association visual guide to the 2018 IRC); the reel and caption give the general 4-inch rule, which is the stricter one.
+- Newel post: handrail ends "shall be returned or terminate in newel posts or safety terminals": City of Grinnell and City of Stillwater handouts on the IRC.
+- Landing: a level platform at the top or bottom of a flight; waist slab: "the slab below steps in the stair case", the inclined slab the steps sit on: reinforced-concrete stair design notes (IIT Kharagpur, Version 2 CE, lesson 20; and others).
+- The model: 9 risers of 170 mm (6.7 in), treads of 280 mm (11 in), nosing 25 mm (1 in), handrail top 36 in above the nosing line, balusters with a 3-inch clear gap, waist 150 mm. All inside the figures above. It is a 3D model made for the page, not a photograph, and the railing is simplified (no bottom rail, no fixings).
+- Checked and left out: stringers (a wood or steel stair has them; this concrete stair has a waist slab instead), the soffit, headroom (6 ft 8 in), stair width (36 in), guard height, and the commercial code's figures (riser 4 to 7 in, tread 11 in minimum).
