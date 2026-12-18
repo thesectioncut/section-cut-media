@@ -31,6 +31,8 @@ HINT = (0xFF / 255, 0xC5 / 255, 0x6B / 255)
 WHITE = (1, 1, 1)
 CARD_X, CARD_Y, CARD_W = 60, 250, 960
 FOCUS_Y = 1040            # where a part's centre sits on screen (clear of the card and of Instagram's buttons)
+HOOK_Z = spec.get("hook_zoom", 1.0)     # zoom on the hero still during the hook. Above 1, the hero can be framed
+OUT_Z = spec.get("outro_zoom", 1.06)    # smaller and lower in its still, so the recap card does not cover its top in the outro
 SAFE_BOTTOM = 1470
 
 # ------------------------------------------------------------------ timeline and voice mix
@@ -333,7 +335,7 @@ def frame(t):
     hero = still(spec["hero"]); hh, hw = hero.shape[:2]
     glow = False
     if t < S[0]:                                           # hook: the whole stair and the question
-        img = warp(hero, hero_cam(t / S[0], hw, hh))
+        img = warp(hero, hero_cam(t / S[0], hw, hh, zoom0=HOOK_Z))
         draw_hook(c, t)
     elif t < S_OUT:
         k = part_index(t); p = parts[k]; tau = t - S[k]; u = tau / (E[k] - S[k])
@@ -344,7 +346,7 @@ def frame(t):
             a = ease(tau / 0.55); pc = cam_at(prev, 1.0); cam = tuple(pc[i] + (cam[i] - pc[i]) * a for i in range(3))
         img = warp(still(p["shot"]), cam)
         if not same and tau < 0.2:                         # quick dissolve between camera angles
-            if prev is None: old = warp(hero, hero_cam(1.0, hw, hh))
+            if prev is None: old = warp(hero, hero_cam(1.0, hw, hh, zoom0=HOOK_Z))
             else: old = warp(still(prev["shot"]), cam_at(prev, 1.0))
             img = cv2.addWeighted(old, 1 - tau / 0.2, img, tau / 0.2, 0)
         if k not in labels: labels[k] = label_layout(p, cam_at(p, 0.5), c)
@@ -352,7 +354,7 @@ def frame(t):
         draw_part_card(c, k, tau)
     else:                                                  # outro: recap, then save/send + follow
         tau = t - S_OUT
-        img = warp(hero, hero_cam(min(1.0, tau / (LEN - S_OUT)), hw, hh, zoom0=1.06, dz=-0.06))
+        img = warp(hero, hero_cam(min(1.0, tau / (LEN - S_OUT)), hw, hh, zoom0=OUT_Z, dz=1.0 - OUT_Z))
         if tau < 0.2:
             old = warp(still(parts[-1]["shot"]), cam_at(parts[-1], 1.0)); img = cv2.addWeighted(old, 1 - tau / 0.2, img, tau / 0.2, 0)
         draw_recap(c, tau)

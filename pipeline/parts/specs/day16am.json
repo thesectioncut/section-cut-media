@@ -1,0 +1,144 @@
+{
+ "key": "day16am",
+ "title": "Parts of a Roof",
+ "segments": [
+  [
+   "hook",
+   "Can you name every part of a roof?"
+  ],
+  [
+   "p1",
+   "The rafters. Sloped beams that hold the roof up."
+  ],
+  [
+   "p2",
+   "The ridge. The peak, where the two slopes meet."
+  ],
+  [
+   "p3",
+   "The sheathing. Wood panels nailed over the rafters."
+  ],
+  [
+   "p4",
+   "The underlayment. A second water barrier."
+  ],
+  [
+   "p5",
+   "The shingles. Overlapping rows that shed rain."
+  ],
+  [
+   "p6",
+   "The eave. The edge that hangs past the wall."
+  ],
+  [
+   "p7",
+   "The fascia. The board across the rafter ends."
+  ],
+  [
+   "p8",
+   "And the soffit. The underside of the eave."
+  ],
+  [
+   "out1",
+   "Eight parts. One roof."
+  ],
+  [
+   "out2",
+   "Save this, and send it to someone getting a new roof."
+  ]
+ ],
+ "hero": "hero",
+ "hook_lines": [
+  "Can you name every",
+  "part of a roof?"
+ ],
+ "hook_hint": "There are 8 here. Count the ones you know.",
+ "recap_title": "8 parts, 1 roof",
+ "cta": "Save + send to a homeowner",
+ "parts": [
+  {
+   "key": "p1",
+   "part": "rafters",
+   "shot": "top",
+   "name": "Rafters",
+   "def": "The sloped beams that hold the roof up.",
+   "fact": "Typically 16 or 24 in. apart",
+   "label": "above",
+   "anchor": [
+    0.2,
+    0.3
+   ]
+  },
+  {
+   "key": "p2",
+   "part": "ridge",
+   "shot": "top",
+   "name": "Ridge",
+   "def": "The peak, where the two slopes meet.",
+   "fact": "The rafters meet here, at the ridge board",
+   "label": "above"
+  },
+  {
+   "key": "p3",
+   "part": "sheathing",
+   "shot": "layers",
+   "name": "Sheathing",
+   "def": "The wood panels nailed over the rafters. Also called the roof deck.",
+   "fact": "Usually plywood or OSB",
+   "label": "below",
+   "label_dx": 40,
+   "label_dy": -230
+  },
+  {
+   "key": "p4",
+   "part": "underlayment",
+   "shot": "layers",
+   "name": "Underlayment",
+   "def": "A rolled sheet under the shingles: a second barrier against water.",
+   "fact": "Asphalt felt or a synthetic sheet",
+   "label": "below"
+  },
+  {
+   "key": "p5",
+   "part": "shingles",
+   "shot": "layers",
+   "name": "Shingles",
+   "def": "Small pieces laid in overlapping rows to shed the rain.",
+   "fact": "Asphalt shingles: slopes of 2:12 or steeper",
+   "label": "below"
+  },
+  {
+   "key": "p6",
+   "part": "eave",
+   "shot": "eave",
+   "name": "Eave",
+   "def": "The lower edge of the roof, where it hangs out past the wall.",
+   "label": "below"
+  },
+  {
+   "key": "p7",
+   "part": "fascia",
+   "shot": "under",
+   "name": "Fascia",
+   "def": "The board that covers the ends of the rafters.",
+   "fact": "Gutters hang on it",
+   "label": "right"
+  },
+  {
+   "key": "p8",
+   "part": "soffit",
+   "shot": "under",
+   "name": "Soffit",
+   "def": "The underside of the overhang, between the fascia and the wall.",
+   "fact": "Often vented, to let air into the attic",
+   "label": "below"
+  }
+ ],
+ "gaps": {
+  "part": 0.16,
+  "hook": 0.25,
+  "out": 0.25,
+  "tail": 0.6
+ },
+ "hook_zoom": 1.15
+}

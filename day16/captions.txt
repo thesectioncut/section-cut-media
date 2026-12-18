@@ -1,0 +1,46 @@
+THE SECTION CUT - DAY 16 CAPTIONS (two videos: morning and night)
+
+Both videos are in the "Parts of ..." format (see pipeline/parts/README.md): a photoreal 3D model, one part lit up and labelled at a time.
+
+==============================
+MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file
+Topic: Parts of a roof (rafters, ridge, sheathing, underlayment, shingles, eave, fascia, soffit)
+==============================
+Can you name every part of a roof? This one has eight.
+
+1. Rafters: the sloped beams that hold the roof up. They are typically spaced 16 or 24 inches apart.
+
+2. Ridge: the peak, where the two slopes meet. In a roof framed like this one, the rafters meet there at a ridge board.
+
+3. Sheathing: the wood panels nailed over the rafters, usually plywood or OSB. Also called the roof deck. Asphalt shingles need a solid deck under them.
+
+4. Underlayment: a rolled sheet, asphalt felt or a synthetic one, that goes on before the shingles. It is the second barrier if water gets past them.
+
+5. Shingles: small pieces laid in overlapping rows, so water runs down from one row onto the next. The U.S. model code allows asphalt shingles only on slopes of 2:12 or steeper.
+
+6. Eave: the lower edge of the roof, where it hangs out past the wall.
+
+7. Fascia: the board that covers the ends of the rafters. Gutters hang on it.
+
+8. Soffit: the underside of the overhang, between the fascia and the wall. It is often vented, to let air into the attic.
+
+Typical wood-framed roof with asphalt shingles. The numbers are from the U.S. model residential code (IRC R802 and R905); details vary with climate and local code.
+
+Save this and send it to someone getting a new roof. Follow @the_section_cut for a new construction detail every day.
+
+#construction #roofing #roof #homeowner #carpentry #architecture #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Can you name every part of a roof?"), about 1 second in (a small gable roof on a blue-grey wall, in a white room, with the roofing cut back in steps: bare rafters, sheathing, underlayment, shingles).
+
+FACTS CHECKED, MORNING VIDEO (not for posting)
+- Rafters: "Rafters are the inclined beams that extend from the ridge board to the roof's edges": Angi, "Roof framing parts" (page updated July 9, 2026). "On a sloped roof, these are the angled timbers on the underside": HomeTips, "Roofing terms". Spacing: the rafter span tables of the residential code (Table R802.4.1(1), heading "RAFTER SPACING (inches)") give rows for 12, 16, 19.2 and 24 inches: Seattle Residential Code 2021, Chapter 8 (the IRC as adopted by Seattle). The video says "typically 16 or 24 in. apart", the two common ones.
+- Ridge: "The ridge is the peak where two sloped roof sections meet": HomeTips. "The ridge occurs at the meeting point between two sloped sections of the roof": NewHomeSource, "Common roof terminology" (October 22, 2024). Ridge board: "A ridge board used to connect opposing rafters shall be not less than 1 inch (25 mm) nominal thickness and not less in depth than the cut end of the rafter": Section R802.3, Seattle Residential Code 2021, Chapter 8. The same rule is in the Knox County, Tennessee handout on rafters (2018 IRC).
+- Sheathing: "The structural material over which roofing is applied. Usually plywood, boards, or planks": GAF, "A glossary of roofing terms for homeowners". "Plywood or oriented-strand-board (OSB) sheathing used as a base for securing roofing materials" (under "Deck"): HomeTips. "Roof sheathing consists of boards or panels attached to the rafters": Angi. "Asphalt shingles shall be fastened to solidly sheathed decks": Section R905.2.1, Seattle Residential Code 2021, Chapter 9, and the Residential Code of Ohio (Ohio Admin. Code 4101:8-9-01).
+- Underlayment: "Asphaltic saturated organic or synthetic-based rolled materials": GAF. "Asphalt-impregnated roofing paper that creates a secondary, watertight barrier between many roofing products and the roof deck": HomeTips. The code sets the underlayment rules for asphalt shingles in Section R905.1.1 ("Underlayment shall be applied in accordance with Table R905.1.1(2)"): Seattle Residential Code 2021, Chapter 9. "A second barrier against water" is our wording.
+- Shingles: "A small piece of roofing material designed to be installed in overlapping rows or courses": GAF. Slope: asphalt shingles "shall be used only on roof slopes of 2 units vertical in 12 units horizontal (17-percent slope)" or greater: Section R905.2.2, Seattle Residential Code 2021, Chapter 9; the Ohio code has the same sentence.
+- Eave: "The edge of a roof that overhangs the wall": GAF.
+- Fascia: "The fascia is a horizontal board that runs along the roof's edge, covering the ends of the rafters or trusses" and "is commonly used to attach gutters": Angi. "Often nailed to the ends of trusses or rafters and used to hang gutters": GAF.
+- Soffit: "The exposed area under a roof eave or overhang": GAF. "The soffit is the underside of the roof overhang, connecting the roof's edge to the exterior wall" and "Proper ventilation through the soffit helps regulate temperature and moisture levels": Angi. Attics need ventilation openings: Section R806.1, Seattle Residential Code 2021, Chapter 8 ("shall have cross ventilation for each separate space by ventilating openings protected against the entrance of rain or snow"). Day 7 PM covered how soffit and ridge vents work together.
+- The model: an 8:12 gable roof, 8 feet wide and about 11 feet long, on a low wall. 2x6 rafters at 16 inches on center with a bird's-mouth cut over a double top plate, a 2x8 ridge board (deeper than the rafters' cut ends, as R802.3 asks), 2x6 ceiling joists beside the rafters, 7/16-inch OSB sheathing, a metal drip edge at the eave under the underlayment ("A drip edge shall be provided at eaves and rake edges of shingle roofs": R905.2.8.5, Seattle Residential Code 2021), dark felt underlayment, three-tab asphalt shingles with a 5 5/8-inch exposure and a ridge cap, a 16-inch overhang with a 1x8 fascia and a vented soffit. It is a 3D model made for the page, not a photograph. Simplified: the roofing is cut back in steps so every layer shows; no rake overhang or drip edge at the gable end, no gutter, no nails, no starter strip, no ridge vent, no gable wall above the plates.
+- Checked and left out: the drip edge (drawn, not labelled), the ceiling joists and the bird's-mouth cut (drawn, not labelled), the rake, valleys and hips, flashing (Day 13 AM), ice barrier, and the number of underlayment layers by slope (one layer at 4:12 or steeper, two below that: Table R905.1.1(2)).
+- Pages not read in full: the Seattle code chapters and the Ohio code page are long; the sections quoted above were read word for word. A Florida Division of Emergency Management page of roof terms could not be read. Seattle's code is a city amendment of the IRC, so wording can differ slightly from the model code.

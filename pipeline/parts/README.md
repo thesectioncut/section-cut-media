@@ -30,6 +30,7 @@ Why: the benchmark had almost as many saves as likes. People keep a "name the pa
 | File | What it does |
 | --- | --- |
 | `scene_stair.py` | The stair: model, materials, light, camera shots, and which surface is which part. Copy it for a new object. |
+| `scene_roof.py` | The roof (Day 16 AM): a gable roof with the roofing cut back in steps. Has wood, OSB, felt and shingle materials, `prism` for extruded outlines and `slab` for anything lying on a slope. |
 | `compose.py` | Turns the stills, the masks and the narration into the video. The same for every topic. |
 | `specs/parts01-stair.json` | The words: hook, narration, each part's name, line, code fact and where its label goes. |
 
@@ -60,6 +61,9 @@ Start the real stills in the background and write the script and caption while t
    - `SHOT` lists the camera angles. Each shot shows up to three parts (red, green and blue in its mask). Give a part its own close shot when it is small. Keep the camera where nothing stands between it and the part.
    - One shot named `hero` shows the whole object, with clear wall above it for the title card. It is used for the hook and the outro.
 3. Copy the spec. For each part: `key` (`p1`, `p2`, ... matching the narration segments), `part` and `shot` (names from the scene file), `name`, `def` (one line, the same idea as the narration), optional `fact` (a checked number), and optional `label` (`above`, `below`, `left`, `right`), `zoom`, `focus`, `anchor`, `label_dx`, `label_dy` to place things.
+   - Two optional keys at the top of the spec frame the `hero` still: `hook_zoom` (default 1.0) zooms in during the hook, and `outro_zoom` (default 1.06) sets the zoom the outro starts from. The recap card reaches down to about `y = 770`, so for a wide object (a roof, a wall) frame the hero with its top no higher than 44% of the way down the still and set `hook_zoom` to about 1.15 to 1.25: the object is large under the title card and still clear of the recap card at the end.
+   - `gaps` in the spec shortens the pauses (`part`, `hook`, `out`, `tail`, in seconds) to keep the video inside 25 to 30 seconds.
+   - To try camera angles without editing the scene file, pass them in the `SHOTS_JSON` environment variable (see `scene_roof.py`).
 4. Look at a frame for every part before the full video: the glow is on the right surface, the label does not cover the part, nothing sits under the top card or below `y = 1470` (Instagram's own buttons cover the bottom of a reel).
 
 ## Topics
