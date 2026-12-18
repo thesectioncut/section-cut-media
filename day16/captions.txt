@@ -44,3 +44,46 @@ FACTS CHECKED, MORNING VIDEO (not for posting)
 - The model: an 8:12 gable roof, 8 feet wide and about 11 feet long, on a low wall. 2x6 rafters at 16 inches on center with a bird's-mouth cut over a double top plate, a 2x8 ridge board (deeper than the rafters' cut ends, as R802.3 asks), 2x6 ceiling joists beside the rafters, 7/16-inch OSB sheathing, a metal drip edge at the eave under the underlayment ("A drip edge shall be provided at eaves and rake edges of shingle roofs": R905.2.8.5, Seattle Residential Code 2021), dark felt underlayment, three-tab asphalt shingles with a 5 5/8-inch exposure and a ridge cap, a 16-inch overhang with a 1x8 fascia and a vented soffit. It is a 3D model made for the page, not a photograph. Simplified: the roofing is cut back in steps so every layer shows; no rake overhang or drip edge at the gable end, no gutter, no nails, no starter strip, no ridge vent, no gable wall above the plates.
 - Checked and left out: the drip edge (drawn, not labelled), the ceiling joists and the bird's-mouth cut (drawn, not labelled), the rake, valleys and hips, flashing (Day 13 AM), ice barrier, and the number of underlayment layers by slope (one layer at 4:12 or steeper, two below that: Table R905.1.1(2)).
 - Pages not read in full: the Seattle code chapters and the Ohio code page are long; the sections quoted above were read word for word. A Florida Division of Emergency Management page of roof terms could not be read. Seattle's code is a city amendment of the IRC, so wording can differ slightly from the model code.
+
+==============================
+NIGHT VIDEO (pm-reel.mp4): reel, also posted as a story with the same file
+Topic: Parts of a wall frame (bottom plate, studs, top plate, king stud, jack stud, header, sill, cripple studs)
+==============================
+Can you name every part of a wall frame? This one has eight.
+
+1. Bottom plate: the board along the floor. Every stud stands on it. Also called the sole plate.
+
+2. Studs: the vertical boards that hold the wall up. They are typically spaced 16 or 24 inches apart, center to center.
+
+3. Top plate: the board across the top of the studs. On load-bearing walls it is usually doubled, and the second layer overlaps at the corners to tie the walls together.
+
+4. King stud: a full-height stud on each side of a window or door opening.
+
+5. Jack stud: a shorter stud fixed to the king stud. It holds up the end of the header. Also called a trimmer.
+
+6. Header: the beam over the opening. It picks up the load from above and hands it to the jack studs.
+
+7. Sill: the board across the bottom of a window opening. Also called a rough sill or a saddle.
+
+8. Cripple studs: the short studs above a header or below a sill.
+
+Typical 2x4 wall in a U.S. wood-framed house. The spacing and the double top plate are from the U.S. model residential code (IRC R602); header sizes and details vary with the load and local code.
+
+Save this and send it to someone planning a remodel. Follow @the_section_cut for a new construction detail every day.
+
+#construction #framing #carpentry #homeowner #remodel #architecture #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Can you name every part of a wall frame?"), about 1 second in (a bare 2x4 stud wall with a window opening, standing on a wood floor platform in a white room).
+
+FACTS CHECKED, NIGHT VIDEO (not for posting)
+- Bottom plate: "the bottom plate (sometimes called "sole plate")": Fine Homebuilding, "Anatomy of a Load-Bearing Wood-Framed Wall". "Sole Plate: The bottom horizontal member of a frame wall": Hometime glossary (pbs.org/hometime). "Plate: Horizontal framing members at the top and bottom of a wall that the studs nail to": JLC, "Framing Rough Openings". The code: "Studs shall have full bearing on a nominal 2-by (51 mm) or larger plate or sill": Section R602.3.4, Seattle Residential Code 2018, Chapter 6 (the IRC as adopted by Seattle).
+- Studs: "The vertical framing members, wood or steel, in a wall": Hometime glossary. "Studs are wall-height 2x4s or 2x6s": Fine Homebuilding. Spacing: "Common on-center spacings ... are 16 in. and 24 in.": Fine Homebuilding. "2X studs 16" or 24" O.C.": City of Grand Rapids, Minnesota, "Basic wood framing" handout (2015 Minnesota code). The code table for studs (Table R602.3(5), Seattle Residential Code 2018) lists 2x4 bearing walls at 24 inches when they carry a roof and ceiling only and 16 inches when they also carry one floor.
+- Top plate: "The top horizontal member of a frame wall": Hometime glossary. "Wood stud walls shall be capped with a double top plate installed to provide overlapping at corners and intersections with bearing partitions": Section R602.3.2, Seattle Residential Code 2018, Chapter 6. "Double top plates are most common on exterior or interior load-bearing walls": Fine Homebuilding. "Doubled, to tie the walls together" is our short form of the code sentence.
+- King stud: "The outer, full-height studs on either side of a window or door opening": Hometime glossary. "King stud: Full height vertical framing members that the jacks attach to": JLC.
+- Jack stud: "Shorter studs that support the ends of a header, which in turn supports the load of the studs above the opening. Also called trimmers": Hometime glossary. "Jacks, sometimes called trimmers, are studs cut to length to fit under each end of a header": Fine Homebuilding.
+- Header: "A header is a simple beam sized to support the load above the opening it spans": Fine Homebuilding. "Header: Horizontal framing member that forms the top of the rough opening": JLC. Header spans come from tables in the code (Section R602.7, Seattle Residential Code 2018), which also give the number of jack studs needed at each end.
+- Sill: "A saddle (also called a sill or rough sill) forms the bottom of a window rough" opening: Fine Homebuilding. "Rough sill: Horizontal framing member at the bottom of a window RO, often doubled": JLC.
+- Cripple studs: "A shortened stud used to fill around an opening, usually under a window opening or over a door opening. Also called a cripple": Hometime glossary. "Cripple: Short studs that fill in under a rough sill": JLC.
+- The model: a 2x4 wall about 8 feet long and 97 inches tall, on the edge of a framed floor (OSB subfloor over 2x10 joists). Studs at 16 inches on center, one bottom plate and a double top plate. A window opening about 31 inches wide with one jack stud and one king stud each side, a header of two 2x8s on edge with a spacer, short cripples above it, a single rough sill and three cripples below. It is a 3D model made for the page, not a photograph. The header size and the single jack studs are drawn to show the parts, not taken from the code's span tables. Simplified: no nails, no sheathing, bracing or blocking, no anchor bolts, and the top plates are not lapped onto another wall.
+- Checked and left out: the difference between a sill plate (on the foundation) and a sole plate, sheathing and bracing, fire blocking, corner framing, and the exact wording of Section R602.7.5 (supports for headers), which was not in the part of the code chapter that was read.
+- Pages not read in full: the Seattle code chapter is long; the sections quoted above were read word for word. A North Carolina interpretation (2018 NC Residential Code) adds that "King studs shall extend full height from sole plate to top plate of the wall"; that footnote was not in the Seattle text read.

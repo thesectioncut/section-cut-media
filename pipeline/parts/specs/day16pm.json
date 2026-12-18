@@ -1,0 +1,154 @@
+{
+ "key": "day16pm",
+ "title": "Parts of a Wall Frame",
+ "segments": [
+  [
+   "hook",
+   "Can you name every part of a wall frame?"
+  ],
+  [
+   "p1",
+   "The bottom plate. Every stud stands on it."
+  ],
+  [
+   "p2",
+   "The studs. Sixteen or twenty-four inches apart."
+  ],
+  [
+   "p3",
+   "The top plate. Doubled, to tie the walls together."
+  ],
+  [
+   "p4",
+   "The king stud. Full height, beside an opening."
+  ],
+  [
+   "p5",
+   "The jack stud. It holds up the header."
+  ],
+  [
+   "p6",
+   "The header. A beam that carries the load above."
+  ],
+  [
+   "p7",
+   "The sill. The bottom of a window opening."
+  ],
+  [
+   "p8",
+   "And the cripples. Short studs, above and below."
+  ],
+  [
+   "out1",
+   "Eight parts. One wall."
+  ],
+  [
+   "out2",
+   "Save this, and send it to someone planning a remodel."
+  ]
+ ],
+ "hero": "hero",
+ "hook_lines": [
+  "Can you name every part",
+  "of a wall frame?"
+ ],
+ "hook_hint": "There are 8 here. Count the ones you know.",
+ "recap_title": "8 parts, 1 wall",
+ "cta": "Save + send to a remodeler",
+ "gaps": {
+  "part": 0.16,
+  "hook": 0.25,
+  "out": 0.25,
+  "tail": 0.6
+ },
+ "parts": [
+  {
+   "key": "p1",
+   "part": "bottom_plate",
+   "shot": "low",
+   "name": "Bottom plate",
+   "def": "The board along the floor. Every stud stands on it.",
+   "fact": "Also called the sole plate",
+   "label": "below"
+  },
+  {
+   "key": "p2",
+   "part": "studs",
+   "shot": "wide_l",
+   "name": "Studs",
+   "def": "The vertical boards that hold the wall up.",
+   "fact": "Typically 16 or 24 in. apart, center to center",
+   "label": "below",
+   "anchor": [
+    0.87,
+    0.85
+   ]
+  },
+  {
+   "key": "p3",
+   "part": "top_plate",
+   "shot": "high",
+   "name": "Top plate",
+   "def": "The board across the top of the studs.",
+   "fact": "Doubled, to tie the walls together",
+   "label": "below"
+  },
+  {
+   "key": "p4",
+   "part": "king",
+   "shot": "open",
+   "name": "King stud",
+   "def": "A full-height stud on each side of an opening.",
+   "label": "below",
+   "anchor": [
+    1.0,
+    0.85
+   ]
+  },
+  {
+   "key": "p5",
+   "part": "jack",
+   "shot": "open",
+   "name": "Jack stud",
+   "def": "A shorter stud that holds up the end of the header.",
+   "fact": "Also called a trimmer",
+   "label": "below",
+   "anchor": [
+    1.0,
+    0.85
+   ]
+  },
+  {
+   "key": "p6",
+   "part": "header",
+   "shot": "head",
+   "name": "Header",
+   "def": "The beam over a window or door. It carries the load above.",
+   "label": "below"
+  },
+  {
+   "key": "p7",
+   "part": "sill",
+   "shot": "sill",
+   "name": "Sill",
+   "def": "The board across the bottom of a window opening.",
+   "fact": "Also called a rough sill or saddle",
+   "label": "above"
+  },
+  {
+   "key": "p8",
+   "part": "cripples",
+   "shot": "wide_l",
+   "name": "Cripple studs",
+   "def": "Short studs above a header or below a sill.",
+   "label": "below",
+   "anchor": [
+    0.5,
+    0.68
+   ],
+   "label_dy": -566
+  }
+ ],
+ "hook_zoom": 1.12,
+ "outro_zoom": 1.03
+}

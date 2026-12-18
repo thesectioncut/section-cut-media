@@ -31,6 +31,7 @@ Why: the benchmark had almost as many saves as likes. People keep a "name the pa
 | --- | --- |
 | `scene_stair.py` | The stair: model, materials, light, camera shots, and which surface is which part. Copy it for a new object. |
 | `scene_roof.py` | The roof (Day 16 AM): a gable roof with the roofing cut back in steps. Has wood, OSB, felt and shingle materials, `prism` for extruded outlines and `slab` for anything lying on a slope. |
+| `scene_wall.py` | The wall frame (Day 16 PM): a stud wall with a window opening. Every part is its own object, so it needs no proxies; its wood material gives each board its own tone and grain. |
 | `compose.py` | Turns the stills, the masks and the narration into the video. The same for every topic. |
 | `specs/parts01-stair.json` | The words: hook, narration, each part's name, line, code fact and where its label goes. |
 
