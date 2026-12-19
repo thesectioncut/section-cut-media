@@ -33,6 +33,7 @@ Why: the benchmark had almost as many saves as likes. People keep a "name the pa
 | `scene_roof.py` | The roof (Day 16 AM): a gable roof with the roofing cut back in steps. Has wood, OSB, felt and shingle materials, `prism` for extruded outlines and `slab` for anything lying on a slope. |
 | `scene_wall.py` | The wall frame (Day 16 PM): a stud wall with a window opening. Every part is its own object, so it needs no proxies; its wood material gives each board its own tone and grain. |
 | `scene_door.py` | The door (Day 17 AM): a front door standing open in its frame, in a short piece of wall with lap siding, seen from outside. Has paint, painted-siding, brass and aluminium materials, a slab that is built closed and then swung open on its hinge pin, and a `mask_only` shot for a second mask from one camera. |
+| `scene_foundation.py` | The foundation (Day 17 PM): a block of a stem-wall foundation with a slab floor, cut out of the ground, with the floor layers cut back in steps. Has soil, crushed-stone, plastic-sheet, rebar and threaded-bolt materials; the gravel is a few thousand small stones in one mesh, each with its own grey. |
 | `compose.py` | Turns the stills, the masks and the narration into the video. The same for every topic. |
 | `specs/parts01-stair.json` | The words: hook, narration, each part's name, line, code fact and where its label goes. |
 
@@ -67,6 +68,7 @@ Start the real stills in the background and write the script and caption while t
    - A tall part (a door slab, a jamb) is shown with its whole still on screen, so frame it in the still where it should sit in the video: between about 32% and 75% of the way down, clear of the top card and of Instagram's buttons.
    - When two parts overlap in one view (the head of a door frame and the stop fixed to it), give the second one a shot of its own with the same camera and `mask_only=True` in the scene file, and point to it from the spec with `"mask": "<that shot>"` beside `"shot"`. Only the mask is rendered for it.
    - A small part that is shown zoomed in (a hinge, a strike plate) looks soft at scale 0.9. Render that one shot, still and mask, at scale 1.5 and set the part's `zoom` to about 1.0; the stills do not have to be the same size.
+   - Check how the voice says an unusual word before the full render (`kokoro_onnx.tokenizer.Tokenizer().phonemize(text, "en-us")` prints the sounds). It stresses "rebar" on the second syllable; spelling it "reebar" in `segments` fixes that. `segments` is only read aloud, never shown.
    - `gaps` in the spec shortens the pauses (`part`, `hook`, `out`, `tail`, in seconds) to keep the video inside 25 to 30 seconds.
    - To try camera angles without editing the scene file, pass them in the `SHOTS_JSON` environment variable (see `scene_roof.py`).
 4. Look at a frame for every part before the full video: the glow is on the right surface, the label does not cover the part, nothing sits under the top card or below `y = 1470` (Instagram's own buttons cover the bottom of a reel).

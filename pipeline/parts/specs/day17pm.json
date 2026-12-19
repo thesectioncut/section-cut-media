@@ -1,0 +1,151 @@
+{
+ "key": "day17pm",
+ "title": "Parts of a Foundation",
+ "segments": [
+  [
+   "hook",
+   "Can you name every part of a foundation?"
+  ],
+  [
+   "p1",
+   "The footing. The wide base that spreads the load."
+  ],
+  [
+   "p2",
+   "The reebar. Steel inside the concrete."
+  ],
+  [
+   "p3",
+   "The stem wall. It carries the house walls."
+  ],
+  [
+   "p4",
+   "The gravel base. It drains under the slab."
+  ],
+  [
+   "p5",
+   "The vapor barrier. Plastic that blocks moisture."
+  ],
+  [
+   "p6",
+   "The slab. The concrete floor."
+  ],
+  [
+   "p7",
+   "The anchor bolts. Set into the concrete."
+  ],
+  [
+   "p8",
+   "And the sill plate. The first wood, bolted down."
+  ],
+  [
+   "out1",
+   "Eight parts. One foundation."
+  ],
+  [
+   "out2",
+   "Save this, and send it to someone building a house."
+  ]
+ ],
+ "hero": "hero",
+ "hook_lines": [
+  "Can you name every part",
+  "of a foundation?"
+ ],
+ "hook_hint": "There are 8 here. Count the ones you know.",
+ "recap_title": "8 parts, 1 foundation",
+ "cta": "Save + send to a builder",
+ "gaps": {
+  "part": 0.14,
+  "hook": 0.25,
+  "out": 0.25,
+  "tail": 0.6
+ },
+ "parts": [
+  {
+   "key": "p1",
+   "part": "footing",
+   "shot": "base",
+   "name": "Footing",
+   "def": "The wide concrete base. It spreads the weight of the house onto the soil.",
+   "fact": "Typically at least 12 in. wide and 6 in. thick",
+   "label": "below"
+  },
+  {
+   "key": "p2",
+   "part": "rebar",
+   "shot": "base",
+   "name": "Rebar",
+   "def": "Steel bars cast inside the concrete to reinforce it.",
+   "fact": "No. 4 bar, shown here, is 1/2 in. across",
+   "label": "right"
+  },
+  {
+   "key": "p3",
+   "part": "stem",
+   "shot": "base",
+   "name": "Stem wall",
+   "def": "The concrete wall that joins the footing to the walls of the house.",
+   "fact": "Also called the foundation wall",
+   "label": "above"
+  },
+  {
+   "key": "p4",
+   "part": "gravel",
+   "shot": "layers",
+   "name": "Gravel base",
+   "def": "A layer of gravel or crushed stone under the slab. It lets water drain.",
+   "fact": "Typically 4 in. thick",
+   "label": "below"
+  },
+  {
+   "key": "p5",
+   "part": "vapor",
+   "shot": "layers",
+   "name": "Vapor barrier",
+   "def": "A plastic sheet under the slab. It stops moisture rising from the ground.",
+   "fact": "Usually polyethylene",
+   "label": "below"
+  },
+  {
+   "key": "p6",
+   "part": "slab",
+   "shot": "layers",
+   "name": "Slab",
+   "def": "The concrete floor of the house.",
+   "fact": "At least 3 1/2 in. thick",
+   "label": "below"
+  },
+  {
+   "key": "p7",
+   "part": "bolts",
+   "shot": "top",
+   "name": "Anchor bolts",
+   "def": "Threaded steel bolts set into the concrete. They hold the sill plate down.",
+   "fact": "Typically 1/2 in. bolts, no more than 6 ft apart",
+   "label": "above",
+   "zoom": 0.95,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "anchor": [
+    1.0,
+    0.55
+   ],
+   "thin": true
+  },
+  {
+   "key": "p8",
+   "part": "sill",
+   "shot": "top",
+   "name": "Sill plate",
+   "def": "The first piece of wood on the foundation. The walls are built on it.",
+   "fact": "Pressure-treated, to resist rot",
+   "label": "below",
+   "zoom": 0.66
+  }
+ ],
+ "hook_zoom": 1.1,
+ "tts_note": "\"reebar\" in the narration is spelled that way on purpose: the voice says \"rebar\" with the stress on the second syllable. On screen it is Rebar."
+}
