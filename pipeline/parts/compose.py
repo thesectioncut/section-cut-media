@@ -85,8 +85,9 @@ def still(name):
 shots = json.load(open(os.path.join(REN, "shots.json")))
 for p in parts:
     im = still(p["shot"]); hs, ws = im.shape[:2]
-    m = cv2.imread(os.path.join(REN, f"{p['shot']}.mask.png"), cv2.IMREAD_COLOR)
-    ch = shots[p["shot"]].index(p["part"])                 # 0, 1, 2 = red, green, blue
+    mk = p.get("mask", p["shot"])                          # "mask": a mask from another shot with the same camera
+    m = cv2.imread(os.path.join(REN, f"{mk}.mask.png"), cv2.IMREAD_COLOR)
+    ch = shots[mk].index(p["part"])                        # 0, 1, 2 = red, green, blue
     b = (m[:, :, 2 - ch] > 127).astype(np.uint8)
     other = [c for c in range(3) if c != 2 - ch]
     b[(m[:, :, other[0]] > 127) | (m[:, :, other[1]] > 127)] = 0     # where two parts overlap, neither

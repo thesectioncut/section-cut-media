@@ -1,0 +1,155 @@
+{
+ "key": "day17am",
+ "title": "Parts of a Door",
+ "segments": [
+  [
+   "hook",
+   "Can you name every part of a door?"
+  ],
+  [
+   "p1",
+   "The door slab. The part that swings."
+  ],
+  [
+   "p2",
+   "The jambs. The two sides of the frame."
+  ],
+  [
+   "p3",
+   "The hinges. A standard door has three."
+  ],
+  [
+   "p4",
+   "The head. The top of the frame."
+  ],
+  [
+   "p5",
+   "The stop. The door closes against it."
+  ],
+  [
+   "p6",
+   "The strike plate. Where the latch catches."
+  ],
+  [
+   "p7",
+   "The threshold. The strip you step over."
+  ],
+  [
+   "p8",
+   "And the casing. Trim that covers the gap."
+  ],
+  [
+   "out1",
+   "Eight parts. One door."
+  ],
+  [
+   "out2",
+   "Save this, and send it to someone hanging a door."
+  ]
+ ],
+ "hero": "hero",
+ "hook_lines": [
+  "Can you name every",
+  "part of a door?"
+ ],
+ "hook_hint": "There are 8 here. Count the ones you know.",
+ "recap_title": "8 parts, 1 door",
+ "cta": "Save + send to a DIYer",
+ "gaps": {
+  "part": 0.16,
+  "hook": 0.25,
+  "out": 0.25,
+  "tail": 0.6
+ },
+ "parts": [
+  {
+   "key": "p1",
+   "part": "slab",
+   "shot": "door",
+   "name": "Door slab",
+   "def": "The door itself: the part that swings open and closed.",
+   "fact": "Also called the door panel",
+   "label": "below",
+   "label_dy": -200
+  },
+  {
+   "key": "p2",
+   "part": "jamb",
+   "shot": "hinge",
+   "name": "Jambs",
+   "def": "The two vertical sides of the door frame.",
+   "fact": "The hinges and the strike plate are fixed to them",
+   "label": "left"
+  },
+  {
+   "key": "p3",
+   "part": "hinges",
+   "shot": "hinge",
+   "name": "Hinges",
+   "def": "They hold the slab to the jamb and let it swing.",
+   "fact": "Standard-size doors typically have three",
+   "label": "right",
+   "zoom": 1.0,
+   "focus": [
+    0.5,
+    0.06
+   ],
+   "anchor": [
+    0.5,
+    0.05
+   ]
+  },
+  {
+   "key": "p4",
+   "part": "head",
+   "shot": "corner",
+   "name": "Head",
+   "def": "The top of the door frame, across the two jambs.",
+   "fact": "Also called the head jamb",
+   "label": "below"
+  },
+  {
+   "key": "p5",
+   "part": "stop",
+   "shot": "corner",
+   "name": "Stop",
+   "def": "The strip on the frame that the door closes against.",
+   "fact": "It keeps the door from swinging through",
+   "label": "right",
+   "mask": "corner_stop",
+   "anchor": [
+    0.0,
+    0.45
+   ]
+  },
+  {
+   "key": "p6",
+   "part": "strike",
+   "shot": "latch",
+   "name": "Strike plate",
+   "def": "The metal plate on the jamb. The latch closes into it.",
+   "fact": "It also strengthens the frame",
+   "label": "below",
+   "zoom": 0.9
+  },
+  {
+   "key": "p7",
+   "part": "threshold",
+   "shot": "sill",
+   "name": "Threshold",
+   "def": "The raised strip across the bottom of the doorway.",
+   "fact": "On an exterior door, it caps the sill",
+   "label": "below"
+  },
+  {
+   "key": "p8",
+   "part": "casing",
+   "shot": "hero",
+   "name": "Casing",
+   "def": "The trim around the frame. It covers the gap between the frame and the wall.",
+   "fact": "Outside, also called exterior trim or brickmould",
+   "label": "right"
+  }
+ ],
+ "hook_zoom": 1.12
+}

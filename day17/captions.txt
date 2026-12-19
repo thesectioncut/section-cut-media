@@ -1,0 +1,48 @@
+THE SECTION CUT - DAY 17 CAPTIONS (two videos: morning and night)
+
+Both videos are in the "Parts of ..." format (see pipeline/parts/README.md): a photoreal 3D model, one part lit up and labelled at a time.
+
+==============================
+MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file
+Topic: Parts of a door (door slab, jambs, hinges, head, stop, strike plate, threshold, casing)
+==============================
+Can you name every part of a door? This one has eight.
+
+1. Door slab: the door itself, the part that swings open and closed. Also called the door panel.
+
+2. Jambs: the two vertical sides of the door frame. The hinges are fixed to one and the strike plate to the other.
+
+3. Hinges: they hold the slab to the jamb and let it swing. A standard-size door typically has three; bigger doors get more.
+
+4. Head: the top of the frame, across the two jambs. Also called the head jamb.
+
+5. Stop: the strip on the frame that the door closes against. It keeps the door from swinging through the opening.
+
+6. Strike plate: the metal plate on the jamb. The latch closes into it, and it strengthens the frame at that spot.
+
+7. Threshold: the raised strip across the bottom of the doorway. On an exterior door it caps the sill, the bottom piece of the frame.
+
+8. Casing: the trim around the frame. It covers the gap between the frame and the wall. On the outside it is also called exterior trim or brickmould.
+
+A typical front door in a wood-framed wall, seen from outside. The names follow door makers' glossaries; a few of them change from maker to maker and from region to region.
+
+Save this and send it to someone hanging a door. Follow @the_section_cut for a new construction detail every day.
+
+#construction #doors #carpentry #homeowner #diy #architecture #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Can you name every part of a door?"), about 1 second in (a navy front door standing open in a white frame, in a short piece of wall with grey lap siding, in a white room).
+
+FACTS CHECKED, MORNING VIDEO (not for posting)
+- Door slab: "A door panel, sometimes called a slab, refers to the whole part of the door that swings back and forth": Marvin, "Parts of a door" (marvin.com/blog/parts-of-a-door). "The door slab—or door panel—is the main rectangle that swings back and forth": Angi, "Parts of a door" (updated July 8, 2026). "It's the part of the door that swings open (operates)": Andersen, "What are the parts of a front door called?".
+- Jambs: "Side jamb: The side parts of the door frame": Andersen. "Two side jambs make up the vertical components of the door frame": Marvin. "The vertical frame member forming the perimeter of a frame": Steel Door Institute, "Hollow Metal Door Nomenclature" (terms from SDI 134-2026). Some sources use "jamb" for all three sides: "The door jamb includes the two vertical and one horizontal piece that immediately frames the door slab": Angi; Hunker, "Parts of a door frame" (updated October 4, 2021) says the same. The video uses the narrower meaning and names the top piece separately.
+- Hinges: "This is the piece of hardware that allows the door to swing open and closed" and "Standard sized doors have three hinges, but larger doors will have four or more": Marvin. "The jointed piece of hardware that attaches the panel to the frame": Andersen. "A mechanical bearing device that connects a door to its frame": Steel Door Institute. The number three comes from Marvin only; no other page read gave a count, so the card says "typically".
+- Head: "Head jamb: The top of the door frame": Andersen. "The top horizontal section of a door or window frame is called the head jamb": Marvin. "The horizontal member which forms the top of a frame. Also referred to as Header": Steel Door Institute.
+- Stop: "Stops are narrow strips nailed to the faces of the side and head jambs" and "Their purpose is to stop the door from swinging the wrong way": Hunker. "Door stop moulding is attached to a door frame" and it "prevents the panel from swinging right through the opening": Marvin. "The distance between the frame stop and the face of the door when the door is in the closed position" (under "Stop clearance"): Steel Door Institute.
+- Strike plate: "A plate or assembly mounted to the door frame or inactive leaf of pair, designed to receive and support the latch-bolt": Steel Door Institute. "Strike plate: The metal plate in the door jamb that strengthens the frame where deadbolt and mortise plate meet": Andersen. "Strike plates add strength to door frames, which help prevent a forced entry": Marvin. "it's where the barrel of the knob or deadbolt latches when the door is closed": Hunker.
+- Threshold: "A threshold is the protective cap that covers the sill" and "Sills are the bottom component of a door frame": Marvin. "A threshold goes over the top of the sill": Angi. "Sill: The horizontal piece at the bottom of a door frame": Andersen. Hunker treats the two words as one part ("It's also known as the threshold, and you typically find it only on exterior doors"); the video follows the door makers.
+- Casing: "Casing (n.) Material attached to a door or window frame to conceal the space between the frame and wall": Door and Hardware Institute, "Glossary of Architectural Hardware Terms" (2019). "Interior or exterior trim designed to conceal the joint or gap between two components": Simpson Door glossary. "Brick mould (or exterior trim): The decorative trim on the exterior that runs around the perimeter of the door": Andersen. "Brick mould is an exterior casing trim": Marvin.
+- The model: a door 36 inches wide, 80 inches tall and 1 3/4 inches thick, hung on three 4-inch hinges and standing open into the house, seen from outside. A wood frame 4 9/16 inches deep with a stop on both jambs and the head, an aluminium sill with an oak threshold, a lever handle with a latch and its strike plate, flat exterior casing, and a short piece of 2x4 wall with OSB sheathing and lap siding. It is a 3D model made for the page, not a photograph. The door size and hinge size are what the model was drawn at; they were not checked against a source and are not stated in the video. When the jambs and the head are lit up, the stop on them is lit with them: on many exterior frames the stop is cut into the jamb itself.
+- Simplified: no weatherstripping, door sweep, deadbolt, flashing, drip cap, shims or nails; the jambs run down past the ends of the sill instead of sitting on it; nothing is built on the inside of the wall.
+- Checked and left out: the sill as a part of its own, weatherstripping and the door sweep, the lockset, latch and deadbolt, stiles, rails, panels and mullions, and "prehung".
+- Pages not read in full: only the first two thirds of Pella's "Parts of a door" page could be read word for word, so it is not quoted. The Door and Hardware Institute glossary is long; only its entries from A to C were read word for word. Masonite's glossary redirected to another site and was not read.
+
