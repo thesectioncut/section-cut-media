@@ -34,6 +34,7 @@ Why: the benchmark had almost as many saves as likes. People keep a "name the pa
 | `scene_wall.py` | The wall frame (Day 16 PM): a stud wall with a window opening. Every part is its own object, so it needs no proxies; its wood material gives each board its own tone and grain. |
 | `scene_door.py` | The door (Day 17 AM): a front door standing open in its frame, in a short piece of wall with lap siding, seen from outside. Has paint, painted-siding, brass and aluminium materials, a slab that is built closed and then swung open on its hinge pin, and a `mask_only` shot for a second mask from one camera. |
 | `scene_foundation.py` | The foundation (Day 17 PM): a block of a stem-wall foundation with a slab floor, cut out of the ground, with the floor layers cut back in steps. Has soil, crushed-stone, plastic-sheet, rebar and threaded-bolt materials; the gravel is a few thousand small stones in one mesh, each with its own grey. |
+| `scene_window.py` | The window (Day 18 AM): a double-hung wood window with its lower sash raised, in a short piece of wall, seen from inside. Has a see-through glass material (one face per pane, two panes per sash), a second wood tone for the frame, and `prism_z` for a flat outline pushed upwards (the stool). |
 | `compose.py` | Turns the stills, the masks and the narration into the video. The same for every topic. |
 | `specs/parts01-stair.json` | The words: hook, narration, each part's name, line, code fact and where its label goes. |
 

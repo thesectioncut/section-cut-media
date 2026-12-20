@@ -1,0 +1,47 @@
+THE SECTION CUT - DAY 18 CAPTIONS (two videos: morning and night)
+
+Both videos are in the "Parts of ..." format (see pipeline/parts/README.md): a photoreal 3D model, one part lit up and labelled at a time.
+
+==============================
+MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file
+Topic: Parts of a window (sash, stiles, rails, glazing, head, jambs, sill, stool)
+==============================
+Can you name every part of a window? This one has eight.
+
+1. Sash: the frame that holds the glass, and the part that opens and closes. A double-hung window like this one has two, and both slide up and down.
+
+2. Stiles: the two vertical sides of a sash.
+
+3. Rails: the horizontal top and bottom of a sash. The two rails that meet in the middle of a double-hung window are the check rails.
+
+4. Glazing: another word for the glass. Most windows today have at least two panes.
+
+5. Head: the top of the window frame. Also called the head jamb.
+
+6. Jambs: the two vertical sides of the frame. They run from the head down to the sill.
+
+7. Sill: the bottom of the frame. It slopes to the outside so water runs off.
+
+8. Stool: the ledge on the inside, at the bottom of the window. Most people call it the sill. The trim under it is the apron.
+
+A typical double-hung wood window, seen from inside with the lower sash raised. The names follow window makers' glossaries; a few of them change from maker to maker and from region to region.
+
+Save this and send it to someone replacing a window. Follow @the_section_cut for a new construction detail every day.
+
+#construction #windows #carpentry #homeowner #diy #architecture #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Can you name every part of a window?"), about 1 second in (a wood double-hung window with white trim, its lower sash raised, in a short piece of blue wall in a white room).
+
+FACTS CHECKED, MORNING VIDEO (not for posting)
+- Sash: "The part of the window that holds the glass and opens and closes is called the sash": Marvin, "Parts of a window" (marvin.com/blog/parts-of-a-window). "The window sash is the part of the window that holds the glass panes in place" and "The sash can either be fixed, staying in one place, or operable, allowing it to move for ventilation": Milgard, "Parts of a window: everything you need to know" (published June 20, 2024, updated December 24, 2025). "The sash is the moving frame around the window pane": Angi, "Parts of a double-hung window" (updated July 31, 2026). Double-hung: "Venting upper and lower sash in a single frame that slide vertically past one another": Andersen, window and door glossary. "Double-hung windows have an upper sash and a lower sash and each can be moved independently": Angi. "Two sashes capable of sliding up and down": Pella, window anatomy glossary. A sash can also be fixed (Milgard); the card says "the part that opens and closes" because this window is double-hung.
+- Stiles: "The vertical components of a window sash or door panel": Andersen. "Stiles are the vertical window components of a sash": Marvin. "The vertical parts of the window sash are called the stiles": Milgard. "Stiles refer to the two vertical edges of the sash": Angi.
+- Rails: "Horizontal components of a window sash or door panel framework": Andersen. "Rails are the horizontal window components of a sash": Marvin. "The top and the bottom parts of the sash are called the window rails": Milgard. Check rails: "The two rails that meet in the middle of double hung and single hung windows are called checkrails": Marvin. "The middle rail of the double hung window is called the checkrail": Milgard. "Located on double-hung windows where the bottom sash and top sash meet and the lock/keeper is mounted": Andersen. Angi uses "meeting rails" for these two ("the bottom bar of the upper sash and the top bar of the lower sash") and puts "check rail" somewhere else; the video follows the three window makers.
+- Glazing: "Glass in a window sash or door panel; the act of installing glass in a window sash or door panel": Andersen. "Glazing is just another word for the glass in a door or window": Marvin. "The window glass, also known as the window pane or glazing": Milgard. Two panes: "Most windows today are at least double-pane, which means they consist of two glass panes separated by a spacer": Milgard. "Contemporary glazing is made up of at least two layers of glass and sometimes three": Marvin.
+- Head: "The window head is the topmost horizontal part of the window frame": Angi. "The head is the top horizontal part of the window frame": Milgard. "The head jamb is the top component of the frame": Marvin.
+- Jambs: "Window jambs are the vertical sides of the frame that run from the head to the sill": Angi. "Jambs are the vertical sides of the window frame": Milgard. "The side (vertical) member of a frame" (side jamb): Marvin. Andersen uses "jamb" for the top as well ("Window or door frame members that form the top and sides of a unit"); the video uses the narrower meaning and names the top piece separately, as the Day 17 door video did.
+- Sill: "Horizontal member that forms the bottom of a window or door frame": Andersen. "The sill is the bottom component of the frame" and "The outside edge of the exterior portion of a window sill is tapered down to help shed water": Marvin. "The sill is the bottom horizontal part of a window frame" and "It's often sloped to help water drain away from the window instead of seeping into the home": Milgard. "windowsills are usually inclined slightly downward away from the window and wall": Wikipedia, "Windowsill".
+- Stool: "The stool is the horizontal ledge on the bottom of the window frame, placed inside your home" and "When most people talk about the sill, they are actually referring to the stool!": Angi. "Flat, interior trim member located at the sill of a window or door, typically extending into the room": Andersen. Wikipedia says the technical term "is window stool, but it is also referred to as a windowsill". Apron: "Decorative trim positioned directly underneath a window stool and installed flush against the wall": Andersen. "The apron is a decorative piece underneath the stool": Angi. Milgard and This Old House ("What is a windowsill?", updated June 6, 2026) describe the apron as the trim under the sill; neither defines the stool.
+- The model: a double-hung wood window in a 2x4 wall, seen from inside. Between the jambs it is 31 1/2 inches wide and about 53 inches tall; the frame is 4 9/16 inches deep and the sashes 1 3/8 inches thick. Each sash has two panes of glass with a metal spacer between them. The lower sash is raised about 10 1/2 inches. The sill is drawn at a slope of 14 degrees. Wood frame and sashes with a clear finish (the frame a shade darker so it reads apart from the sashes); white casing, stool and apron; a sash lock and a lift in brass; painted drywall inside, OSB sheathing and lap siding outside. It is a 3D model made for the page, not a photograph. The sizes and the slope are what the model was drawn at; they were not checked against a source and are not stated in the video. When the jambs and the head are lit up, the stops fixed to them are lit with them.
+- Simplified: no weatherstripping, sash balances, tilt latches, grilles, flashing, exterior casing or drip cap; the outside of the wall is not shown.
+- Checked and left out: the apron and the casing as parts of their own (the apron is named on the stool card and in the caption), the frame as a whole, the check rail as a part of its own, "single-hung", and the insulating glass unit.
+- Pages not read in full: only the first 60% of Pella's page could be read word for word, so only the one line from the top of it is quoted. Andersen's glossary has no entry for "head".

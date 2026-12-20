@@ -1,0 +1,149 @@
+{
+ "key": "day18am",
+ "title": "Parts of a Window",
+ "segments": [
+  [
+   "hook",
+   "Can you name every part of a window?"
+  ],
+  [
+   "p1",
+   "The sash. It holds the glass, and it's the part that opens."
+  ],
+  [
+   "p2",
+   "The stiles. The two sides of a sash."
+  ],
+  [
+   "p3",
+   "The rails. Its top and bottom."
+  ],
+  [
+   "p4",
+   "The glazing. Another word for the glass."
+  ],
+  [
+   "p5",
+   "The head. The top of the frame."
+  ],
+  [
+   "p6",
+   "The jambs. The two sides of the frame."
+  ],
+  [
+   "p7",
+   "The sill. The bottom of the frame, sloped to shed water."
+  ],
+  [
+   "p8",
+   "And the stool. The inside ledge most people call the sill."
+  ],
+  [
+   "out1",
+   "Eight parts. One window."
+  ],
+  [
+   "out2",
+   "Save this, and send it to someone replacing a window."
+  ]
+ ],
+ "hero": "hero",
+ "hook_lines": [
+  "Can you name every",
+  "part of a window?"
+ ],
+ "hook_hint": "There are 8 here. Count the ones you know.",
+ "recap_title": "8 parts, 1 window",
+ "cta": "Save + send to a homeowner",
+ "hook_zoom": 1.3,
+ "gaps": {
+  "part": 0.16,
+  "hook": 0.25,
+  "out": 0.25,
+  "tail": 0.6
+ },
+ "parts": [
+  {
+   "key": "p1",
+   "part": "sash",
+   "shot": "win",
+   "mask": "win_sash",
+   "name": "Sash",
+   "def": "The frame that holds the glass. It is the part that opens and closes.",
+   "fact": "Double-hung windows have two, and both slide",
+   "label": "right"
+  },
+  {
+   "key": "p2",
+   "part": "stiles",
+   "shot": "win",
+   "name": "Stiles",
+   "def": "The two vertical sides of a sash.",
+   "label": "left"
+  },
+  {
+   "key": "p3",
+   "part": "rails",
+   "shot": "win",
+   "name": "Rails",
+   "def": "The horizontal top and bottom of a sash.",
+   "fact": "The two that meet in the middle: the check rails",
+   "label": "below",
+   "label_dy": -340,
+   "anchor": [
+    0.5,
+    0.97
+   ]
+  },
+  {
+   "key": "p4",
+   "part": "glass",
+   "shot": "glass",
+   "name": "Glazing",
+   "def": "Another word for the glass in a window.",
+   "fact": "Most windows today have at least two panes",
+   "label": "below",
+   "label_dy": -260,
+   "anchor": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "key": "p5",
+   "part": "head",
+   "shot": "top",
+   "name": "Head",
+   "def": "The top of the window frame.",
+   "fact": "Also called the head jamb",
+   "label": "below",
+   "zoom": 0.95
+  },
+  {
+   "key": "p6",
+   "part": "jamb",
+   "shot": "jamb",
+   "name": "Jambs",
+   "def": "The two vertical sides of the frame.",
+   "fact": "They run from the head down to the sill",
+   "label": "right"
+  },
+  {
+   "key": "p7",
+   "part": "sill",
+   "shot": "bottom",
+   "name": "Sill",
+   "def": "The bottom of the frame. It slopes to the outside to shed water.",
+   "label": "above"
+  },
+  {
+   "key": "p8",
+   "part": "stool",
+   "shot": "bottom",
+   "name": "Stool",
+   "def": "The ledge on the inside, at the bottom of the window.",
+   "fact": "Most people call it the sill. Under it: the apron",
+   "label": "below"
+  }
+ ]
+}
