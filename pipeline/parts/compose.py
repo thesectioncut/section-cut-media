@@ -93,7 +93,7 @@ for p in parts:
     b[(m[:, :, other[0]] > 127) | (m[:, :, other[1]] > 127)] = 0     # where two parts overlap, neither
     b = cv2.morphologyEx(b, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
     cs, _ = cv2.findContours(b, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
-    cs = [cv2.approxPolyDP(c, 1.2, True).reshape(-1, 2).astype(np.float64) for c in cs if cv2.contourArea(c) > 120]
+    cs = [cv2.approxPolyDP(c, 1.2, True).reshape(-1, 2).astype(np.float64) for c in cs if cv2.contourArea(c) > p.get("min_area", 120)]   # "min_area": leave out slivers seen through something in front
     if not cs: raise SystemExit(f"empty mask for {p['part']}")
     p["polys"] = cs
     ys, xs_ = np.nonzero(b)

@@ -1,0 +1,162 @@
+{
+ "key": "day18pm",
+ "title": "Parts of a Deck",
+ "segments": [
+  [
+   "hook",
+   "Can you name every part of a deck?"
+  ],
+  [
+   "p1",
+   "The footings. Concrete that carries the deck into the ground."
+  ],
+  [
+   "p2",
+   "The posts. They carry the beam's load to the footings."
+  ],
+  [
+   "p3",
+   "The beam. It carries the joists."
+  ],
+  [
+   "p4",
+   "The ledger. The board bolted to the house."
+  ],
+  [
+   "p5",
+   "The joists. They hold up the decking."
+  ],
+  [
+   "p6",
+   "The joist hangers. Steel brackets that hold each joist."
+  ],
+  [
+   "p7",
+   "The decking. The boards you walk on."
+  ],
+  [
+   "p8",
+   "And the guard. The railing that stops a fall."
+  ],
+  [
+   "out1",
+   "Eight parts. One deck."
+  ],
+  [
+   "out2",
+   "Save this, and send it to someone building a deck."
+  ]
+ ],
+ "hero": "hero",
+ "hook_lines": [
+  "Can you name every",
+  "part of a deck?"
+ ],
+ "hook_hint": "There are 8 here. Count the ones you know.",
+ "recap_title": "8 parts, 1 deck",
+ "cta": "Save + send to a deck builder",
+ "hook_zoom": 1.3,
+ "gaps": {
+  "part": 0.16,
+  "hook": 0.25,
+  "out": 0.25,
+  "tail": 0.6
+ },
+ "parts": [
+  {
+   "key": "p1",
+   "part": "footing",
+   "shot": "foot",
+   "name": "Footings",
+   "def": "Concrete under each post. They carry the deck's weight into the ground.",
+   "fact": "Typically set below the frost line",
+   "label": "right",
+   "zoom": 1.0,
+   "focus": [
+    0.72,
+    0.6
+   ]
+  },
+  {
+   "key": "p2",
+   "part": "post",
+   "shot": "foot",
+   "name": "Posts",
+   "def": "They hold up the beam and carry its load down to the footings.",
+   "fact": "Typically 4x4 or 6x6: bigger for a taller deck",
+   "label": "right",
+   "zoom": 1.0,
+   "focus": [
+    0.85,
+    0.55
+   ],
+   "anchor": [
+    0.95,
+    0.5
+   ]
+  },
+  {
+   "key": "p3",
+   "part": "beam",
+   "shot": "beam",
+   "name": "Beam",
+   "def": "It spans from post to post and carries the joists.",
+   "fact": "Often two or more boards fastened together",
+   "label": "below"
+  },
+  {
+   "key": "p4",
+   "part": "ledger",
+   "shot": "frame",
+   "name": "Ledger",
+   "def": "The board that fastens the deck to the house.",
+   "fact": "Held by 1/2 in. lag screws or bolts, not just nails",
+   "label": "below"
+  },
+  {
+   "key": "p5",
+   "part": "joists",
+   "shot": "frame",
+   "name": "Joists",
+   "def": "The row of boards that holds up the decking.",
+   "fact": "Typically 12, 16 or 24 inches apart",
+   "label": "below",
+   "thin": false
+  },
+  {
+   "key": "p6",
+   "part": "hangers",
+   "shot": "hanger",
+   "name": "Joist hangers",
+   "def": "Steel brackets that hold each joist to the ledger.",
+   "fact": "Required where a joist meets the side of a ledger",
+   "label": "below",
+   "zoom": 1.0
+  },
+  {
+   "key": "p7",
+   "part": "decking",
+   "shot": "deck",
+   "name": "Decking",
+   "def": "The boards you walk on, fastened across the joists.",
+   "fact": "Laid with a small gap, typically 1/8 inch",
+   "label": "below",
+   "thin": false,
+   "min_area": 4000
+  },
+  {
+   "key": "p8",
+   "part": "guard",
+   "shot": "deck",
+   "name": "Guard",
+   "def": "The railing on the open edges. It keeps people from falling off.",
+   "fact": "Required over 30 in. off the ground. Min. 36 in. high",
+   "label": "right",
+   "anchor": [
+    0.97,
+    0.1
+   ],
+   "label_dy": 50
+  }
+ ]
+}
