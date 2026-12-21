@@ -1,0 +1,138 @@
+{
+ "key": "bonus-alamillo",
+ "title": "Parts of a Bridge With No Back Cables (Alamillo Bridge)",
+ "segments": [
+  [
+   "hook",
+   "This bridge has no back cables. What holds it up?"
+  ],
+  [
+   "p1",
+   "The pylon. Steel filled with concrete, leaning back."
+  ],
+  [
+   "p2",
+   "The stay cables. Thirteen pairs hang the deck."
+  ],
+  [
+   "p3",
+   "The spine. A steel box the cables pull on."
+  ],
+  [
+   "p4",
+   "The wings. Steel arms that carry the road."
+  ],
+  [
+   "p5",
+   "The walkway. It runs on top of the spine."
+  ],
+  [
+   "p6",
+   "And the foundation. Fifty-four piles under the pylon."
+  ],
+  [
+   "out1",
+   "No back cables. The pylon's weight balances the deck."
+  ],
+  [
+   "out2",
+   "Save this, and send it to someone who loves bridges."
+  ]
+ ],
+ "hero": "hero",
+ "hook_lines": [
+  "No back cables.",
+  "What holds it up?"
+ ],
+ "hook_hint": "Calatrava's Alamillo Bridge, in 6 parts.",
+ "recap_title": "6 parts, 0 back cables",
+ "cta": "Save + send to a bridge lover",
+ "hook_zoom": 1.1,
+ "gaps": {
+  "part": 0.16,
+  "hook": 0.25,
+  "out": 0.25,
+  "tail": 0.6
+ },
+ "parts": [
+  {
+   "key": "p1",
+   "part": "pylon",
+   "shot": "tower",
+   "name": "Pylon",
+   "def": "A steel shell filled with reinforced concrete. It leans away from the river.",
+   "fact": "142 m (466 ft) tall, inclined 58°",
+   "label": "left",
+   "glow": 0.5
+  },
+  {
+   "key": "p2",
+   "part": "cables",
+   "shot": "tower",
+   "mask": "tower_c",
+   "name": "Stay cables",
+   "def": "13 pairs, all at the same angle. They hang the deck from the pylon.",
+   "fact": "None behind the pylon: no back stays",
+   "label": "right",
+   "glow": 0.3,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "label_dy": -150
+  },
+  {
+   "key": "p3",
+   "part": "spine",
+   "shot": "section",
+   "name": "Spine",
+   "def": "A hexagonal steel box beam down the middle. The cables are fixed to it.",
+   "fact": "It spans 200 m (656 ft)",
+   "label": "below",
+   "zoom": 1.15,
+   "focus": [
+    0.86,
+    0.82
+   ],
+   "anchor": [
+    0.85,
+    0.9
+   ],
+   "glow": 0.8
+  },
+  {
+   "key": "p4",
+   "part": "wings",
+   "shot": "section",
+   "name": "Wings",
+   "def": "Steel arms that cantilever off the spine and carry the road on each side.",
+   "fact": "Three traffic lanes each side",
+   "label": "below",
+   "anchor": [
+    0.8,
+    0.5
+   ],
+   "zoom": 0.58
+  },
+  {
+   "key": "p5",
+   "part": "walkway",
+   "shot": "section",
+   "name": "Walkway",
+   "def": "A path on top of the spine for people on foot and on bikes.",
+   "fact": "About 1.6 m (5 ft) above the road",
+   "label": "right",
+   "glow": 0.5
+  },
+  {
+   "key": "p6",
+   "part": "foundation",
+   "shot": "found",
+   "name": "Foundation",
+   "def": "54 piles under the pylon carry its load down into the ground.",
+   "fact": "Each pile: 2 m wide, 48 m long",
+   "label": "below"
+  }
+ ],
+ "outro_zoom": 1.02
+}

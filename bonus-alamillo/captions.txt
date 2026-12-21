@@ -1,0 +1,46 @@
+THE SECTION CUT - BONUS CAPTION (December 20, 2026, night)
+
+One video, asked for by the owner: a Calatrava or Zaha Hadid structure in the page's educational style. It is in the "Parts of ..." format (see pipeline/parts/README.md): a 3D model, one part lit up and labelled at a time. The subject is Santiago Calatrava's Alamillo Bridge in Seville.
+
+==============================
+BONUS VIDEO (reel.mp4): reel, also posted as a story with the same file
+Topic: Parts of a bridge with no back cables (pylon, stay cables, spine, wings, walkway, foundation)
+==============================
+This bridge has no cables at the back. So what holds it up?
+
+Santiago Calatrava's Alamillo Bridge in Seville, Spain, finished in 1992. Here it is in six parts.
+
+1. Pylon: a steel shell filled with reinforced concrete, 142 m (466 ft) tall. It leans away from the river at 58 degrees.
+
+2. Stay cables: 13 pairs, all at the same angle, like the strings of a harp. They hang the deck from the pylon. There are none behind it.
+
+3. Spine: a hexagonal steel box beam down the middle of the deck. The cables are fixed to it, and it spans 200 m (656 ft).
+
+4. Wings: steel arms that cantilever off both sides of the spine. They carry the road, three traffic lanes each side.
+
+5. Walkway: the top of the spine is a path for people on foot and on bikes, about 1.6 m (5 ft) above the traffic.
+
+6. Foundation: 54 piles under the pylon, each 2 m wide and 48 m long, carry its load down into the ground.
+
+A typical cable-stayed bridge has cables on both sides of its tower, so the two pulls balance. Here the weight of the leaning pylon does the job of the back cables.
+
+This is a 3D model made for the page, simplified to show the idea. It is not a photograph and not a survey of the real bridge. The figures come from the designer's project page and from FCC, the builder.
+
+Save this and send it to someone who loves bridges. Follow @the_section_cut for a new construction detail every day.
+
+#bridge #calatrava #civilengineering #structuralengineering #architecture #construction #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("No back cables. What holds it up?"), about 1 second in (a white cable-stayed bridge with one leaning pylon, on a block of river bank with the river between, against a pale blue wall).
+
+FACTS CHECKED (not for posting)
+- No back cables: Santiago Calatrava's project page, "Alamillo Bridge & Cartuja Viaduct" (calatrava.com/projects/alamillo-bridge-cartuja-viaduct-seville.html), describes a new kind of cable-stayed bridge in which the weight of the inclined pylon takes the place of one set of stay cables. FCC, the builder (ciudadfcc.com/en/-/alamillo-bridge), says the bridge has no retaining stay cables. Structurae lists it as a cable-stayed bridge without backstays, and Wikipedia calls the type a cantilever spar cable-stayed bridge.
+- Pylon: Calatrava's page gives a pylon 142 m (466 ft) high, inclined 58 degrees to the horizontal, built by lifting steel shell segments into place by crane, welding them and filling them with reinforced concrete. Structurae gives the same height and angle. Bluffton University's page on the bridge says the pylon "inclines away from the river". Other figures exist: Wikipedia's box gives 140 m and 32 degrees from vertical (the same angle); FCC's page gives 140 m and 48 degrees to the horizontal, which no other page read gives. The video uses the designer's figures.
+- Stay cables: thirteen pairs on Calatrava's page; "thirteen pairs of parallel stay cables" on FCC's; 26 cables in a harp system on Structurae. "All at the same angle" is what parallel means here.
+- Spine and wings: Calatrava's page and Wikipedia both describe a hexagonal steel box beam spine that the stay cables are fixed to, with steel wings cantilevered off it to carry the deck on either side. FCC describes the deck as a hexagonal central metal box, and Bluffton describes a beam down the middle with the roadway cantilevered out from it. Span: 200 m (656 ft) maximum on Calatrava's page; main span 200 m and total length 250 m on Structurae. Lanes: 2 x 3 on Structurae; three each side on Wikipedia.
+- Walkway: on Calatrava's page and Wikipedia, the top of the spine, 3.75 m wide and about 1.6 m above road level, is a raised way for people on foot and on bikes between the traffic lanes. Structurae lists an upper deck for bicycles and pedestrians and a lower deck for the road.
+- Foundation: FCC says the pylon's foundation is fifty-four piles, 2 m in diameter and 48 m long. Wikipedia also says 54 piles under the tower, and calls them steel. The two agree on 54; only Wikipedia gives a material, so the video gives none.
+- Year and place: built for Expo '92 in Seville. Wikipedia says construction began in 1989 and was completed in 1992; Calatrava's page dates the project 1987 to 1992. It crosses the Meandro de San Jerónimo, the old course of the Guadalquivir (Wikipedia's text calls the water the Canal de Alfonso XIII), to La Cartuja.
+- Not everyone admires the idea: a 2013 paper in the Journal of Bridge Engineering (Guest, Draper and Billington), as summarised on Wikipedia, calls the form inefficient, with a pylon more than ten times the mass of the Erasmus Bridge's. The video does not go into this; that the pylon's weight balances the deck is the designer's own account of how it works.
+- The model: drawn at real size from the figures above: a 142 m pylon at 58 degrees, 13 pairs of parallel cables 12 m apart along the deck, a deck 194 m long between the pylon's base and the far abutment and 32.6 m wide, a hexagonal box beam 6.8 m wide and 4.4 m deep with an arm off each side every 4 m, a walkway 3.5 m wide and 1.6 m above the road, and 54 piles 2 m across (9 by 6) under a concrete cap. The cable spacing, the pylon's width and taper, the box beam's exact shape, the arm spacing and the size of the cap were drawn to look right, not taken from drawings.
+- Simplified: the cables are drawn about three times too thick and the box beam's plate far too thick, so they read at this size; the piles stop at the bottom of the block (the real ones are 48 m long); the pylon is a plain tapering box, without the opening at its base or the viewing platform at the top; the pile cap is assumed; a pit is dug out of the near bank and, in the cut view, the last 21 m of deck is left off, so the foundation and the inside of the deck show; the banks, roads, cars and trees are generic. The wall is pale blue rather than the white of the other "Parts of" videos, because the bridge is white.
+- Pages not read in full: Calatrava's page and the Wikipedia article were read through a summarising tool, so their wording is paraphrased here, not quoted. The Pollalis book ("What Is a Bridge? The Making of Calatrava's Bridge in Seville", MIT Press, 2002) and the 2013 paper were not read.

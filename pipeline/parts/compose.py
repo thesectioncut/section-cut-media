@@ -287,7 +287,7 @@ def draw_highlight(c, g, p, cam, tau, lab):
             c.set_source_rgba(1, 1, 1, a_fill); c.fill_preserve()
             c.set_line_join(cairo.LINE_JOIN_ROUND); c.set_line_width(2.5 if thin else 4.5); c.set_source_rgba(1, 1, 1, a_line); c.stroke()
         else:
-            g.set_line_width(1.2 if thin else 2.4); g.set_source_rgba(1, 1, 1, (0.55 if thin else 1.0) * a_line); g.stroke()
+            g.set_line_width(1.2 if thin else 2.4); g.set_source_rgba(1, 1, 1, (0.55 if thin else 1.0) * a_line * p.get("glow", 1.0)); g.stroke()   # "glow": below 1 turns the glow down, for a white part or lines close together
     # leader + label
     lx, ly, w, h = lab
     ax, ay = p["anchor_px"][0] * s + tx, p["anchor_px"][1] * s + ty
