@@ -40,14 +40,14 @@
 - Day 18 PM: Can you name every part of a deck? (parts of a deck: footings, posts, beam, ledger, joists, joist hangers, decking, guard). "Parts of ..." format. Files: `day18/pm-reel.mp4`, key `day18pm`; scene `pipeline/parts/scene_deck.py`, words `pipeline/parts/specs/day18pm.json`.
 - Bonus (December 20, 2026, night): What holds up a bridge with no back cables? (parts of Santiago Calatrava's Alamillo Bridge in Seville: pylon, stay cables, spine, wings, walkway, foundation; the leaning pylon's weight balances the deck). Asked for by the owner: a Calatrava or Zaha Hadid structure in the page's educational style. "Parts of ..." format. Files: `bonus-alamillo/reel.mp4`, key `bonus-alamillo`; scene `pipeline/parts/scene_bridge.py`, words `pipeline/parts/specs/bonus-alamillo.json`.
 - Bonus (made December 20, 2026, night; posts December 21, 2026, 11:00 AM): Why is this tower's skeleton on the outside? (parts of Zaha Hadid Architects' One Thousand Museum in Miami: exoskeleton, GFRC shell, core, floor slabs, helipad, foundation; the frame outside leaves the rooms inside open). Asked for by the owner after the Alamillo Bridge bonus. "Parts of ..." format. Files: `bonus-onethousand/reel.mp4`, key `bonus-onethousand`; scene `pipeline/parts/scene_tower.py`, words `pipeline/parts/specs/bonus-onethousand.json`.
+- Day 19 AM: Can you name every part of a roof truss? (parts of a roof truss: top chords, bottom chord, webs, truss plates, peak, heel, bearing, overhang; ends on "never cut one"). "Parts of ..." format. Files: `day19/am-reel.mp4`, key `day19am`; scene `pipeline/parts/scene_truss.py`, words `pipeline/parts/specs/day19am.json`.
 
 ## Backlog (take the first one that is not done)
 Added December 17, 2026. The Backlog had been empty since December 13. On December 17 the owner sent a benchmark reel ("Component of stair": a photoreal stair, one part at a time lit up and labelled) and said to start making posts like it. A topic that starts with "Parts of" is made in that format: see `pipeline/parts/README.md`. The parts in brackets are a starting list, not checked yet: confirm each name against a reputable source and keep the 6 to 9 that matter most.
 
-1. Parts of a roof truss (top chord, bottom chord, webs, gusset plates, heel, peak, bearing)
-2. Parts of a brick wall (stretcher, header, bed joint, head joint, lintel, weep hole, wall tie, flashing)
-3. Parts of a gutter (gutter, hanger, end cap, outlet, downspout, elbow, strap, splash block)
-4. Parts of a steel beam (flange, web, fillet, stiffener, end plate, bolts)
+1. Parts of a brick wall (stretcher, header, bed joint, head joint, lintel, weep hole, wall tie, flashing)
+2. Parts of a gutter (gutter, hanger, end cap, outlet, downspout, elbow, strap, splash block)
+3. Parts of a steel beam (flange, web, fillet, stiffener, end plate, bolts)
 
 ## Removed by the owner (do not add back)
 - How a window keeps water out (flashing and sill pan). Removed December 1, 2026: the owner wanted something more entertaining and complex in its place.

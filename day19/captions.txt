@@ -1,0 +1,52 @@
+THE SECTION CUT - DAY 19 CAPTIONS (two videos: morning and night)
+
+Both videos are in the "Parts of ..." format (see pipeline/parts/README.md): a photoreal 3D model, one part lit up and labelled at a time.
+
+==============================
+MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file
+Topic: Parts of a roof truss (top chords, bottom chord, webs, truss plates, peak, heel, bearing, overhang)
+==============================
+Can you name every part of a roof truss? This one has eight.
+
+1. Top chords: the two sloped boards along the top. They carry the roof. Under its weight they are squeezed (compression).
+
+2. Bottom chord: the level board along the bottom. It ties the two ends together, so under load it is pulled (tension).
+
+3. Webs: the boards between the chords. They join the top and bottom chords into triangles. This W pattern is called a Fink truss, one of the most common designs.
+
+4. Truss plates: galvanized steel plates with teeth, pressed into both sides of every joint. Also called metal connector plates.
+
+5. Peak: the highest point, where the two top chords meet.
+
+6. Heel: the joint where a top chord meets the bottom chord. There is one at each end.
+
+7. Bearing: where the truss sits on its support, usually a wall. The truss passes its load down here.
+
+8. Overhang: the part of the top chord that runs out past the wall.
+
+And never cut one. Under the International Residential Code, truss members may not be cut, notched, drilled or spliced without the approval of a registered design professional.
+
+A typical Fink truss built from 2x4s, drawn here with a 16-foot span and trusses 24 inches apart. The names follow the truss industry's own glossaries. Every real truss is engineered for its span and loads, so specifics vary with the design and local code.
+
+Save this and send it to someone building a house. Follow @the_section_cut for a new construction detail every day.
+
+#construction #rooftruss #framing #carpentry #homebuilding #engineering #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Can you name every part of a roof truss?"), about 1 second in (three wood roof trusses with steel plates at the joints, sitting on two short stud walls in a white room).
+
+FACTS CHECKED, MORNING VIDEO (not for posting)
+Pages read on December 21, 2026. Quotes are short fragments, word for word.
+- Top chords: "An inclined or horizontal member that establishes the upper edge of a truss": NuFab, "Truss Terminology" (nufab.com, PDF). Compression: "This member is subjected to compressive and bending stresses": NuFab. "Since the top chord of a roof truss is in compression, it's also subject to buckling": Garet Denise, P.E., "Inspecting Wood Trusses", ASHI Reporter, July 1, 2007 (homeinspector.org).
+- Bottom chord: "Inclined (e.g., scissors truss) or horizontal member that establishes the bottom of a truss": SBCA (Structural Building Components Association), "Terminology" glossary (sbcindustry.com/node/133). Tension: "This member is subject to tensile and bending stresses": NuFab. The card says "under load" because wind uplift can reverse the forces; the video shows the usual case of weight pushing down.
+- Webs: "Members that join the top and bottom chords to form the triangular patterns that give truss action": NuFab. "The 'webs' are wood pieces connecting the top and bottom chords": American Wood Council, "Trusses" (awc.org, modified February 13, 2026). Fink: "Some common trusses are named according to their web configuration, such as the King Post, Fan, Fink or Howe truss": NuFab. The Fink or W truss is "one of the most common truss designs": Carpentry Refresher Program Manual, chapter D8, "Installs Engineered Trusses" (pressbooks.pub; the page prints "Find Truss (W Truss)", its answer key "Fink (W) Truss"). No page read calls it the single most common, so the caption says "one of the most common".
+- Truss plates: "A galvanized steel plate with teeth punched out on one side" that is "hydraulically pressed or rolled into both sides of a joint to fasten chord and web members together": NuFab. "The metal connector plate has integral teeth" and "Also known as truss plate, plate, metal plate, etc.": SBCA. "The 'connectors' joining chords and webs in modern trusses are usually metal-toothed plates": American Wood Council. "You should always see a metal connector plate on both sides of a joint": ASHI Reporter. The Backlog had "gusset plates"; the pages read use that name for the plywood plates nailed onto older site-built trusses and for repairs (ASHI Reporter), so the video says "truss plates".
+- Peak: "Point on the truss where the sloped chords meet": SBCA. "Highest point on a truss where the sloped top chords meet": NuFab.
+- Heel: "Heel Joint: Point on the truss where the top and bottom chords intersect": SBCA. "The joint in a pitched truss where top and bottom chords meet": NuFab.
+- Bearing: "Structural support, usually a beam or wall, that is designed by the building designer to carry the truss reaction loads": SBCA. "Trusses are designed with a specific bearing point": ASHI Reporter. "A truss is a frame that supports loads by efficiently transferring its forces to end supports": a builder's guide to trusses that names Alpine Engineered Products (a PDF; no title or date in the part read).
+- Overhang: "Extension of the top chord of a truss beyond the outside of the bearing support": SBCA. "The extension of the top chord beyond the heel joint": NuFab.
+- Never cut one: "Truss members shall not be cut, notched, drilled, spliced or otherwise altered in any way without the approval of a registered design professional": IRC section R802.10.4, as quoted from the 2003 edition by the ASHI Reporter article. The current edition's text was not read today; the caption gives the rule without an edition or a section number.
+- 24 inches apart: "Trusses are designed for a specific spacing, usually 24 inches on center": ASHI Reporter. The carpentry manual gives the same figure. It is in the caption only, not in the video.
+- The model: three Fink trusses 24 inches on centre, each a 16-foot span (out to out of the walls) at an 8:12 pitch with a 16-inch overhang, all 2x4s, with a toothed steel plate on both faces of every joint. They sit on two pieces of 2x4 wall with a double top plate and studs 16 inches on centre; the walls are cut short (about 31 inches) to keep the trusses large in the picture. The front truss is the one that is labelled. It is a 3D model made for the page, not a photograph. The span, pitch, lumber and plate sizes are what the model was drawn at: they were not taken from a truss design drawing and are not stated in the video.
+- Simplified: no bracing, no ties or other connectors between truss and wall, no sheathing, no ceiling. Real trusses are braced as they go up and fastened to the walls.
+- Checked and left out: panel point ("Location on a truss where the web members and top or bottom chords intersect and are connected by metal connector plates": SBCA), span and pitch (dimensions, not parts), and the tail (no page read defines it; "overhang" is the glossary word).
+- Pages not read in full: the SBCA glossary was read word for word from A to S and the rest as a summary, so only word-for-word lines are quoted. About the first 60% of the Alpine guide was read word for word. Wikipedia's page on timber roof trusses could not be opened.
