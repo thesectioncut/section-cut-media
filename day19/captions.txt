@@ -50,3 +50,54 @@ Pages read on December 21, 2026. Quotes are short fragments, word for word.
 - Simplified: no bracing, no ties or other connectors between truss and wall, no sheathing, no ceiling. Real trusses are braced as they go up and fastened to the walls.
 - Checked and left out: panel point ("Location on a truss where the web members and top or bottom chords intersect and are connected by metal connector plates": SBCA), span and pitch (dimensions, not parts), and the tail (no page read defines it; "overhang" is the glossary word).
 - Pages not read in full: the SBCA glossary was read word for word from A to S and the rest as a summary, so only word-for-word lines are quoted. About the first 60% of the Alpine guide was read word for word. Wikipedia's page on timber roof trusses could not be opened.
+
+==============================
+NIGHT VIDEO (pm-reel.mp4): reel, also posted as a story with the same file
+Topic: Parts of a brick wall (stretcher, bed joint, head joint, lintel, wall tie, air space, flashing, weep hole)
+==============================
+Can you name every part of a brick wall? This one has eight.
+
+1. Stretcher: a brick laid lengthwise, with its long face showing. Rows offset like these are called running bond.
+
+2. Bed joint: the horizontal layer of mortar that a brick is laid on. Typically 3/8 inch thick.
+
+3. Head joint: the vertical mortar joint between two bricks. Also called a cross joint.
+
+4. Lintel: a steel angle across the top of an opening. It supports the brick above, and rests at least 4 inches on the brick at each end.
+
+5. Wall tie: a metal strap that fastens the brick to the wall behind it. At most 32 inches apart along the wall and 24 inches up.
+
+6. Air space: the gap behind the brick, at least 1 inch wide. Water that gets through the brick runs down it.
+
+7. Flashing: a waterproof sheet under the first course. It catches that water and turns it back out.
+
+8. Weep hole: an open joint in the first course, just above the flashing. It lets the water out. At most 33 inches apart.
+
+So keep the weep holes clear. They are how the wall drains.
+
+This is brick veneer: one layer of brick in front of a wood-framed wall. The brick is the finish. It is tied to the frame and is not counted on to add strength to the wall. A typical wall; the numbers are limits from the 2018 International Residential Code. Specifics vary with climate and local code.
+
+Save this and send it to someone with a brick house. Follow @the_section_cut for a new construction detail every day.
+
+#construction #brick #masonry #bricklaying #homeowner #buildingscience #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Can you name every part of a brick wall?"), about 1 second in (a piece of red brick wall with a window, on a concrete foundation in a white room; the brick is left off at one end and steps down at the other, so the wall behind it shows).
+
+FACTS CHECKED, NIGHT VIDEO (not for posting)
+Pages read on December 21, 2026. Quotes are short fragments, word for word.
+- Stretcher: "A brick unit laid with its greatest dimension horizontal and its finished face parallel to the wall face": Brick Industry Association (BIA), Technical Note 2, "Terminology for Brick Masonry", February 2026 (gobrick.com). "Bricks that are laid parallel to the length of the wall are commonly referred to as 'stretchers'": Mason Contractors Association of America (MCAA), "Brick: Brick Basics" (masoncontractors.org). Running bond: "The placement of masonry units such that head joints in successive courses are horizontally offset at least one-quarter the unit length": BIA. It is "commonly used for cavity and veneer walls in new construction": MCAA.
+- Bed joint: "The horizontal layer of mortar on which a masonry unit is laid": BIA. 3/8 inch: "mortar head and bed joints are normally specified at 3/8" thick for brick masonry": MCAA, "Glossary of Masonry Terms".
+- Head joint: "The vertical mortar joint placed between masonry units at the time the units are laid. Also called cross joint": BIA.
+- Lintel: "A horizontal member placed over an opening, chase or recess": BIA. "Lintels are L-shaped steel members that support openings in brick veneer walls": Aaron Miller, "Inspecting Brick Veneer in Residential Construction", InterNACHI (nachi.org). "Either steel angle or reinforced lintel shall span opening" and "Must have a minimum bearing of 4" (R703.8.3)": Knox County (Tennessee) Code Administration, "Brick Installation Information", revised February 2019, written from the 2018 IRC; its lintel table is IRC Table R703.8.3.1, allowable spans for lintels supporting masonry veneer.
+- Wall tie: "Metal connector that attaches masonry veneer to the backing" (tie, veneer): BIA. "One end of the tie is nailed to the sheathing over framing": InterNACHI. Spacing: "Each tie shall not support more than 2.67 ft2 of wall area" and "shall be spaced not more than 32" on center horizontally & 24" on center vertically" (R703.8.4.1): Knox County. One other page (Jaspector) gave a different vertical figure and was not used.
+- Air space: "Min. 1 in. airspace": International Code Council, "Significant Changes to the International Residential Code, 2018 Edition", Table R703.8.4(1). "A 1" minimum clear space is required by code": MCAA glossary. What it is for: a drainage wall "allows water penetrating the masonry to travel downward to where it is collected and diverted by flashing": BIA. "The internal drainage cavity is designed to intercept any water that penetrates through the exterior wythe": MCAA glossary.
+- Flashing: "A thin, impervious material placed in mortar joints and through air spaces in masonry to prevent water penetration and/or provide water drainage": BIA. "Flashings are membranes that collect water that has penetrated the exterior wythe and direct it back to the exterior": MCAA glossary. Where: "Install flashing behind the 1st course of brick above finished grade or above the slab": Knox County.
+- Weep hole: BIA's word is "weeps": "Openings or gaps typically formed by omitting mortar in head joints at the level of flashing to permit the escape of air and moisture." "Install min. 3/16" diameter weepholes at a maximum spacing of 33" on center immediately above the flashing (R703.8.6)": Knox County. BIA recommends no more than 24 inches (Technical Note 28B, April 2025, which is about brick on steel-framed walls).
+- Keep the weep holes clear: "Flashings, weep holes and waterproof membranes are used at the base of the cavity to direct water out of the cavity" and mortar droppings "would otherwise clog cavities and weeps and prevent escape of water": MCAA glossary. Walls "must be constructed to keep the cavity clear of mortar droppings" to "prevent weep-hole blockage": InterNACHI. BIA notes that weeps "May be filled with inserts of noncorrosive metal, plastic or open-weave mesh", so the video says "clear", not "empty". No page read says in so many words not to caulk or bury them; the video does not say that either.
+- Veneer (caption): "A masonry wythe that provides the exterior finish of a wall system" that "is not considered to add strength or stiffness to the wall system"; anchored veneer is "secured to and supported laterally by the backing through veneer ties and supported vertically by the foundation": BIA.
+- Code edition: the numbers are from the 2018 IRC as given by the Knox County handout and the ICC excerpt. The full code text was not read; later editions were not checked.
+- The model: one wythe of modular brick in running bond, 30 courses (6 ft 8 in) on an 8 ft length of wall. Brick 3 5/8 x 2 1/4 x 7 5/8 in with 3/8 in joints, so three courses make 8 in (BIA Technical Note 10, February 2009, Table 1: nominal 4 x 2 2/3 x 8 in; "3C = 8 in."). Behind it: a 1 in air space, house wrap, sheathing, 2x4 studs 16 in on centre and drywall, on a concrete foundation. Corrugated steel ties 7/8 in wide, nailed at a stud, 16 in apart each way where shown (inside the code limits). A window opening about 32 in wide with a 3 1/2 x 3 1/2 x 1/4 in steel angle bearing 6 in at each end, a cast sill and a plain white window. Weep holes are open 3/8 in head joints, 24 in apart. The flashing is a dark sheet under the first course that turns up the sheathing behind the wrap. It is a 3D model made for the page, not a photograph. The tie width, the angle size and the sheathing are what the model was drawn at and are not stated in the video.
+- Cut away on purpose: the brick is left off the first foot of wall at the left (to show the flashing and the wrap), above the right half of the lintel (to show the steel angle), and above 4 ft at the right end (to show a tie and the air space).
+- Simplified: no flashing over the lintel or under the sill (the handout calls for flashing "over all window and door openings"), no sealant around the window, no insulation, no holes in the brick, no ground or brick ledge at the foundation, and only the ties that can be seen are modelled.
+- Checked and left out: the header ("A brick unit laid with its width parallel to the wall face and end exposed to view", and one that "overlaps two or more adjacent wythes of masonry to tie them together": BIA). It was on the Backlog list, but a one-wythe veneer has no headers, so it is not in the video. Also left out: course, wythe, rowlock, soldier and the sill.
+- Pages not read in full: the MCAA glossary was read word for word from A to G and the rest as a summary, so only word-for-word lines are quoted. The Knox County file gave its notes and the lintel table. MCAA's glossary prints the modular brick's nominal height as 2 1/3 in; BIA Technical Note 10 says 2 2/3 in, and that is the figure used.

@@ -222,7 +222,9 @@ def draw_recap(c, tau):
     rows = (len(parts) + 1) // 2
     h = 64 + 70 + 26 + rows * 84 + 26
     card_frame(c, h, a, (1 - a) * 16)
-    font(c, 62, "bold"); ttl = spec["recap_title"]
+    size = 62; font(c, size, "bold"); ttl = spec["recap_title"]
+    while tw(c, ttl) > CARD_W - 110 and size > 40:           # a long title is set smaller, so it stays inside the card
+        size -= 2; font(c, size, "bold")
     c.set_source_rgba(*HINT, a); c.move_to(W / 2 - tw(c, ttl) / 2, CARD_Y + 64 + 44); c.show_text(ttl)
     for i, p in enumerate(parts):
         col, row = divmod(i, rows)
