@@ -1,0 +1,123 @@
+{
+ "key": "bonus-onethousand",
+ "title": "Parts of a Tower With Its Skeleton Outside (One Thousand Museum)",
+ "segments": [
+  [
+   "hook",
+   "This tower's skeleton is on the outside. Why?"
+  ],
+  [
+   "p1",
+   "The exoskeleton. Curving concrete that carries the tower."
+  ],
+  [
+   "p2",
+   "The shell. Molds that stayed on as the finish."
+  ],
+  [
+   "p3",
+   "The core. Concrete walls up the middle."
+  ],
+  [
+   "p4",
+   "The floor slabs. Just two columns inside."
+  ],
+  [
+   "p5",
+   "The helipad. Right on the roof."
+  ],
+  [
+   "p6",
+   "And the foundation. A thick mat on over two hundred piles."
+  ],
+  [
+   "out1",
+   "Skeleton outside. Open rooms inside."
+  ],
+  [
+   "out2",
+   "Save this, and send it to someone who loves architecture."
+  ]
+ ],
+ "hero": "hero",
+ "hook_lines": [
+  "This tower's skeleton",
+  "is on the outside."
+ ],
+ "hook_hint": "Zaha Hadid's One Thousand Museum, Miami.",
+ "recap_title": "6 parts, 1 exoskeleton",
+ "cta": "Save + send to an architect",
+ "hook_zoom": 1.0,
+ "outro_zoom": 1.0,
+ "gaps": {
+  "part": 0.16,
+  "hook": 0.25,
+  "out": 0.25,
+  "tail": 0.6
+ },
+ "parts": [
+  {
+   "key": "p1",
+   "part": "exo",
+   "shot": "tower",
+   "name": "Exoskeleton",
+   "def": "A curving concrete frame outside the glass. It carries the tower's weight and braces it against the wind.",
+   "fact": "62 stories, 709 ft (216 m) tall",
+   "label": "right",
+   "glow": 0.6
+  },
+  {
+   "key": "p2",
+   "part": "shell",
+   "shot": "shell",
+   "name": "GFRC shell",
+   "def": "Glass-fiber concrete panels: the mold for the concrete, left on as the finish.",
+   "fact": "About 4,800 pieces, made in Dubai",
+   "label": "right",
+   "glow": 0.6,
+   "anchor": [
+    0.8,
+    0.12
+   ]
+  },
+  {
+   "key": "p3",
+   "part": "core",
+   "shot": "cut",
+   "name": "Core",
+   "def": "Concrete shear walls up the middle. They help the exoskeleton resist the wind.",
+   "fact": "The outside bracing let these walls be half as thick",
+   "label": "below",
+   "zoom": 1.1
+  },
+  {
+   "key": "p4",
+   "part": "slab",
+   "shot": "cut",
+   "name": "Floor slabs",
+   "def": "Post-tensioned concrete, 11 inches thick. Each floor needs only two columns inside.",
+   "fact": "Clear spans up to 45 ft from core to glass",
+   "label": "below"
+  },
+  {
+   "key": "p5",
+   "part": "helipad",
+   "shot": "top",
+   "name": "Helipad",
+   "def": "A private landing pad on the roof, more than 700 ft up.",
+   "fact": "Billed as Miami's first on a residential tower",
+   "label": "below",
+   "zoom": 1.15
+  },
+  {
+   "key": "p6",
+   "part": "foundation",
+   "shot": "found",
+   "name": "Foundation",
+   "def": "A concrete mat at least 10 ft thick, on more than 200 piles.",
+   "fact": "Piles 30 in. wide; the deepest go past 170 ft",
+   "label": "below",
+   "glow": 0.5
+  }
+ ]
+}

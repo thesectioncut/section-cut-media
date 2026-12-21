@@ -1,0 +1,48 @@
+THE SECTION CUT - BONUS CAPTION (made December 20, 2026, night; posts December 21, 2026, morning)
+
+One video, asked for by the owner as a follow-up to the Alamillo Bridge bonus: a Zaha Hadid structure in the page's educational style. It is in the "Parts of ..." format (see pipeline/parts/README.md): a 3D model, one part lit up and labelled at a time. The subject is One Thousand Museum, the Zaha Hadid Architects tower at 1000 Biscayne Boulevard, Miami.
+
+The owner watched it first and asked for it to go out the next morning. Scheduled in Buffer for December 21, 2026: reel 11:00 AM, story 11:05 AM (America/New_York), two hours after that day's regular morning video so the two do not land together.
+
+==============================
+BONUS VIDEO (reel.mp4): reel, also posted as a story with the same file
+Topic: Parts of a tower with its skeleton outside (exoskeleton, GFRC shell, core, floor slabs, helipad, foundation)
+==============================
+This tower's skeleton is on the outside. Why?
+
+One Thousand Museum in Miami, by Zaha Hadid Architects, finished in 2019. Here it is in six parts.
+
+1. Exoskeleton: a curving concrete frame outside the glass. It carries the tower's weight and braces it against the wind. 62 stories, 709 ft (216 m) tall.
+
+2. GFRC shell: glass-fiber reinforced concrete panels, about 4,800 of them, made in Dubai. They were the mold the concrete was poured into, and they stayed on as the finish.
+
+3. Core: concrete shear walls up the middle. They work with the exoskeleton to resist the wind, and the bracing outside let them be half as thick.
+
+4. Floor slabs: post-tensioned concrete, 11 inches thick. Each floor needs only two columns inside, with clear spans up to 45 ft from the core to the glass.
+
+5. Helipad: a private landing pad on the roof, billed as Miami's first on a residential tower.
+
+6. Foundation: a concrete mat at least 10 ft thick, on more than 200 piles. The piles are 30 inches wide, and the deepest go past 170 ft.
+
+Put the frame outside, and the rooms inside stay open.
+
+This is a 3D model made for the page, simplified to show the idea. It is not a photograph, and the curves are drawn by eye, not from the building's drawings. The figures come from Engineering News-Record, Zaha Hadid Architects' project text and the trade press.
+
+Save this and send it to someone who loves architecture. Follow @the_section_cut for a new construction detail every day.
+
+#zahahadid #miami #architecture #skyscraper #structuralengineering #construction #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("This tower's skeleton is on the outside."), about 1 second in (a dark glass tower with white curving lines on its faces, standing on a block of ground with one corner dug out to show the piles, against a pale blue wall).
+
+FACTS CHECKED (not for posting)
+- The building: Engineering News-Record's award pages (enr.com, articles 45281, 47972 and 48945) give a 62-story condominium tower, 709 ft tall, by Zaha Hadid Architects, with DeSimone Consulting Engineers as structural engineer and Plaza Construction as contractor. One of the three pages gives 703 ft; designboom gives 709 ft (216 m); Wikipedia's box gives a roof height of 707 ft (215 m). Wikipedia: construction started 2015, topped out February 2018, completed 2019, at 1000 Biscayne Boulevard.
+- Exoskeleton: The B1M's write-up says the exoskeleton takes both gravity and lateral loads. ENR describes curving X-braces outside that work with the shear walls, and says closing the gaps between some of the curving members turned them into a true exterior bracing structure. Zaha Hadid Architects' project text (ArchDaily, Architizer) describes a concrete exoskeleton that combines lateral bracing with structural support in "a web of flowing lines".
+- GFRC shell: The Architect's Newspaper (April 2017) reports 4,800 GFRC pieces made in Dubai by Arabian Profiles; The B1M says 4,800 prefabricated pieces used as permanent formwork that stay cast into the structure; ENR says nearly 5,000 and, on another page, 5,000. The video says "about 4,800". Zaha Hadid Architects' text says the formwork stays in place and gives the finish.
+- Core: ENR ("Zaha Hadid-designed tower's undulating exoskeleton throws team big curves", article 42716) says the exoskeleton bracing on four elevations, with a post-tensioned floor slab system, let the engineer cut the core wall thickness by half.
+- Floor slabs: ENR's award pages say 11-inch-thick floor slabs, only two internal columns, and clear spans up to 45 ft from core to glass. "Post-tensioned" is from ENR article 42716 and from IIBEC's summary of it.
+- Helipad: a 2018 developer brochure calls it Miami's first private helipad on a residential tower, and a trade report on the finished building repeats that as a claim; designboom (2018, 2019) calls it the only residential helipad on the East Coast; Dezeen (February 2018) says first for a private residential skyscraper in Florida. The card says "billed as Miami's first on a residential tower" because it is the developer's claim and the narrowest of the three.
+- Foundation: the sources do not agree on every number, so the card stays inside all of them. Mat: 10 ft thick on one ENR page and in IIBEC's summary, 12 ft on another ENR page ("at least 10 ft"). Piles: 211 in IIBEC's summary, 227 on one ENR page, nearly 230 on another ("more than 200"); 30 inches in diameter in all of them. Depth: IIBEC says most were driven to about 155 ft; Wikipedia says drilling went past 170 ft; a 2015 Daily Business Review report gives 177 ft for the deepest, a county record at the time.
+- Payoff line: Zaha Hadid Architects' text says that with the frame at the perimeter the floor plates are almost free of columns.
+- The model: drawn at real size: a tower 38 m square with 62 storeys of 3.45 m and a crown to 216.1 m; two exoskeleton lines on each face, 1.8 to 2.6 m wide and 1.4 m deep; a core 16 m by 11 m; two columns; a helipad 17 m across; a mat 45 m square and 3.05 m thick on 225 piles 0.76 m across. The real tower is not square in plan, and its exoskeleton is far more intricate. The plan size, the storey height, the curve of the lines, the core, the positions of the two columns, the pile layout and the podium are drawn to look right, not taken from drawings.
+- Simplified: the GFRC shell is drawn about 12 cm thick so it reads; the piles stop at the bottom of the block (the real ones run about 155 ft down and more); the glass is one flat wall per storey; the corner terraces, podium, pool deck, street, cars and trees are generic; one corner of the block is dug out to show the foundation, and two views take the tower off above the 31st floor to show a floor and a cut member. The wall is pale blue, as in the bridge video, because the exoskeleton is white.
+- Pages not read in full: every page was read through search results or a summarising tool, so wording is paraphrased here and only one short phrase is quoted. ENR's full articles sit behind a sign-in and were read only as far as the search results showed.
