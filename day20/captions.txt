@@ -1,0 +1,56 @@
+THE SECTION CUT - DAY 20 CAPTIONS (two videos: morning and night)
+
+Both videos are in the "Parts of ..." format (see pipeline/parts/README.md): a photoreal 3D model, one part lit up and labelled at a time.
+
+==============================
+MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file
+Topic: Parts of a gutter (gutter, end cap, hangers, outlet, downspout, elbows, straps, splash block)
+==============================
+Can you name every part of a gutter? This one has eight.
+
+1. Gutter: a trough along the roof edge. It catches the water that runs off the roof, and it slopes toward the downspout: at least 1/16 inch per foot.
+
+2. End cap: the flat piece that closes the end of the gutter. This profile, with a flat bottom and a shaped front, is called K-style. It is the most common gutter shape.
+
+3. Hangers: brackets that fasten the gutter to the fascia board. These are hidden hangers: they sit inside the gutter, so they do not show from below.
+
+4. Outlet: the opening in the gutter floor that leads into the downspout. Also called a drop outlet.
+
+5. Downspout: the vertical pipe that carries the water down to the ground. Also called a leader.
+
+6. Elbows: angled pieces that change the direction of the downspout. Here, two at the top bring it back to the wall and one at the bottom turns it away from the house.
+
+7. Straps: bands that fasten the downspout to the wall. Also called downspout brackets.
+
+8. Splash block: a block on the ground under the downspout. It guides the water away from the foundation and keeps it from washing out the soil.
+
+And clean them out at least once a year.
+
+One more thing: a splash block is short. U.S. Department of Energy guidance is for a downspout to let its water out at least 5 feet from the foundation, so an extension can be added at the bottom.
+
+A typical 5-inch K-style gutter with a 2x3-inch downspout, drawn on a short piece of house. Specifics vary with roof size, climate and local code.
+
+Save this and send it to someone with a house. Follow @the_section_cut for a new construction detail every day.
+
+#construction #gutters #roofing #homeowner #homemaintenance #buildingscience #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Can you name every part of a gutter?"), about 1 second in (a piece of blue house wall and shingled roof edge in a white room, with a brown gutter and downspout and a concrete splash block on a block of grass).
+
+FACTS CHECKED, MORNING VIDEO (not for posting)
+Pages read on December 22, 2026. Quotes are short fragments, word for word.
+- Gutter: "Your gutter is a trough that captures water shedding off the roof": This Old House, "Gutters: How To Choose, Install, and Clean Them", updated April 3, 2026 (thisoldhouse.com). "gutter channels that run horizontally along the roof edge to collect runoff": Building America Solution Center, "Gutters and Downspouts" (basc.pnnl.gov; run by Pacific Northwest National Laboratory for the U.S. Department of Energy). Slope: "Gutters should slope at least 1/16 in. per foot of run": Journal of Light Construction, "JLC Field Guide: Gutters", January 1, 2023 (jlconline.com). "Install gutters along the roof eaves so they slope at least 1/16 inch per foot of run": Building America Solution Center.
+- End cap: "An end cap closes the end of the gutter": This Old House. "End caps seal off the open ends of a gutter run to prevent water from escaping": LeafFilter, "Gutter Parts Guide", updated February 21, 2026 (leaffilter.com). K-style: "This is the most common gutter shape. It has a flat bottom and a profiled face that resembles crown molding": This Old House. "There are K-style gutters (also known as "ogee" style gutters because the shape resembles this molding type)": Building America Solution Center.
+- Hangers: "Hangers are the supports that secure gutters to the fascia board and help keep them properly sloped": LeafFilter. "Hidden hangers are installed inside the gutter so that they're not visible from below or front": Feldco, "Gutter Parts and Terminology Explained", updated April 22, 2026 (4feldco.com). "Hidden hangers use internal brackets that attach inside the gutter": LeafFilter.
+- Outlet: "Outlets, also called drop outlets, connect gutters to downspouts": LeafFilter. "A drop outlet is a connector piece of gutter, allowing for water to flow from the gutter system downward into the downspout": Leafguard, "Gutter Glossary" (leafguard.com).
+- Downspout: "Also known as a leader, the downspout conveys water from the gutter to the ground": This Old House. "Downspouts conduct water from the roof to grade-level": Building America Solution Center.
+- Elbows: "Elbows are used to change the direction of the downspout": This Old House. "Elbows are angled fittings that connect sections of a downspout and change the direction of water": LeafFilter.
+- Straps: "Also called "downspout straps" or "downspout brackets,"" and "these are specially designed brackets that secure the downspout to a wall of your home": LawnStarter, "The Different Parts of a Gutter System" (lawnstarter.com). "These devices secure the downspout to the side of the house" (downspout bracket): This Old House. One page (Feldco) calls them pipe cleats.
+- Splash block: "Splash blocks are placed on the ground beneath downspouts to help guide water away from the foundation": LeafFilter. "A splash block is a rectangular piece of concrete, metal, or plastic placed at the end of a downspout": LawnStarter. Washing out the soil: "A splash block placed at the end of the lateral pipe will help control erosion to this location": Building America Solution Center. "Install a concrete or plastic splash block at the end of the pipe": Northern Virginia Soil and Water Conservation District, "Gutters and Downspouts: Wetness or Erosion Problems" (fairfaxcounty.gov).
+- Clean them out at least once a year: "Gutters should be cleaned free of debris at least once a year": Northern Virginia Soil and Water Conservation District (fairfaxcounty.gov).
+- At least 5 feet (caption only, not in the video): "Install gutters and downspouts terminating at least 5 feet away from the foundation": U.S. Department of Energy, Building Science Education, "Stormwater Gutters Downspouts" (bsesc.energy.gov). "They should terminate at least 5 feet from the foundation or to an underground catchment system": Building America Solution Center. Extensions: "Downspout or sump pump extensions (non-perforated corrugated plastic pipes) can be attached to the downspouts": Northern Virginia Soil and Water Conservation District. One other page (InspectApedia, quoting Carson Dunlop) says six feet. The splash block in the model is 24 inches long, so on its own it does not reach 5 feet; the caption says so.
+- Sizes (caption only): "these gutters are most commonly available in 5- and 6-inch widths": This Old House. "Gutter channels are typically available in 4-, 5-, and 6-inch sizes": Building America Solution Center. Downspouts "commonly sized at 2x3 inches or 3x4 inches": LeafFilter (the page prints a multiplication sign).
+- Hanger spacing is not stated in the video or the caption. The pages read differ: the Copper Development Association's handbook (copper.org) gives a maximum of 30 inches on centre in snow areas and 36 inches elsewhere for copper gutters; LeafFilter says "every few feet". The model has them 24 inches apart, inside both.
+- The model: a 5 inch K-style gutter 6 ft 8 in long on a 1x8 fascia, falling 1/16 inch per foot towards the outlet, with four hidden hangers 24 inches apart, an end cap at each end and a 2x3 inch drop outlet. A 2x3 inch downspout with two elbows under the eave, two straps on the wall and a third elbow at the bottom, over an 11 x 24 inch concrete splash block. Behind it: a 7 ft 6 in piece of wood-framed wall with lap siding on a concrete foundation, a 16 inch roof overhang with a soffit, a 6:12 roof with a drip edge and three-tab shingles, and a block of ground with grass. The gutter and downspout are drawn in dark bronze so that they show against the white trim. It is a 3D model made for the page, not a photograph. The pitch, the overhang, the elbow angle and the splash block's size are what the model was drawn at and are not stated in the video.
+- Simplified: the sheet metal is drawn thicker than real aluminium (about 1.5 mm, so it shows), the elbows have no crimped ends, and there are no seams, rivets or sealant. No gutter guard, no downspout extension, no underground drain.
+- Order: the Backlog listed hangers before the end cap and the downspout before the elbows. The video shows the end cap second so that the camera can stay inside the gutter for the hangers and the outlet.
+- Pages not read in full: about two thirds of the This Old House page and of the Building America page were read word for word and the rest as a summary, so only word-for-word lines are quoted. A bracket spacing of 32 inches (24 in snow country) and a slope of 1/4 inch per 10 feet came from the summarized part of This Old House and were not used. The copper.org pages and InspectApedia showed no title or date in the copy read.
