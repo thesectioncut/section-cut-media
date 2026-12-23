@@ -1,0 +1,51 @@
+THE SECTION CUT - DAY 21 CAPTIONS (two videos: morning and night)
+
+From December 22, 2026 the Backlog asks for doors in the morning and structure at night: section-cut videos with moving parts that open on the movement itself.
+
+==============================
+MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file, and as a YouTube Short
+Topic: How a pivot door works (a regular door hangs on side hinges, and its weight pulls on the frame; a pivot door stands on a pivot in the floor, so the floor carries the weight; a top pivot keeps it in place, and the door turns between the two; set the pivots in from the edge and a short tail swings the other way)
+==============================
+How does a giant door swing with one finger? Look down. It is standing on the floor.
+
+A regular door hangs on hinges fixed to one side of its frame. All of its weight pulls on that frame, so there is a limit to how big and heavy the door can get before the hinges, the door or the frame give way.
+
+A pivot door does not hang. It stands on a pivot at the bottom, and that pivot sits on a small plate fixed to the floor. The floor carries the weight, not the frame.
+
+A second pivot at the top keeps the door in place. The door turns on the vertical line between the two.
+
+The pivots do not have to sit at the edge of the door. Set them in from the edge and the door gets a short part on the other side of the pivot, called the tail. When the door opens one way, the tail swings the other way, so it needs room too.
+
+That is why pivot doors can be huge. Pivot makers rate their largest sets for doors of 500 kg (about 1,100 lb), and one goes up to 1,750 lb.
+
+On many pivot doors the hardware is hidden inside the door, and only a small plate shows at the floor and at the ceiling. Here the door is cut open and the hardware is drawn larger than it is, so you can see it.
+
+Typical detail. Specifics vary with the door, the hardware and local code. A heavy door needs a floor that can carry it; the hardware maker's instructions and the installer settle that.
+
+Save this and send it to someone designing a home. Follow @the_section_cut for a new construction detail every day.
+
+#construction #pivotdoor #doors #architecture #interiordesign #homedesign #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("How does a giant door swing with one finger?"), about 1.5 seconds in (a tall wooden door between a concrete floor and a concrete ceiling, both cut through; the door has swung open about its left side and a room with a hanging lamp shows behind it; a person at the right has just pushed it, under a label "one finger", and an orange question mark sits on the floor by the plate the door stands on).
+
+YOUTUBE SHORT (same file)
+Title: How does a giant door swing with one finger? Pivot doors explained
+Description:
+A pivot door stands on a pivot in the floor, so the floor carries its weight, not the frame. A top pivot keeps it in place, and a short tail swings the other way. Typical detail. Specifics vary with the door, the hardware and local code.
+
+Subscribe for a new construction detail every day.
+
+#construction #pivotdoor #architecture #Shorts
+
+FACTS CHECKED, MORNING VIDEO (not for posting)
+Read on December 23, 2026. The pages are hardware makers' own pages (FritsJurgens; Rixson, part of ASSA ABLOY), so the figures are the makers' ratings, not a building code's. No building code sets how a pivot door works.
+- What a pivot door is: "A pivot door is a revolving door that rotates on a vertical axis, a spindle." and "The pivot hinge is integrated into the bottom of the door and the top spindle into the top of the door.": FritsJurgens, "What is a pivot door?" (fritsjurgens.com/inspiration/blog/what-is-a-pivot-door).
+- A regular door hangs on its frame: "With a regular hinged door, all the weight of the door 'hangs' on the frame.": FritsJurgens, same page. "The weight of a too-heavy traditional hinged door will ultimately damage the hinges, the door, or the frame.": FritsJurgens, "What is a pivot hinge?" (fritsjurgens.com/inspiration/blog/what-is-a-pivot-hinge). The video says the weight "pulls on the frame"; the drawing of the door dropping and the frame cracking at the top hinge is our picture of that, exaggerated.
+- The floor carries the weight: "This vertical axis transports the door's weight down to the floor, whereas a door with butt hinges hangs onto the hinges." and "The load is distributed through the pivot hinge and into the floor without pulling onto the door's frame.": FritsJurgens, "What is a pivot hinge?". "The weight of the door is supported at the bottom by the floor.": ASSA ABLOY, "Rixson pivots and pivot sets" (assaabloy.com). "A door supported in this manner relies on the strength of the floor to carry the weight, not the frame." and "Full weight of door is borne by floor pivot": Rixson pivot catalog page on Sweets (sweets.construction.com/swts_content_files/56624/P46734.htm).
+- The top pivot keeps it in place: "The top pivot is the top side of the pivot point and anchors the pivot door in the ceiling.": FritsJurgens, "Pivot hinge" (fritsjurgens.com/pivot-hinge). "The ceiling plate guides the spindle of the top pivot into the ceiling to secure the door's position.": FritsJurgens, "Become a pivot door expert". No page read says in so many words that the top pivot carries no weight, so the video does not say it.
+- The tail: "When the system is placed 10 cm from the side of the door, this 10 cm creates the 'tail' of the door." and "This tail will swing inward on a door that opens outward, and outward on a door that opens inward.": FritsJurgens, "What is a pivot door?". The video says "set the pivots in from the edge, and", because not every pivot is set in: Rixson's offset pivots sit at the edge of the door ("3/4" (19mm) offset (measured from centerline of pivot to face of door)").
+- One finger: "With the right pivot hinge, the pivot door can be opened and closed with a finger, shoulder, or hip.": FritsJurgens, "What is a pivot door?". This is the maker's claim for its own hinges.
+- Huge doors, and over a thousand pounds: "With the right hinge, your pivot door can weigh up to 500 kg." and "There are examples of pivot doors that are more than four metres wide and seven metres tall.": FritsJurgens, "What is a pivot door?". System M+: "For doors up to 500 kg.": FritsJurgens, "Pivot hinge". Rixson: model H117-3/4 to 1,000 lbs and L117 to 1,750 lbs; "Doors up to 1,750 pounds are accommodated.": Sweets page. 500 kg is about 1,102 lb (our arithmetic).
+- Hidden hardware (caption only): "Every pivot hinge by FritsJurgens is hidden inside the pivot door. Visible are only the floor- and ceiling plate.": FritsJurgens, "Pivot hinge".
+- Checked and left out: how far in the pivot can sit (FritsJurgens gives 40 mm and 70 mm top pivots and two different figures, 230 mm and 280 mm, on one page); doors with no frame that turn both ways or all the way round (true of some systems, not all); the closer inside the hinge (hydraulic or spring).
+- The drawing is simplified and not to scale. Front view: a floor-to-ceiling door seen from outside, between a floor slab and a ceiling slab that are cut through; the wall is seen from the front. The door is drawn with a simple perspective so the swing shows. In step 1 the same door is drawn on three side hinges. In steps 2 and 3 the bottom and the top of the door are cut open to show the pivot hardware, drawn several times larger than it is and as plain blocks, not any maker's product. Step 4 is seen from above: the wall cut through, the door turning about its pivot, the long part swinging into the house and the tail swinging out. The person is there for scale and to give the push. Not drawn: seals, the lock, the door frame if there is one, floor finishes, and the structure under the slab.

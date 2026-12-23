@@ -1,0 +1,14 @@
+{
+ "day": "day21am",
+ "topic": "How a pivot door works (a regular door hangs on side hinges, and its weight pulls on the frame; a pivot door stands on a pivot in the floor, so the floor carries the weight; a top pivot keeps it in place, and the door turns between the two; set the pivots in from the edge and a short tail swings the other way)",
+ "segments": [
+  ["hook", "How does a giant door swing with one finger? Hint: look down."],
+  ["s1", "A regular door hangs on side hinges. Its weight pulls on the frame."],
+  ["s2", "A pivot door stands on a pivot in the floor. The floor carries the weight."],
+  ["s3", "A top pivot keeps it in place. The door turns between the two."],
+  ["s4", "Set the pivots in from the edge, and a short tail swings the other way."],
+  ["out1", "That's why pivot doors can be huge. Some pivots carry over a thousand pounds."],
+  ["out2", "Save this, and send it to someone designing a home."]
+ ],
+ "gaps": {"lead": 0.15, "hook_tail": 0.1, "tear": 0.3, "vo": 0.1, "step": 0.15, "fin": 0.2, "out1": 0.3, "out2": 0.2, "tail": 0.4}
+}
