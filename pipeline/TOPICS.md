@@ -56,6 +56,14 @@ Added December 22, 2026 (night). The owner asked for interesting, trendy videos 
 4. How does this room float with nothing under it? (cantilever: the back span holds it down, top in tension, bottom in compression, where the steel goes)
 5. How does a bookcase hide a secret door? (hidden door: how the load reaches the floor or hinges, clearance for the swing, the concealed latch)
 6. How does a building slide through an earthquake? (base isolation: rubber and steel bearings between the foundation and the building, and the gap left around it for movement)
+7. Why do skyscrapers use revolving doors? (stack effect: warm air rises in a tall building and pulls outside air in at the bottom, so a swing door is hard to open and leaks air; a revolving door always keeps a seal between inside and outside)
+8. How does a stone arch stand with no glue? (arch: wedge-shaped stones, keystone, thrust pushed out and down to the supports; show it built on a temporary frame, then the frame removed)
+9. How can you lift a garage door with one hand? (torsion spring, cable, drum: the wound spring balances the door's weight. Say plainly that the spring is under high tension and is a job for a professional; do not show how to adjust it)
+10. How do you build a bridge from the middle of the air? (balanced cantilever: segments added on both sides of a pier so the weight stays balanced, tendons tying them back, closed at midspan)
+11. How does a door hold back a fire? (fire door: rated core, self-closer, latch, and the intumescent strip that swells with heat to seal the gap)
+12. How is a concrete floor squeezed to make it stronger? (post-tensioned slab: steel tendons in sleeves, pulled tight after the concrete hardens, anchored at the edge)
+13. Why can't you open an elevator door between floors? (hoistway door, interlock, and the car door that opens it only at a landing. Never show how to defeat it)
+14. What holds up a skyscraper on soft ground? (deep piles: load passed to rock or by friction along the pile, pile cap or mat on top)
 
 ## Removed by the owner (do not add back)
 - How a window keeps water out (flashing and sill pan). Removed December 1, 2026: the owner wanted something more entertaining and complex in its place.
