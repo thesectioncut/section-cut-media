@@ -49,3 +49,41 @@ Read on December 23, 2026. The pages are hardware makers' own pages (FritsJurgen
 - Hidden hardware (caption only): "Every pivot hinge by FritsJurgens is hidden inside the pivot door. Visible are only the floor- and ceiling plate.": FritsJurgens, "Pivot hinge".
 - Checked and left out: how far in the pivot can sit (FritsJurgens gives 40 mm and 70 mm top pivots and two different figures, 230 mm and 280 mm, on one page); doors with no frame that turn both ways or all the way round (true of some systems, not all); the closer inside the hinge (hydraulic or spring).
 - The drawing is simplified and not to scale. Front view: a floor-to-ceiling door seen from outside, between a floor slab and a ceiling slab that are cut through; the wall is seen from the front. The door is drawn with a simple perspective so the swing shows. In step 1 the same door is drawn on three side hinges. In steps 2 and 3 the bottom and the top of the door are cut open to show the pivot hardware, drawn several times larger than it is and as plain blocks, not any maker's product. Step 4 is seen from above: the wall cut through, the door turning about its pivot, the long part swinging into the house and the tail swinging out. The person is there for scale and to give the push. Not drawn: seals, the lock, the door frame if there is one, floor finishes, and the structure under the slab.
+
+==============================
+NIGHT VIDEO (pm-reel.mp4): reel, also posted as a story with the same file
+Topic: What the tuned mass damper in Taipei 101 does (Taipei 101 is over 500 meters tall, and typhoon winds make it sway; so a giant steel ball hangs near the top, on cables from the 92nd floor; when the tower sways one way, the heavy ball lags behind and holds it back; giant shock absorbers turn that motion into heat; the ball cuts the tower's sway by up to 40 percent)
+==============================
+Why is there a 660-tonne ball inside this skyscraper? Because the tower moves.
+
+Taipei 101, in Taiwan, is 508 m (1,667 ft) tall, with 101 floors. Taiwan gets typhoons and earthquakes, and a tower this tall sways in a strong wind.
+
+So a steel ball hangs near the top, between the 87th and 92nd floors, on cables from the 92nd floor. It weighs 660 tonnes (about 728 US tons), is about 18 ft (5.5 m) across, and is built up from a stack of steel plates. Engineers call it a tuned mass damper.
+
+When the tower sways one way, the heavy ball lags behind. Big hydraulic dampers, which work like shock absorbers, join the ball to the building. As the ball moves against them, they turn the motion into heat.
+
+The result: the ball cuts the tower's sway by up to 40 percent.
+
+Guinness World Records lists it as the largest tuned mass damper. The farthest it has swung is 1 m (3 ft 3 in), in August 2015, during Typhoon Soudelor. And you can go and look at it: the ball is on public view from the tower's observatory.
+
+The drawing is simplified and not to scale. The sway is drawn many times larger than it is, and only two of the dampers are shown.
+
+Save this and send it to a future engineer. Follow @the_section_cut for a new construction detail every day.
+
+#engineering #taipei101 #skyscraper #structuralengineering #civilengineering #architecture #howitworks #sectioncut
+
+Cover frame: the opening title card ("Why is there a 660-tonne ball inside this skyscraper?"), about 2.5 seconds in (a green glass tower at the left, labelled "Taipei 101", with a small window near its top; dashed lines lead from it to a large window at the right, "floors 87 to 92", where a golden ball hangs on cables between two floors, with an orange question mark on it and a label "660 tonnes").
+
+FACTS CHECKED, NIGHT VIDEO (not for posting)
+Read on December 23, 2026.
+- The record, the mass and the floors: "The largest tuned mass damper is located between the 87th and 92nd floors of Taipei 101"; "660-tonne (728 ton) weight"; record value "660 tonne(s)/metric ton(s)": Guinness World Records, "Largest tuned mass damper" (guinnessworldrecords.com/world-records/774616-largest-tuned-mass-damper). The backlog note said "660-ton"; the video writes "660-tonne" on screen, because the figure is metric. Other pages read give 728 tons (Slate, Amusing Planet: the same mass in US tons), 730 tons (CoStar) and 680 tonnes (Taipei Times, April 2004, before the tower was finished); the video and the caption use the Guinness figure.
+- Height and floors: "508-m (1,667-ft)": Guinness. "508 m/ 1,671 ft/ 101 floors": The Skyscraper Museum, "Taipei 101" (old.skyscraper.org/EXHIBITIONS/TEN_TOPS/taipei101.php). The video says "over 500 meters" and labels the tower "508 m" and "1,667 ft" (Guinness's figure in feet).
+- Typhoons and wind: "The island of Taiwan gets regular earthquakes and is frequently battered by typhoons.": Guinness. The ball "sways to counteract the building's movement caused by strong gusts of wind": Amusing Planet (August 7, 2014). "a device designed to counter the effects of wind and seismic activity on a skyscraper": Slate / Atlas Obscura (November 17, 2014).
+- It hangs from the 92nd floor on cables: "hangs from mountings built into the 92nd floor": Guinness. "hangs from eight cables secured at the 92nd floor": Skyscraper Museum. Slate, Amusing Planet and a University of Cambridge page (phase-trans.msm.cam.ac.uk/2005/t101/t101.html) also say eight cables; CoStar (April 4, 2024) says 92, which looks like a slip. The video gives no number of cables and draws four.
+- The ball lags behind: "the uncoupled weight will lag behind, pushing against the dampers on the opposite side": Guinness. "reduces the motion of the building by swinging in the opposite direction": Slate. "Holds it back" is our wording for that.
+- Motion into heat: the ball "transfers it to the dampers, which dissipate it as heat": Guinness. "It is connected to pistons which drive oil through small holes, thus damping vibrations.": Cambridge page. "eight viscous dampers act like shock absorbers when the sphere shifts": Amusing Planet. The Cambridge page's photo caption counts 12 damping devices, so the video gives no number and draws two.
+- Up to 40 percent: "can reduce resonance by 40 percent": Skyscraper Museum. "reduce sways by 40 percent": Amusing Planet. "eliminates about 40 percent of the shaking": Taipei Times (April 30, 2004). "up to 40% of the building's movements are reduced": CoStar.
+- Caption only. Size: "has an 18-foot diameter": Skyscraper Museum (5.5 m is our conversion). Steel plates: "made from a stack of steel plates of varying dimensions": Cambridge page; CoStar says 41 layers, the only page read with a count, so the caption gives none. The farthest swing: "The farthest it has swung is 1 m (3 ft 3 in), which occurred in August 2015 during Typhoon Soudelor": Guinness (its "maximum extension" is "1.5 m (4 ft 11 in)"). On public view: on levels 88 and 89 visitors can see "the golden sphere": Skyscraper Museum; "publicly visible from an indoor observatory": Amusing Planet.
+- Checked and left out: the year the tower was finished (the pages read give 2003, 2004 and an opening in January 2005); how long the cables are (not found); the smaller dampers in the spire.
+- A page that did not load: AOL's copy of a news article on the damper.
+- The drawing is simplified and not to scale. The tower at the left is drawn by eye, not from the building's drawings: a base, eight sections that widen upward, a top and a spire. Its sway is drawn many times larger than it is, and as a straight lean, not a bend. The large window at the right shows floors 87 to 92 cut open: the floor edges with their railings, the ball in its cradle on four cables, and two dampers running down to the 87th floor. The ball is drawn larger against the floors than it is, and the people on the floor edges are there for scale. In the window the floors move from side to side and the ball follows late; that is the lag. In step 4 the dampers turn red and give off heat. In the payoff the red dashed outlines show a wider sway without the ball; their width is a picture of "up to 40 percent", not a measurement. Not drawn: the bumper ring under the ball, the structure of the floors, the lifts and the rest of the building.

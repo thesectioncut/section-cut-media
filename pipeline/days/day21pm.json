@@ -1,0 +1,14 @@
+{
+ "day": "day21pm",
+ "topic": "What the tuned mass damper in Taipei 101 does (Taipei 101 is over 500 meters tall, and typhoon winds make it sway; so a giant steel ball hangs near the top, on cables from the 92nd floor; when the tower sways one way, the heavy ball lags behind and holds it back; giant shock absorbers turn that motion into heat; the ball cuts the tower's sway by up to 40 percent)",
+ "segments": [
+  ["hook", "Why is there a six hundred sixty ton ball inside this skyscraper? Hint: typhoons."],
+  ["s1", "Taipei one-oh-one is over five hundred meters tall. Typhoon winds make it sway."],
+  ["s2", "So a giant steel ball hangs near the top, on cables from the ninety-second floor."],
+  ["s3", "When the tower sways one way, the heavy ball lags behind and holds it back."],
+  ["s4", "Giant shock absorbers turn that motion into heat."],
+  ["out1", "The ball cuts the tower's sway by up to forty percent."],
+  ["out2", "Save this, and send it to a future engineer."]
+ ],
+ "gaps": {"lead": 0.15, "hook_tail": 0.1, "tear": 0.3, "vo": 0.1, "step": 0.15, "fin": 0.2, "out1": 0.3, "out2": 0.2, "tail": 0.4}
+}
