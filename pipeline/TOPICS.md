@@ -48,7 +48,14 @@
 ## Backlog (take the first one that is not done)
 Added December 17, 2026. The Backlog had been empty since December 13. On December 17 the owner sent a benchmark reel ("Component of stair": a photoreal stair, one part at a time lit up and labelled) and said to start making posts like it. A topic that starts with "Parts of" is made in that format: see `pipeline/parts/README.md`. The parts in brackets are a starting list, not checked yet: confirm each name against a reputable source and keep the 6 to 9 that matter most.
 
-(empty since December 22, 2026: the last two topics, the gutter and the steel beam, were made that day as Day 20. Add new topics here, numbered from 1.)
+Added December 22, 2026 (night). The owner asked for interesting, trendy videos about doors and structure that catch attention. Doors go out in the morning, structure at night. These are section-cut videos with moving parts, not "Parts of" videos: open on the movement itself. The notes in brackets are a starting point, not checked yet: confirm every name and number against a reputable source, and leave out what cannot be confirmed.
+
+1. How does a giant door swing with one finger? (pivot door: it stands on a pivot in the floor and is held upright by one at the top, so the floor carries the weight and not side hinges; show a heavy oversized door cut open, the two pivots, and the offset pivot point. Sources to start from: FritsJurgens, Rixson, Ives)
+2. Why is there a 660-ton ball inside this skyscraper? (tuned mass damper at Taipei 101: a 660-tonne steel ball hung on cables between the 87th and 92nd floors; the tower sways one way, the ball lags and pulls against it, and dampers soak up the energy. Sources to start from: Guinness World Records, Taipei 101)
+3. Where does this door disappear to? (pocket door: hidden track, split studs, the empty pocket in the wall, and why no pipes, wires or long screws can go there)
+4. How does this room float with nothing under it? (cantilever: the back span holds it down, top in tension, bottom in compression, where the steel goes)
+5. How does a bookcase hide a secret door? (hidden door: how the load reaches the floor or hinges, clearance for the swing, the concealed latch)
+6. How does a building slide through an earthquake? (base isolation: rubber and steel bearings between the foundation and the building, and the gap left around it for movement)
 
 ## Removed by the owner (do not add back)
 - How a window keeps water out (flashing and sill pan). Removed December 1, 2026: the owner wanted something more entertaining and complex in its place.
