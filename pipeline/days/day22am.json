@@ -1,0 +1,14 @@
+{
+ "day": "day22am",
+ "topic": "How a pocket door works (it does not swing: it slides into a pocket inside the wall; it hangs from wheels on a track above, with no track on the floor; thin split studs, one on each side of the door, frame the pocket; so that part of the wall stays empty: no pipes, no wires, no outlets; a screw that is too long, in that wall, can hit the door)",
+ "segments": [
+  ["hook", "Where does this door disappear to? Hint: look inside the wall."],
+  ["s1", "A pocket door doesn't swing. It slides into a pocket inside the wall."],
+  ["s2", "It hangs from wheels on a track above. There's no track on the floor."],
+  ["s3", "Thin split studs, one on each side of the door, frame the pocket."],
+  ["s4", "So that part of the wall stays empty: no pipes, no wires, no outlets."],
+  ["out1", "That's why a screw that's too long, in that wall, can hit the door."],
+  ["out2", "Save this, and send it to someone planning a remodel."]
+ ],
+ "gaps": {"lead": 0.15, "hook_tail": 0.1, "tear": 0.3, "vo": 0.1, "step": 0.15, "fin": 0.2, "out1": 0.3, "out2": 0.2, "tail": 0.4}
+}
