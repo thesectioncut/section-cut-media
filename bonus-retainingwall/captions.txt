@@ -2,6 +2,8 @@ THE SECTION CUT - BONUS: CAN YOU NAME EVERY PART OF A RETAINING WALL? (one video
 
 Made on December 23, 2026 (night) and scheduled for December 25, 2026, 9:00 AM, as that day's morning video. The owner sent two benchmark reels that night (see bonus-columns/captions.txt), asked for two videos like them for the page, and said they could go up in two days. This is the second.
 
+Not on YouTube yet: when the posts were scheduled, Buffer refused this video's YouTube Short ("the maximum number of posts YouTube allows in a day (1)"), because the column video already has the YouTube post for December 25. The title and description below are ready if the owner wants it on another day.
+
 Format: a "Parts of ..." reel: our own photoreal 3D model, script and voice. Day 11 AM ("Why doesn't this wall tip over?") covered how a retaining wall works, as a flat section-cut drawing; this one names the parts. Scene pipeline/parts/scene_retwall.py, words pipeline/parts/specs/bonus-retainingwall.json, video pipeline/parts/compose.py.
 
 ==============================
