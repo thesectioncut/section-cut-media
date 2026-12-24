@@ -1,0 +1,86 @@
+{
+ "key": "bonus-balcony",
+ "title": "Why a balcony's steel is on top",
+ "segments": [
+  [
+   "hook",
+   "What stops a balcony from snapping off?"
+  ],
+  [
+   "s1",
+   "A balcony is a cantilever: held at one end, with nothing under it."
+  ],
+  [
+   "s2a",
+   "Its weight bends it down."
+  ],
+  [
+   "s2b",
+   "The top gets stretched, and the bottom gets squeezed."
+  ],
+  [
+   "s3a",
+   "Concrete is strong when squeezed."
+  ],
+  [
+   "s3b",
+   "But stretch it, and it cracks."
+  ],
+  [
+   "s4",
+   "So the main bars go near the top, right where the stretch is."
+  ],
+  [
+   "s5",
+   "And they run back into the floor, to anchor them."
+  ],
+  [
+   "out1",
+   "Steel on top. That's what holds a balcony up."
+  ],
+  [
+   "out2",
+   "Save this, and send it to a builder."
+  ]
+ ],
+ "hook_lines": [
+  "What stops a balcony",
+  "from snapping off?"
+ ],
+ "hook_hint": "Hint: look at the top of the slab.",
+ "hook_zoom": 0.9,
+ "steps": [
+  {
+   "title": "A balcony is a cantilever",
+   "line": "It is held at one end, with nothing under it."
+  },
+  {
+   "title": "Its weight bends it down",
+   "line": "The top gets stretched. The bottom gets squeezed."
+  },
+  {
+   "title": "Concrete hates a stretch",
+   "line": "Strong when squeezed. But stretch it, and it cracks.",
+   "fact": "About 10 times weaker when stretched"
+  },
+  {
+   "title": "So the main bars go on top",
+   "line": "Right where the concrete is stretched."
+  },
+  {
+   "title": "And they run back inside",
+   "line": "Into the floor slab, to anchor them."
+  }
+ ],
+ "payoff": [
+  "Steel on top.",
+  "That's what holds a balcony up."
+ ],
+ "cta": "Save + send to a builder",
+ "same_camera": {
+  "zone_bars": "zone",
+  "side_bars": "side",
+  "hero_bars": "hero"
+ },
+ "note": "segments is read aloud by ../tts.py; steps, hook_lines, payoff and cta are what is shown. compose_balcony.py reads the rest."
+}

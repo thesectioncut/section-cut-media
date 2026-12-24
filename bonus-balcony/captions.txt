@@ -1,0 +1,63 @@
+THE SECTION CUT - BONUS: WHAT STOPS A BALCONY FROM SNAPPING OFF? (one video)
+
+Made on December 23, 2026 (night) and scheduled for December 24, 2026, 7:00 PM, as that day's night video. The owner sent a benchmark reel (a photoreal concrete cantilever cut open to show its rebar, with the stressed part lit red) and asked for a video like it, with that kind of graphics, for the next day's post. The cantilever topic was already next in the Backlog for that night, so this video takes its place.
+
+Format: a "why" explainer in the photoreal look of the "Parts of ..." reels: our own 3D model, script and voice. New for this one: a red light on the concrete that is stretched and a blue one on the concrete that is squeezed. Scene pipeline/parts/scene_balcony.py, video pipeline/parts/compose_balcony.py, words pipeline/parts/specs/bonus-balcony.json.
+
+==============================
+VIDEO (reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: Why the main steel in a balcony is near the top (a balcony is a cantilever, held at one end with nothing under it; its weight bends it down, so the top is stretched and the bottom squeezed; concrete is strong when squeezed and cracks when stretched; so the main bars go near the top, and they run back into the floor to anchor them)
+==============================
+What stops a balcony from snapping off? The steel near the top of the slab.
+
+A balcony like this one is a cantilever: it is held at one end, where it meets the building, and nothing holds up the other end.
+
+Its own weight, and everything on it, bends it down. That stretches the top of the slab and squeezes the bottom.
+
+Concrete is strong when it is squeezed and weak when it is stretched: its strength in tension is only about 10% of its strength in compression. A balcony of plain concrete would crack open at the top, right beside the wall.
+
+So the main steel bars go near the top of the slab, where the stretch is. In a floor that spans from wall to wall it is the other way round: the bottom stretches, so the steel goes in the bottom.
+
+The bars do not stop at the wall. They run back into the floor slab inside, so the building holds on to them.
+
+That is why it matters so much where the bars end up. An engineer who investigated balcony failures in New York City high-rises wrote that, in the cases he looked at, the failure was mostly down to reinforcing put in the wrong place.
+
+Typical detail, simplified. Bar sizes, spacing, concrete cover and how far the bars run back come from the structural engineer's drawings and local code.
+
+Save this and send it to a builder. Follow @the_section_cut for a new construction detail every day.
+
+#construction #concrete #rebar #structuralengineering #civilengineering #balcony #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("What stops a balcony from snapping off?"), about 1 second in (a concrete balcony with a steel guard and a glass door, on a piece of building, against a pale blue wall; the near side of the slab is cut away and a mat of rusty rebar shows where the concrete was).
+
+YOUTUBE SHORT (same file)
+Title: What stops a balcony from snapping off? Why the rebar goes on top
+Description:
+A balcony is a cantilever: held at one end, with nothing under it. Its weight bends it down, so the top of the slab is stretched and the bottom is squeezed. Concrete cracks when it is stretched, so the main steel bars go near the top and run back into the floor inside. Typical detail, simplified. The structural engineer's drawings and local code set the real one.
+
+Subscribe for a new construction detail every day.
+
+#construction #concrete #rebar #Shorts
+
+TIKTOK (same file)
+What stops a balcony from snapping off? The steel near the top of the slab.
+
+A balcony is a cantilever: held at one end, with nothing under it. Its weight bends it down, so the top of the slab is stretched and the bottom is squeezed.
+
+Concrete is strong when squeezed, but stretch it and it cracks. So the main steel bars go near the top, right where the stretch is, and they run back into the floor inside to anchor them.
+
+Typical detail, simplified. The structural engineer's drawings and local code set the real one.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#construction #concrete #rebar #structuralengineering #civilengineering #balcony #howitsbuilt #sectioncut
+
+FACTS CHECKED (not for posting)
+Read on December 23, 2026.
+- Concrete is weak when stretched: "Concrete without reinforcement is weak in tension. The tensile strength of concrete is about 10% of its compressive strength.": American Concrete Institute, Frequently Asked Questions, "Why is reinforced concrete used?" (concrete.org/frequentlyaskedquestions.aspx?faqid=666). The card says "About 10 times weaker when stretched", which is the same figure the other way round.
+- The steel of a cantilevered balcony is in the top: cantilevered slabs "rely on the top matt of reinforcing steel for structural capacity", while slabs supported at the edges need steel in the bottom of the slab: Construction Canada, "Building More Durable Balconies: To steel or not to steel", December 3, 2013 (constructioncanada.net/?p=3345).
+- Why: the top of a cantilever is stretched and the bottom squeezed. This is basic beam bending (a negative bending moment over the support) and no page was needed for it; a U.S. patent read tonight puts it as "horizontal flexural tension in the upper portion of the slab due to negative bending moments" (US 11,220,822, on reinforcing for concrete slabs).
+- Where the bars are matters: a balcony "is a non-redundant structure", and in the cases the author investigated the failure of the concrete was "mostly due to improper placement of the reinforcing": Dan Eschenasy, P.E., "Balcony Issues in High-Rise Buildings", STRUCTURE magazine, November 2017 (structuremag.org/article/balcony-issues-in-high-rise-buildings/). The same article says the typical New York high-rise balcony is "usually not wider than 4 or 5 feet"; the model's balcony is 5 ft.
+- The bars run back into the floor: the video only says they run back "to anchor them". How far is the engineer's call. The one page read on it tonight is an engineers' forum, not a code ("The top bars should extend at least the development length of the bar beyond the support", eng-tips.com thread 449546), so no length is given on screen or in the caption.
+- The model (typical values chosen for the picture; none is stated on screen): an 8 in slab cantilevering 5 ft from an 8 in concrete wall, with the floor slab running back to a second wall; No. 5 top bars 6 in apart with 1 1/2 in of concrete over them, tied to No. 4 cross bars 12 in apart under them; a 42 in steel guard; a glass door in a piece of wall above. An ACI design example read tonight (through Tekla's verification page for the ACI Reinforced Concrete Design Handbook, one-way slab example 1) uses a 7 in slab with a 6 ft cantilever and No. 5 top bars at 12 in, so these are in the usual range. The cover and the guard height were not checked against a code tonight.
+- The pictures are simplified. The bend in step 2 is drawn many times larger than life. Step 3 shows the same balcony with no steel at all, cracked through at the top by the wall and hanging down; a real plain-concrete balcony would break off, and the picture stops short of that. The red and blue areas show where the slab is stretched and squeezed, thickest at the wall where the bending is greatest; they are a picture of the idea, not a stress calculation. Not drawn: bottom and edge bars, the steel in the walls, chairs holding the bars up, the slope and waterproofing of a real balcony, and the door's threshold.

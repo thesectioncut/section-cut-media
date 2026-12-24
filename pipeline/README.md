@@ -26,6 +26,10 @@ The owner sent a benchmark reel (a photoreal stair, one part at a time lit up an
 
 A "Parts of" video made by the daily routine is still filed as `dayNN/am-reel.mp4` or `dayNN/pm-reel.mp4`, with its scene file at `parts/scene_<object>.py` and its words at `parts/specs/dayNNam.json` or `parts/specs/dayNNpm.json`.
 
+## Photoreal "why" videos (first one December 23, 2026)
+
+The owner sent a second kind of benchmark (a photoreal concrete cantilever cut open to show its rebar, with the stressed part lit red) and asked for a video like it. `bonus-balcony/reel.mp4` is the first: a "why" explainer told in steps like a section-cut video, but drawn like a "Parts of ..." video, as a photoreal 3D model, cut on one plane so the steel shows. It adds a red light on concrete that is stretched and a blue one on concrete that is squeezed, a close shot of the bars, and a second version of the model (the same balcony with no steel, cracked) on the same camera. Same size, length, narrator, cards and posting steps as every other video. The scene is `parts/scene_balcony.py` and the video is put together by `parts/compose_balcony.py`; see `parts/README.md`. Use this look when the owner asks for it or when a structure topic is about what goes on inside the concrete.
+
 ## Earlier format (Days 1 to 3, no longer made)
 
 Days 1 to 3 also had a carousel (`post-slide-N.jpg`, 1080x1350) and a still quiz story (`story.jpg`). Their files stay in place.
