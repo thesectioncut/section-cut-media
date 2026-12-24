@@ -70,7 +70,8 @@
    "name": "Stem",
    "def": "The upright wall. It holds back the soil, standing up from the footing like a cantilever.",
    "fact": "Thickest at the bottom, where it bends the most",
-   "label": "left"
+   "label": "left",
+   "glow": 0.35
   },
   {
    "key": "p2",

@@ -32,6 +32,19 @@ The owner sent a second kind of benchmark (a photoreal concrete cantilever cut o
 
 The second is `bonus-columns/reel.mp4` (made December 23, 2026, for December 25): "Square or round: which is stronger?", two columns under the same weight, after the owner sent a benchmark reel of a square and a round column. It adds a second and a third version of the model on the same cameras (the columns with a window cut in each, and the columns overloaded), a dissolve from one to the next, and a fixed meaning for the two colours: red is what fails or pushes, blue is what holds. Scene `parts/scene_columns.py`, video `parts/compose_columns.py`.
 
+### Realistic outdoor render (asked for by the owner on December 24, 2026)
+
+After seeing the two December 25 videos in the studio room, the owner asked why they did not have the look of the reference reels, and then said: keep the labels and the voice, but make the rendered model look realistic. Both were remade that morning and this is now the look for the photoreal videos (`scene_columns.py`, `scene_retwall.py`); the cards, labels, pill, narrator and cameras did not change.
+
+What makes the difference, in the order it matters:
+- **A real place instead of the room.** The columns stand on a damp floor slab on a building site (a concrete frame going up, a tower crane, the site fence, stacks of material). The retaining wall is cut out of a landscape: the wall runs far back, with lawn in front and behind, and the cut shows the layers under it (subsoil, a stony clay, rock) down past the bottom of the frame, so no floor is ever seen.
+- **Daylight.** A sky texture lights the scene (`sky_world`: no sun disc; strength about 0.11 with the AgX view) and a sun lamp with a small angle (1.2 degrees) gives crisp shadows. Thin cloud is painted in for the camera only.
+- **Distance.** Every shot has depth of field (`fstop` on the shot: 1.4 to 2.8 for wide shots, 4 to 5.6 for close ones), and far things fade toward the sky colour (`hazed(material, distance)`). Background models are simple; out of focus and hazed, they read as real. Keep trees far away (a tree line 100 m or more off): close up, simple trees look like toys.
+- **Weathered concrete.** `weathered()` adds rain streaks and uneven patches; `grid_lines()` adds form seams and saw-cut joints; tie holes are small dark plugs; the round column has the spiral seam of a tube form; the slab has damp, shiny patches.
+- Lettering on an object is real geometry (`stencil()`), so it sits in the light like everything else.
+
+Costs: a still takes 3 to 6 minutes instead of 2 to 4 (18 samples is enough with the denoiser), and the retaining wall scene has about 2 million blades of grass. Building many spheres one at a time with `bmesh.ops.create_icosphere` gets slower with every one; `broadleaf()` makes one and copies it.
+
 ## Earlier format (Days 1 to 3, no longer made)
 
 Days 1 to 3 also had a carousel (`post-slide-N.jpg`, 1080x1350) and a still quiz story (`story.jpg`). Their files stay in place.

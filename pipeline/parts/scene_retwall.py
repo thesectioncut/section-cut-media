@@ -6,6 +6,12 @@ then the concrete, so the wall's whole section stands out of the cut (stem, toe,
 the bars, which run on past the concrete. Behind the stem the cut shows the band of drainage gravel with the
 perforated pipe at its foot; two weep pipes come through the stem just above the ground in front.
 
+Since December 24, 2026 the wall is cut out of a landscape, not a block on a studio floor (the owner asked for
+the rendered model to look realistic, keeping the labels and the voice): the wall, the lawns in front of and
+behind it and the ground under them run far back from the cut, the cut shows the layers below the footing
+(subsoil, a stony clay, rock) to well under the frame, and the light is a sky and a sun. The grass is thick near
+the cut and thinner further off; the wall face has form joints, tie holes and a row of weep pipes.
+
 Usage:
   python3 scene_retwall.py <out_dir> <mode> <shots> [scale] [samples]
     mode   beauty | mask
@@ -41,7 +47,8 @@ TOE, HEEL = 0.46, 1.065               # toe 18 in, heel 3 ft 6 in: the footing i
 Y_TOE = -TOE; Y_HEEL = T_B + HEEL
 ZG_F = ZF1 + 0.30                     # the ground in front: 12 in over the toe
 ZG_B = ZT - 0.15                      # the ground behind: 6 in below the top of the wall
-Y_F, Y_BK = -1.55, 2.75               # the block of ground
+Y_F, Y_BK = -45.0, 45.0               # the ground runs this far to either side of the wall
+XFAR, ZDEEP = -160.0, -16.0            # and this far back along the wall, and this deep below it
 TOP_T = 0.20                          # topsoil
 GR_Y = T_B + 0.30                     # drainage gravel: a band about 12 in wide behind the stem
 GR_TOP = ZG_B - 0.32                  # stopped short of the surface and capped with soil
@@ -254,7 +261,7 @@ M_CONC = concrete("concrete", base=0.30, rough=0.78, grain=1.0, pores=1.0)
 M_CUT = cut_concrete("cut")
 M_SOIL = soil("soil")
 M_TOPSOIL = soil("topsoil", (0.120, 0.078, 0.045))
-M_THATCH = soil("thatch", (0.050, 0.085, 0.022))
+M_THATCH = soil("thatch", (0.120, 0.225, 0.038))
 M_GRASS = grass_mat("grass")
 M_STONE = stone("stone")
 M_STONE_BED = paint("stone_bed", (0.06, 0.06, 0.055), 0.95)
@@ -263,6 +270,99 @@ M_REBAR = rebar_mat("rebar")
 M_BEND = steel_mat("bend")
 M_PVC = paint("pvc", (0.80, 0.80, 0.77), 0.38)
 M_HOLE = paint("hole", (0.012, 0.012, 0.012), 0.9)
+
+# ---------- outdoors: materials ----------
+HAZE = (0.60, 0.71, 0.86)                 # the colour that distance fades to (the sky near the horizon)
+HAZE_E = float(os.environ.get("HAZE_E", 0.42))
+
+def bsdf_of(mat):
+    nt, n, l = nodes_of(mat)
+    return n, l, [x for x in n if x.type == "BSDF_PRINCIPLED"][0]
+
+def mul_color(mat, fac, dark):
+    """darken the colour where fac (a socket, 0 to 1) is high"""
+    n, l, bs = bsdf_of(mat)
+    mx = n.new("ShaderNodeMix"); mx.data_type = "RGBA"; mx.blend_type = "MULTIPLY"
+    l.new(fac, mx.inputs[0])
+    if bs.inputs["Base Color"].links: l.new(bs.inputs["Base Color"].links[0].from_socket, mx.inputs[6])
+    else: mx.inputs[6].default_value = bs.inputs["Base Color"].default_value
+    mx.inputs[7].default_value = dark if isinstance(dark, tuple) else (dark, dark, dark, 1)
+    l.new(mx.outputs[2], bs.inputs["Base Color"])
+
+def pos_noise(mat, scale, lo, hi, stretch=(1, 1, 1), detail=3.0):
+    """a 0 to 1 patchiness in world space: noise between lo and hi"""
+    n, l, bs = bsdf_of(mat)
+    g = n.new("ShaderNodeNewGeometry"); mp = n.new("ShaderNodeMapping"); mp.inputs["Scale"].default_value = stretch
+    l.new(g.outputs["Position"], mp.inputs["Vector"])
+    nz = n.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = scale; nz.inputs["Detail"].default_value = detail
+    l.new(mp.outputs[0], nz.inputs["Vector"])
+    mr = n.new("ShaderNodeMapRange"); mr.inputs[1].default_value = lo; mr.inputs[2].default_value = hi
+    l.new(nz.outputs[0], mr.inputs[0])
+    return mr.outputs[0]
+
+def _math(n, l, op, a, b=None):
+    m = n.new("ShaderNodeMath"); m.operation = op
+    for i, v in enumerate((a, b)):
+        if v is None: continue
+        if isinstance(v, (int, float)): m.inputs[i].default_value = v
+        else: l.new(v, m.inputs[i])
+    return m.outputs[0]
+
+def grid_lines(mat, spacing, width, axes="xy", offset=0.0):
+    """1 on thin lines every `spacing` metres along the given world axes (joints, form seams)"""
+    n, l, bs = bsdf_of(mat)
+    g = n.new("ShaderNodeNewGeometry"); sp = n.new("ShaderNodeSeparateXYZ"); l.new(g.outputs["Position"], sp.inputs[0])
+    out = None
+    for ax in axes:
+        v = _math(n, l, "DIVIDE", _math(n, l, "SUBTRACT", sp.outputs["xyz".index(ax)], offset), spacing)
+        d = _math(n, l, "ABSOLUTE", _math(n, l, "SUBTRACT", _math(n, l, "FRACT", _math(n, l, "ADD", v, 0.5)), 0.5))
+        ln = _math(n, l, "LESS_THAN", d, width / 2 / spacing)
+        out = ln if out is None else _math(n, l, "MAXIMUM", out, ln)
+    return out
+
+def rough_by(mat, fac, r0, r1):
+    n, l, bs = bsdf_of(mat)
+    mr = n.new("ShaderNodeMapRange"); mr.inputs[3].default_value = r0; mr.inputs[4].default_value = r1
+    l.new(fac, mr.inputs[0]); l.new(mr.outputs[0], bs.inputs["Roughness"])
+
+def hazed(mat, dist=160.0):
+    """far things fade toward the sky colour with distance from the camera"""
+    n, l, bs = bsdf_of(mat)
+    out = [x for x in n if x.type == "OUTPUT_MATERIAL"][0]
+    cd = n.new("ShaderNodeCameraData")
+    f = _math(n, l, "MINIMUM", _math(n, l, "DIVIDE", cd.outputs["View Distance"], dist), 0.93)
+    em = n.new("ShaderNodeEmission"); em.inputs[0].default_value = (*HAZE, 1); em.inputs[1].default_value = HAZE_E
+    mix = n.new("ShaderNodeMixShader"); l.new(f, mix.inputs[0]); l.new(bs.outputs[0], mix.inputs[1]); l.new(em.outputs[0], mix.inputs[2])
+    l.new(mix.outputs[0], out.inputs[0])
+    return mat
+
+def island_mat(name, c0, c1, rough=0.85):
+    """every separate piece of the mesh gets its own shade between two colours (trees, blades)"""
+    b = NB(name, rough)
+    geo = b.n.new("ShaderNodeNewGeometry")
+    b.color(b.lerp3(sock(geo, "Random Per Island", out=True), c0, c1))
+    return b.m
+
+def weathered(mat, streak=0.80, blotch=0.86):
+    """rain streaks running down and broad uneven patches, as on concrete that has stood outside"""
+    mul_color(mat, pos_noise(mat, 1.0, 0.46, 0.74, stretch=(13, 13, 0.8)), streak)
+    mul_color(mat, pos_noise(mat, 0.9, 0.38, 0.70), blotch)
+    return mat
+
+weathered(M_CONC)
+mul_color(M_CONC, grid_lines(M_CONC, 2.44, 0.006, "x", 0.35), 0.66)           # a form joint every 8 ft along the wall
+M_DAMP = concrete("damp", base=0.17, rough=0.45, grain=1.0, pores=1.0)        # where water has run from a weep hole
+M_CLAY = soil("clay", (0.31, 0.215, 0.125))
+M_ROCK = soil("rock", (0.21, 0.195, 0.175))
+mul_color(M_ROCK, pos_noise(M_ROCK, 1.0, 0.44, 0.60, stretch=(0.22, 0.22, 7.0)), 0.58)   # bedding: flat darker bands
+M_BED = soil("bedrock", (0.105, 0.105, 0.112))
+mul_color(M_BED, pos_noise(M_BED, 1.0, 0.44, 0.60, stretch=(0.15, 0.15, 4.0)), 0.6)
+hazed(M_THATCH, 300)
+M_FIELD = hazed(soil("field", (0.120, 0.225, 0.038)), 300)
+M_TREE = hazed(island_mat("tree", (0.016, 0.050, 0.012), (0.050, 0.105, 0.030)), 900)
+M_FIR = hazed(island_mat("fir", (0.010, 0.030, 0.012), (0.028, 0.062, 0.024)), 900)
+M_TRUNK = hazed(paint("trunk", (0.06, 0.04, 0.03), 0.9), 900)
+M_HILL = hazed(paint("hill", (0.050, 0.095, 0.040), 0.95, grain=0.9), 1150)
 
 # ---------- geometry helpers ----------
 GROUP = {}
@@ -356,11 +456,11 @@ def prism_x(name, prof, x0, x1, mat, group, bevel=0.0):
     faces = [tuple(reversed(range(n))), tuple(range(n, 2 * n))] + [(i, (i + 1) % n, (i + 1) % n + n, i + n) for i in range(n)]
     return add(name, verts, faces, mat, group, bevel)
 
-def grass(name, x0, x1, y0, y1, z, per_m2=26000, seed=11):
+def grass(name, x0, x1, y0, y1, z, per_m2=26000, seed=11, scale=1.0):
     rng = np.random.default_rng(seed)
     n = int((x1 - x0) * (y1 - y0) * per_m2 * float(os.environ.get("GRASS", 1.0)))
     gx = rng.uniform(x0 + 0.006, x1 - 0.006, n); gy = rng.uniform(y0 + 0.006, y1 - 0.006, n)
-    ang = rng.uniform(0, 2 * math.pi, n); wd = rng.uniform(0.0035, 0.0065, n); ht = rng.uniform(0.030, 0.075, n)
+    ang = rng.uniform(0, 2 * math.pi, n); wd = rng.uniform(0.0035, 0.0065, n) * scale; ht = rng.uniform(0.030, 0.075, n) * scale
     lean = rng.uniform(0.0, 0.45, n) * ht; la = rng.uniform(0, 2 * math.pi, n)
     dx, dy = np.cos(ang) * wd / 2, np.sin(ang) * wd / 2
     V = np.empty((n, 3, 3), np.float32)
@@ -377,28 +477,119 @@ def grass(name, x0, x1, y0, y1, z, per_m2=26000, seed=11):
     ob = bpy.data.objects.new(name, me); col.objects.link(ob); me.materials.append(M_GRASS)
     return reg(ob, "common")
 
-# ---------- room ----------
-box("floor", -12, 16, -16, 12, -0.2, 0.0, M_FLOOR, "common")
-box("wall_side", -6.45, -6.2, -16, 12, 0.0, 18.0, M_ROOM, "common")
-box("wall_back", -6.45, 18, 6.2, 6.45, 0.0, 18.0, M_ROOM, "common")
+# ---------- outdoors: builders ----------
+def boxes(name, items, mat, group="common"):
+    """many plain boxes in one mesh: (x0, x1, y0, y1, z0, z1) each"""
+    verts, faces = [], []
+    for (x0, x1, y0, y1, z0, z1) in items:
+        i = len(verts)
+        verts += [(x0, y0, z0), (x1, y0, z0), (x1, y1, z0), (x0, y1, z0), (x0, y0, z1), (x1, y0, z1), (x1, y1, z1), (x0, y1, z1)]
+        faces += [(i, i + 3, i + 2, i + 1), (i + 4, i + 5, i + 6, i + 7), (i, i + 1, i + 5, i + 4), (i + 1, i + 2, i + 6, i + 5), (i + 2, i + 3, i + 7, i + 6), (i + 3, i, i + 4, i + 7)]
+    return add(name, verts, faces, mat, group)
+
+def bars(name, segs, r, mat, group="common", sides=6):
+    """many straight round bars in one mesh: (a, b) end points each"""
+    bm = bmesh.new()
+    for a, b_ in segs:
+        a, b_ = Vector(a), Vector(b_); d = b_ - a
+        M = Matrix.Translation((a + b_) / 2) @ d.to_track_quat("Z", "Y").to_matrix().to_4x4()
+        bmesh.ops.create_cone(bm, cap_ends=True, segments=sides, radius1=r, radius2=r, depth=d.length, matrix=M)
+    me = bpy.data.meshes.new(name); bm.to_mesh(me); bm.free()
+    ob = bpy.data.objects.new(name, me); col.objects.link(ob); me.materials.append(mat)
+    return reg(ob, group)
+
+def conifers(name, n, xr, yr, mat, trunk, seed=3, h=(7.0, 15.0), z=0.0):
+    """a stand of simple fir trees: a trunk and a stack of cones each"""
+    random.seed(seed); bm = bmesh.new(); tr = []
+    for _ in range(n):
+        x, y = random.uniform(*xr), random.uniform(*yr); H = random.uniform(*h); R = H * random.uniform(0.16, 0.22)
+        tr.append(((x, y, z), (x, y, z + H * 0.3)))
+        k = random.randint(10, 13)
+        for i in range(k):
+            f = i / k
+            M = Matrix.Translation((x, y, z + H * (0.20 + 0.80 * f) + H * 0.16)) @ Matrix.Rotation(random.uniform(0, 6.3), 4, "Z") \
+                @ Euler((random.uniform(-0.12, 0.12), random.uniform(-0.12, 0.12), 0.0)).to_matrix().to_4x4()
+            bmesh.ops.create_cone(bm, cap_ends=True, segments=12, radius1=R * (1.0 - 0.86 * f) * random.uniform(0.80, 1.18), radius2=R * 0.03, depth=H * 0.22, matrix=M)
+    me = bpy.data.meshes.new(name); bm.to_mesh(me); bm.free()
+    ob = bpy.data.objects.new(name, me); col.objects.link(ob); me.materials.append(mat); reg(ob, "common")
+    bars(name + "_trunks", tr, 0.16, trunk)
+
+def broadleaf(name, n, xr, yr, mat, trunk, seed=4, h=(5.0, 9.0), z=0.0):
+    """round-headed trees: a trunk and a cloud of leaf masses each. One ball is made once and copied, which is quick."""
+    random.seed(seed); tr = []
+    bm = bmesh.new(); bmesh.ops.create_icosphere(bm, subdivisions=2, radius=1.0)
+    tv = [v.co.copy() for v in bm.verts]; tf = [[v.index for v in f.verts] for f in bm.faces]; bm.free()
+    verts, faces = [], []
+    for _ in range(n):
+        x, y = random.uniform(*xr), random.uniform(*yr); H = random.uniform(*h)
+        tr.append(((x, y, z), (x, y, z + H * 0.55)))
+        for i in range(random.randint(14, 20)):
+            r = H * random.uniform(0.09, 0.17); rz = r * random.uniform(0.7, 0.95)
+            cx, cy, cz = x + random.uniform(-1, 1) * H * 0.30, y + random.uniform(-1, 1) * H * 0.30, z + H * random.uniform(0.42, 0.95)
+            o = len(verts)
+            verts += [(cx + v.x * r, cy + v.y * r, cz + v.z * rz) for v in tv]
+            faces += [[o + k for k in f] for f in tf]
+    me = bpy.data.meshes.new(name); me.from_pydata(verts, [], faces); me.update()
+    for p in me.polygons: p.use_smooth = True
+    ob = bpy.data.objects.new(name, me); col.objects.link(ob); me.materials.append(mat); reg(ob, "common")
+    bars(name + "_trunks", tr, 0.14, trunk)
+
+def hills(name, items, mat):
+    """far hills: big flattened domes, (x, y, radius, height) each"""
+    bm = bmesh.new()
+    for (x, y, r, hgt) in items:
+        bmesh.ops.create_icosphere(bm, subdivisions=4, radius=1.0, matrix=Matrix.Translation((x, y, -hgt * 0.15)) @ Matrix.Diagonal((r, r, hgt, 1.0)))
+    me = bpy.data.meshes.new(name); bm.to_mesh(me); bm.free()
+    for p in me.polygons: p.use_smooth = True
+    ob = bpy.data.objects.new(name, me); col.objects.link(ob); me.materials.append(mat)
+    return reg(ob, "common")
+
+def stencil(name, text, size, loc, rot, mat, group="common"):
+    """lettering as a thin mesh (Blender's own font), centred on loc"""
+    cu = bpy.data.curves.new(name, "FONT"); cu.body = text; cu.size = size; cu.extrude = 0.0015; cu.align_x = "CENTER"; cu.align_y = "CENTER"
+    tmp = bpy.data.objects.new(name + "_c", cu); col.objects.link(tmp)
+    tmp.location = loc; tmp.rotation_euler = rot
+    bpy.context.view_layer.update()
+    me = bpy.data.meshes.new_from_object(tmp.evaluated_get(bpy.context.evaluated_depsgraph_get()))
+    ob = bpy.data.objects.new(name, me); col.objects.link(ob); ob.matrix_world = tmp.matrix_world.copy(); me.materials.append(mat)
+    bpy.data.objects.remove(tmp)
+    return reg(ob, group)
+
+# ---------- the land beyond the piece that is modelled closely ----------
+box("field_f", -700, X_S, -700, Y_F, ZDEEP, ZG_F - 0.02, M_FIELD, "common")
+box("field_b", -700, X_S, Y_BK, 700, ZDEEP, ZG_B - 0.02, M_FIELD, "common")
+box("field_ff", -700, XFAR, Y_F, 0.0, ZDEEP, ZG_F - 0.02, M_FIELD, "common")
+box("field_fb", -700, XFAR, 0.0, Y_BK, ZDEEP, ZG_B - 0.02, M_FIELD, "common")
+conifers("firs", 70, (-230, -110), (-200, 200), M_FIR, M_TRUNK, seed=3, h=(10.0, 18.0), z=ZG_F)
+hills("hills", [(-420, 160, 300, 80), (-520, -260, 340, 100), (-330, -520, 260, 60), (-260, 520, 280, 70), (-760, -40, 420, 130)], M_HILL)
 
 # ---------- the ground, cut back to x = X_S. The pieces overlap the concrete, which hides them there ----------
 Z_SF, Z_SB = ZG_F - TOP_T, ZG_B - TOP_T
-box("sub_front", 0.0, X_S, Y_F, 0.02, 0.0, Z_SF, M_SOIL, "common")
-box("top_front", 0.0, X_S, Y_F, 0.0, Z_SF, ZG_F, M_TOPSOIL, "common")
-box("sub_low", 0.0, X_S, 0.02, Y_BK, 0.0, ZF1, M_SOIL, "common")
-box("sub_back", 0.0, X_S, GR_Y + 0.006, Y_BK, ZF1, Z_SB, M_SOIL, "common")
-box("sub_cap", 0.0, X_S, 0.02, GR_Y + 0.006, GR_TOP + 0.006, Z_SB, M_SOIL, "common")
-box("top_back", 0.0, X_S, 0.02, Y_BK, Z_SB, ZG_B, M_TOPSOIL, "common")
-box("thatch_f", 0.0, X_S, Y_F, 0.0, ZG_F, ZG_F + 0.004, M_THATCH, "common")
-box("thatch_b", 0.0, X_S, y_back(ZG_B), Y_BK, ZG_B, ZG_B + 0.004, M_THATCH, "common")
-grass("grass_f", 0.0, X_S, Y_F, 0.0, ZG_F, seed=11)
-grass("grass_b", 0.0, X_S, y_back(ZG_B), Y_BK, ZG_B, seed=12)
+box("sub_front", XFAR, X_S, Y_F, 0.02, 0.0, Z_SF, M_SOIL, "common")
+box("top_front", XFAR, X_S, Y_F, 0.0, Z_SF, ZG_F, M_TOPSOIL, "common")
+box("sub_low", XFAR, X_S, 0.02, Y_BK, 0.0, ZF1, M_SOIL, "common")
+box("sub_back", XFAR, X_S, GR_Y + 0.006, Y_BK, ZF1, Z_SB, M_SOIL, "common")
+box("sub_cap", XFAR, X_S, 0.02, GR_Y + 0.006, GR_TOP + 0.006, Z_SB, M_SOIL, "common")
+box("top_back", XFAR, X_S, 0.02, Y_BK, Z_SB, ZG_B, M_TOPSOIL, "common")
+box("thatch_f", XFAR, X_S, Y_F, 0.0, ZG_F, ZG_F + 0.004, M_THATCH, "common")
+box("thatch_b", XFAR, X_S, y_back(ZG_B), Y_BK, ZG_B, ZG_B + 0.004, M_THATCH, "common")
+grass("grass_f", X_S - 3.6, X_S, -5.5, 0.0, ZG_F, seed=11)                    # thick near the cut, thinner and coarser further off
+grass("grass_f2", -14.0, X_S - 3.6, -3.2, 0.0, ZG_F, per_m2=9000, seed=13, scale=1.25)
+grass("grass_f3", -16.0, X_S - 3.6, -11.0, -3.2, ZG_F, per_m2=1500, seed=14, scale=2.0)
+grass("grass_b", X_S - 3.6, X_S, y_back(ZG_B), 6.0, ZG_B, seed=12)
+grass("grass_b2", -16.0, X_S - 3.6, y_back(ZG_B), 12.0, ZG_B, per_m2=1500, seed=15, scale=2.0)
+
+# below the wall: subsoil, a stony clay, weathered rock and bedrock, with uneven boundaries between them
+def wavy(base, a, ph):
+    return [(Y_F + i * 0.5, base + a * math.sin((Y_F + i * 0.5) * 0.55 + ph) + a * 0.5 * math.sin((Y_F + i * 0.5) * 1.7 + ph * 2.1)) for i in range(int((Y_BK - Y_F) / 0.5) + 1)]
+T1 = [(Y_F, 0.0), (Y_BK, 0.0)]; T2 = wavy(-0.75, 0.10, 0.4); T3 = wavy(-2.5, 0.16, 1.7); T4 = wavy(-5.8, 0.22, 2.9); T5 = [(Y_F, ZDEEP), (Y_BK, ZDEEP)]
+for nm, top, bot, mat in (("lay_a", T1, T2, M_SOIL), ("lay_b", T2, T3, M_CLAY), ("lay_c", T3, T4, M_ROCK), ("lay_d", T4, T5, M_BED)):
+    prism_x(nm, top + bot[::-1], XFAR, X_S, mat, "common")
 
 # ---------- the wall: stem, toe, heel and shear key are separate pieces of one pour, so each can be lit ----------
 SK = 0.0015
 def piece(name, prof):
-    a = prism_x(name, prof, 0.0, X_C, M_CONC, "common")
+    a = prism_x(name, prof, XFAR, X_C, M_CONC, "common")
     b_ = prism_x(name + "_skin", prof, X_C, X_C + SK, M_CUT, "common")
     return [a, b_]
 stem = piece("stem", [(0.0, ZF1), (T_B, ZF1), (T_T, ZT), (0.0, ZT)])
@@ -436,9 +627,9 @@ for k, (y, z) in enumerate(long_bars):
     rebar.append(tube(f"long_{k}", (X_C - 0.30, y, z), (X_B - 0.02 * (k % 3), y, z), R4, M_REBAR, "common", 18))
 
 # ---------- drainage: gravel behind the stem, a perforated pipe at its foot, weep pipes through the stem ----------
-gravel_bed = box("gravel_bed", 0.0, X_S - 0.014, 0.02, GR_Y, ZF1, GR_TOP, M_STONE_BED, "common")
-box("fabric_side", 0.0, X_S, GR_Y, GR_Y + 0.006, ZF1, GR_TOP + 0.006, M_FABRIC, "common")
-box("fabric_top", 0.0, X_S, 0.02, GR_Y, GR_TOP, GR_TOP + 0.006, M_FABRIC, "common")
+gravel_bed = box("gravel_bed", XFAR, X_S - 0.014, 0.02, GR_Y, ZF1, GR_TOP, M_STONE_BED, "common")
+box("fabric_side", XFAR, X_S, GR_Y, GR_Y + 0.006, ZF1, GR_TOP + 0.006, M_FABRIC, "common")
+box("fabric_top", XFAR, X_S, 0.02, GR_Y, GR_TOP, GR_TOP + 0.006, M_FABRIC, "common")
 random.seed(7)
 bm = bmesh.new()
 def stone_at(x, y, z, r):
@@ -456,7 +647,7 @@ me = bpy.data.meshes.new("gravel"); bm.to_mesh(me); bm.free()
 gravel = bpy.data.objects.new("gravel", me); col.objects.link(gravel); me.materials.append(M_STONE); reg(gravel, "common")
 
 PIPE_END = X_S + 0.30
-pipe = [tube("pipe", (0.02, PIPE_Y, PIPE_Z), (PIPE_END, PIPE_Y, PIPE_Z), PIPE_R, M_PVC, "common", 40),
+pipe = [tube("pipe", (XFAR, PIPE_Y, PIPE_Z), (PIPE_END, PIPE_Y, PIPE_Z), PIPE_R, M_PVC, "common", 40),
         tube("pipe_bore", (PIPE_END - 0.01, PIPE_Y, PIPE_Z), (PIPE_END + 0.0008, PIPE_Y, PIPE_Z), PIPE_R - 0.006, M_HOLE, "common", 40)]
 bm = bmesh.new()
 x = X_S + 0.035
@@ -475,6 +666,31 @@ for k, x in enumerate(WEEP_X):
     weeps.append(tube(f"weep_{k}", (x, -0.022, WEEP_Z - 0.004), (x, T_B + 0.03, WEEP_Z + 0.004), WEEP_R, M_PVC, "common", 36))
     weeps.append(tube(f"weep_bore_{k}", (x, -0.0228, WEEP_Z - 0.004), (x, 0.0, WEEP_Z - 0.0038), WEEP_R - 0.005, M_HOLE, "common", 36))
 
+bm = bmesh.new()                                   # tie holes left by the formwork, in rows along the face
+x = X_C - 0.45
+while x > -26.0:
+    for zz in (ZG_F + 0.45, ZG_F + 1.05, ZG_F + 1.65, ZG_F + 2.2):
+        bmesh.ops.create_cone(bm, cap_ends=True, segments=10, radius1=0.011, radius2=0.011, depth=0.004,
+                              matrix=Matrix.Translation((x, 0.0005, zz)) @ Euler((math.pi / 2, 0, 0)).to_matrix().to_4x4())
+    x -= 0.61
+me = bpy.data.meshes.new("tie_holes"); bm.to_mesh(me); bm.free()
+th = bpy.data.objects.new("tie_holes", me); col.objects.link(th); me.materials.append(M_HOLE); reg(th, "common"); stem.append(th)
+for k, x in enumerate(WEEP_X):
+    stem.append(box(f"damp_{k}", x - 0.03, x + 0.03, -0.0006, 0.0, ZG_F, WEEP_Z - WEEP_R + 0.004, M_DAMP, "common"))
+for k in range(2, 20):                             # the weep pipes carry on along the wall
+    x = WEEP_X[1] - 1.32 * k
+    tube(f"weep_far_{k}", (x, -0.022, WEEP_Z - 0.004), (x, T_B + 0.03, WEEP_Z + 0.004), WEEP_R, M_PVC, "common", 24)
+    tube(f"weep_far_bore_{k}", (x, -0.0228, WEEP_Z - 0.004), (x, 0.0, WEEP_Z - 0.0038), WEEP_R - 0.005, M_HOLE, "common", 24)
+random.seed(17); bm = bmesh.new()                  # stones showing in the cut face of the clay
+for _ in range(700):
+    r = random.uniform(0.018, 0.065)
+    stone_at(X_S - r * 0.45, random.uniform(-10.0, 10.0), random.uniform(-2.2, -0.98), r)
+for _ in range(60):
+    r = random.uniform(0.07, 0.16)
+    stone_at(X_S - r * 0.35, random.uniform(-10.0, 10.0), random.uniform(-5.2, -2.9), r)
+me = bpy.data.meshes.new("cobbles"); bm.to_mesh(me); bm.free()
+cb = bpy.data.objects.new("cobbles", me); col.objects.link(cb); me.materials.append(M_STONE); reg(cb, "common")
+
 PARTS = {
     "stem": stem, "toe": toe, "heel": heel, "key": key,
     "rebar": rebar,
@@ -490,12 +706,12 @@ POINTS = {
 # ---------- shots ----------
 ALL = ("common",)
 SHOT = {
-    "hero":  dict(pos=(13.1, -10.9, 5.6), look=(1.75, 0.30, 2.95), lens=30, parts=[]),
-    "sect":  dict(pos=(13.4, -3.0, 2.8), look=(2.9, 0.45, 1.98), lens=30, parts=["stem"]),
-    "base":  dict(pos=(8.1, -1.9, 1.55), look=(2.93, 0.45, 0.60), lens=30, parts=["toe", "heel", "key"]),
-    "steel": dict(pos=(5.35, -1.75, 1.95), look=(3.05, 0.22, 1.12), lens=30, parts=["rebar"]),
-    "drain": dict(pos=(5.6, 2.75, 1.95), look=(2.7, 0.52, 1.10), lens=30, parts=["gravel", "pipe"]),
-    "weep":  dict(pos=(3.95, -1.25, 1.50), look=(1.40, 0.0, 1.27), lens=34, parts=["weep"]),
+    "hero":  dict(pos=(11.06, -8.88, 5.12), look=(1.75, 0.30, 2.95), lens=30, fstop=2.0, parts=[]),
+    "sect":  dict(pos=(13.4, -3.0, 2.8), look=(2.9, 0.45, 1.98), lens=30, fstop=2.0, parts=["stem"]),
+    "base":  dict(pos=(8.1, -1.9, 1.55), look=(2.93, 0.45, 0.60), lens=30, fstop=2.8, parts=["toe", "heel", "key"]),
+    "steel": dict(pos=(5.35, -1.75, 1.95), look=(3.05, 0.22, 1.12), lens=30, fstop=4.0, parts=["rebar"]),
+    "drain": dict(pos=(5.6, 2.75, 1.95), look=(2.7, 0.52, 1.10), lens=30, fstop=4.0, parts=["gravel", "pipe"]),
+    "weep":  dict(pos=(3.95, -1.25, 1.50), look=(1.40, 0.0, 1.27), lens=34, fstop=5.6, parts=["weep"]),
 }
 if os.environ.get("SHOTS_JSON"):          # try camera angles without editing this file
     for k_, v_ in json.loads(os.environ["SHOTS_JSON"]).items():
@@ -518,10 +734,35 @@ def light(name, kind, loc, look, energy, size=None, angle=None):
     ob.rotation_euler = (Vector(look) - Vector(loc)).to_track_quat("-Z", "Y").to_euler()
     return ob
 
+def sky_world(elev, rot, strength):
+    """a clear daytime sky that lights the scene; thin high cloud is painted in for the camera only"""
+    for x in list(wn): wn.remove(x)
+    sky = wn.new("ShaderNodeTexSky")
+    for t in ("MULTIPLE_SCATTERING", "NISHITA"):
+        try: sky.sky_type = t; break
+        except Exception: pass
+    for k, v in (("sun_disc", False), ("sun_elevation", math.radians(elev)), ("sun_rotation", math.radians(rot)), ("aerosol_density", 1.3), ("dust_density", 1.3)):
+        try: setattr(sky, k, v)
+        except Exception: pass
+    tc = wn.new("ShaderNodeTexCoord"); mp = wn.new("ShaderNodeMapping"); mp.inputs["Scale"].default_value = (1.0, 1.0, 5.0)
+    wl.new(tc.outputs["Generated"], mp.inputs["Vector"])
+    nz = wn.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 2.4; nz.inputs["Detail"].default_value = 7.0
+    wl.new(mp.outputs[0], nz.inputs["Vector"])
+    mr = wn.new("ShaderNodeMapRange"); mr.inputs[1].default_value = 0.52; mr.inputs[2].default_value = 0.78; mr.inputs[4].default_value = 0.55
+    wl.new(nz.outputs[0], mr.inputs[0])
+    lp = wn.new("ShaderNodeLightPath"); cam_only = wn.new("ShaderNodeMath"); cam_only.operation = "MULTIPLY"
+    wl.new(mr.outputs[0], cam_only.inputs[0]); wl.new(lp.outputs["Is Camera Ray"], cam_only.inputs[1])
+    mx = wn.new("ShaderNodeMix"); mx.data_type = "RGBA"
+    wl.new(cam_only.outputs[0], mx.inputs[0]); wl.new(sky.outputs[0], mx.inputs[6]); mx.inputs[7].default_value = (float(os.environ.get("CLOUD", 6.0)),) * 3 + (1,)
+    bg2 = wn.new("ShaderNodeBackground"); bg2.inputs[1].default_value = strength
+    wl.new(mx.outputs[2], bg2.inputs[0])
+    wo = wn.new("ShaderNodeOutputWorld"); wl.new(bg2.outputs[0], wo.inputs[0])
+
 if MODE == "beauty":
-    bg.inputs[0].default_value = (1, 1, 1, 1); bg.inputs[1].default_value = 0.62
+    sky_world(41.0, 137.0, float(os.environ.get("SKY", 0.11)))
     sun = [float(v) for v in os.environ.get("SUN", "6.0,-5.2,8.0").split(",")]
-    light("sun", "SUN", tuple(sun), (0.6, 0.6, 1.0), 4.2, angle=math.radians(10))
+    sl = light("sun", "SUN", tuple(sun), (0.6, 0.6, 1.0), float(os.environ.get("SUNE", 3.9)), angle=math.radians(1.2))
+    sl.data.color = (1.0, 0.95, 0.88)
 else:
     bg.inputs[0].default_value = (0, 0, 0, 1); bg.inputs[1].default_value = 0.0
 

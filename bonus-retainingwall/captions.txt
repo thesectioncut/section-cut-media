@@ -2,6 +2,8 @@ THE SECTION CUT - BONUS: CAN YOU NAME EVERY PART OF A RETAINING WALL? (one video
 
 Made on December 23, 2026 (night) and scheduled for December 25, 2026, 9:00 AM, as that day's morning video. The owner sent two benchmark reels that night (see bonus-columns/captions.txt), asked for two videos like them for the page, and said they could go up in two days. This is the second.
 
+Remade on the morning of December 24, 2026, with the column video: the owner asked for the rendered model to look realistic, keeping the labels and the voice. The words, the narration, the cards and the part cameras are the same; the wall is now cut out of a landscape in daylight (lawn in front and behind, the layers of ground under the footing showing in the cut) instead of standing as a block in the studio room. The scheduled posts were changed to the new file.
+
 Not on YouTube yet: when the posts were scheduled, Buffer refused this video's YouTube Short ("the maximum number of posts YouTube allows in a day (1)"), because the column video already has the YouTube post for December 25. The title and description below are ready if the owner wants it on another day.
 
 Format: a "Parts of ..." reel: our own photoreal 3D model, script and voice. Day 11 AM ("Why doesn't this wall tip over?") covered how a retaining wall works, as a flat section-cut drawing; this one names the parts. Scene pipeline/parts/scene_retwall.py, words pipeline/parts/specs/bonus-retainingwall.json, video pipeline/parts/compose.py.
@@ -29,7 +31,7 @@ Save this and send it to a builder. Follow @the_section_cut for a new constructi
 
 #construction #retainingwall #concrete #rebar #civilengineering #drainage #howitsbuilt #sectioncut
 
-Cover frame: the opening title card ("Can you name every part of a retaining wall?"), about 1 second in (a grey concrete retaining wall in a block of ground with grass on top, cut through at the near end so its T-shaped section, its bars, the gravel behind it and a white drain pipe show; white room).
+Cover frame: the opening title card ("Can you name every part of a retaining wall?"), about 1 second in (a long grey concrete retaining wall with lawn below it and above it under a blue sky; the ground is cut away at the near end, so the wall's T-shaped section, its bars and the white drain pipe show against brown soil with a band of stony clay beneath).
 
 YOUTUBE SHORT (same file)
 Title: Can you name every part of a retaining wall?
