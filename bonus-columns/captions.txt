@@ -1,0 +1,60 @@
+THE SECTION CUT - BONUS: SQUARE OR ROUND, WHICH COLUMN IS STRONGER? (one video)
+
+Made on December 23, 2026 (night) and scheduled for December 25, 2026, 7:00 PM, as that day's night video. The owner sent two benchmark reels that night (two photoreal concrete columns, one square and one round, under the same weight; and a photoreal concrete retaining wall cut through with the soil behind it), asked for two videos like them for the page, and said they could go up in two days. This is the first; the second is bonus-retainingwall/.
+
+Format: a "why" explainer in the photoreal look: our own 3D model, script and voice. Red marks what fails and blue what holds. Scene pipeline/parts/scene_columns.py, video pipeline/parts/compose_columns.py, words pipeline/parts/specs/bonus-columns.json.
+
+==============================
+VIDEO (reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: With the same concrete and steel a square and a round column crush at about the same load; the difference is the steel around the bars (separate ties in the square one, a continuous spiral in the round one); squeezed concrete pushes outward and the spiral holds it in; overloaded, the tied column fails suddenly and the spiral column loses its shell but its core hangs on
+==============================
+Square or round: which column is stronger? It's not the shape. It's the steel wrapped around it.
+
+Take two concrete columns with the same amount of concrete and the same upright bars. Push straight down on them and, on paper, both crush at about the same load.
+
+The difference is inside. A square column usually has ties: separate closed hoops of small bar, spaced up the column. A round column usually has a spiral: one continuous coil.
+
+When concrete is squeezed from the top, it tries to bulge out sideways. A spiral wraps the core all the way around, turn after turn, and squeezes it back.
+
+Overload them both and the tied column tends to fail suddenly: the cover breaks off and the bars buckle between the ties. The spiral column loses its outer shell, but the core inside the spiral keeps carrying load, so it gives a warning first.
+
+That is why the U.S. concrete code, ACI 318, allows a spiral column about 20% more load than a tied column with the same concrete and steel.
+
+Typical details, simplified. Column size, bars, ties and spirals come from the structural engineer's drawings and local code.
+
+Save this and send it to a builder. Follow @the_section_cut for a new construction detail every day.
+
+#construction #concrete #rebar #structuralengineering #civilengineering #columns #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Square or round: which is stronger?"), about 1 second in (two grey concrete columns, one square and one round, each on a pad footing and each carrying a dark steel weight with an orange band, against a pale blue wall).
+
+YOUTUBE SHORT (same file)
+Title: Square or round: which concrete column is stronger?
+Description:
+Two concrete columns with the same concrete and the same upright bars crush at about the same load. The difference is inside: a square column usually has separate ties, a round one usually has a continuous spiral. The spiral wraps the core all the way around and holds it together, so an overloaded spiral column loses its shell but its core hangs on, while a tied column tends to fail suddenly. Typical details, simplified. The structural engineer's drawings and local code set the real ones.
+
+Subscribe for a new construction detail every day.
+
+#construction #concrete #rebar #Shorts
+
+TIKTOK (same file)
+Square or round: which column is stronger? It's not the shape. It's the steel wrapped around it.
+
+With the same concrete and the same upright bars, both crush at about the same load. But a square column usually has separate ties, and a round one usually has a continuous spiral.
+
+Squeezed concrete pushes outward. The spiral wraps the core all the way around and squeezes it back. Overload them both: the tied column tends to fail suddenly, while the spiral column loses its shell but its core hangs on.
+
+Typical details, simplified. The structural engineer's drawings and local code set the real ones.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#construction #concrete #rebar #structuralengineering #civilengineering #columns #howitsbuilt #sectioncut
+
+FACTS CHECKED (not for posting)
+Read on December 23, 2026.
+- Strength reduction factors: 0.65 for tied columns and 0.75 for spiral columns ("Pn Compression (spiral) 0.75", "Pn Compression (other) 0.65", citing ACI 318 21.2.2); the most axial load allowed is 0.80 of the nominal strength for a tied column and 0.85 for a spiral one, and the nominal strength itself, 0.85 f'c (Ag - As) + fy As, does not depend on the shape: University of Michigan, Architecture 324 Structures II, lecture "Concrete Columns (ACI 318)" (structures.tcaup.umich.edu/lectures/Lec19/19_324w25_ConcreteColumns.pdf). The same two limits, 0.85 and 0.80: Bentley RAM Structural System help, "Column Resistance".
+- "About 20% more load" is worked out from those four numbers, not quoted: 0.75 x 0.85 = 0.64 against 0.65 x 0.80 = 0.52, which is 23% more design strength for the same concrete and steel. The card rounds it down to "about 20%". The Michigan lecture puts the difference in strength alone at "about 5%" (0.85 against 0.80).
+- How they fail: "Spiral columns are more ductile in failure"; design failure is "the spalling of the cover concrete" and "Even with the cover cracked the column will continue to carry load"; ties "restrain the expansion of the core concrete and the outward buckling of the longitudinal bars": the same Michigan lecture. The spiral "prevents catastrophic failure, instead giving rise to a much slower ductile failure": Wikipedia, "Reinforced concrete column" (read for the wording only; the lecture is the source).
+- Sizes: spiral clear spacing between 1 in and 3 in, spiral bar at least 3/8 in; ties No. 3 for bars up to No. 10, spaced no more than 16 bar diameters, 48 tie diameters or the least width of the column; at least 4 bars in a square tied column and 6 in a round one: the same Michigan lecture.
+- The model (typical values chosen for the picture; only the spiral spacing is stated on screen): a 16 in square column (256 sq in) and an 18 in round column (254 sq in), each with eight No. 8 bars and 1 1/2 in of cover; No. 3 ties 12 in apart (16 in would be allowed here); a No. 3 spiral at a 2 in pitch.
+- The pictures are simplified. A square column can be built with a spiral and a round one with ties; the video shows the usual pairing and the caption says "usually". The weights are a picture of "the same load": real columns of this size carry far more than a block of steel that size weighs. The overloaded columns are a picture of the idea (cover gone, bars buckled between the ties and the core sheared in the tied column; shell gone and the core still wrapped in the spiral column), not the result of a test or a calculation, and the tied column is shown short of collapse. Columns are also loaded off-centre and sideways in real buildings; the video is about straight-down load only.

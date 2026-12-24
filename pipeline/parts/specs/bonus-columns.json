@@ -1,0 +1,84 @@
+{
+ "key": "bonus-columns",
+ "title": "Square or round: which column is stronger?",
+ "segments": [
+  [
+   "hook",
+   "Square or round: which column is stronger?"
+  ],
+  [
+   "s1",
+   "Same concrete, same steel: they crush at about the same load."
+  ],
+  [
+   "s2a",
+   "The real difference is inside."
+  ],
+  [
+   "s2b",
+   "A square column has separate ties. A round one, a spiral."
+  ],
+  [
+   "s3",
+   "Squeezed concrete pushes outward."
+  ],
+  [
+   "s4",
+   "The spiral wraps it all the way around, and squeezes it back."
+  ],
+  [
+   "s5a",
+   "Overload them, and the tied column fails suddenly."
+  ],
+  [
+   "s5b",
+   "The spiral one loses its shell, but its core hangs on."
+  ],
+  [
+   "out1",
+   "It's not the shape. It's the steel wrapped around it."
+  ],
+  [
+   "out2",
+   "Save this, and send it to a builder."
+  ]
+ ],
+ "hook_lines": [
+  "Square or round:",
+  "which is stronger?"
+ ],
+ "hook_hint": "Hint: it's not the shape.",
+ "steps": [
+  {
+   "title": "Same concrete, same steel",
+   "line": "Push straight down, and both crush at about the same load."
+  },
+  {
+   "title": "The difference is inside",
+   "line": "Square: separate ties. Round: one continuous spiral."
+  },
+  {
+   "title": "Squeezed concrete pushes out",
+   "line": "Press down on it, and it tries to bulge sideways."
+  },
+  {
+   "title": "The spiral squeezes it back",
+   "line": "It wraps the core all the way around, turn after turn.",
+   "fact": "Spiral turns: 1 to 3 in. apart"
+  },
+  {
+   "title": "Now overload them both",
+   "line": "Tied: it fails suddenly. Spiral: the shell breaks off, but the core hangs on.",
+   "fact": "Spiral columns are allowed about 20% more load"
+  }
+ ],
+ "payoff": [
+  "It's not the shape.",
+  "It's the steel wrapped around it."
+ ],
+ "cta": "Save + send to a builder",
+ "note": "segments is read aloud by ../tts.py; steps, hook_lines, payoff and cta are what is shown. compose_columns.py reads the rest.",
+ "same_camera": {
+  "fail_in": "fail"
+ }
+}
