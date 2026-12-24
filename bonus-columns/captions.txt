@@ -2,6 +2,8 @@ THE SECTION CUT - BONUS: SQUARE OR ROUND, WHICH COLUMN IS STRONGER? (one video)
 
 Made on December 23, 2026 (night) and scheduled for December 25, 2026, 7:00 PM, as that day's night video. The owner sent two benchmark reels that night (two photoreal concrete columns, one square and one round, under the same weight; and a photoreal concrete retaining wall cut through with the soil behind it), asked for two videos like them for the page, and said they could go up in two days. This is the first; the second is bonus-retainingwall/.
 
+Remade on the morning of December 24, 2026: the owner asked why the video did not have the look of the reference reel, and then for the rendered model to look realistic, keeping the labels and the voice. The words, the narration, the cards and the cameras are the same; the columns now stand outdoors on a building site in daylight instead of in the studio room, and each weight is lettered "100 TON". The scheduled posts were changed to the new file.
+
 Format: a "why" explainer in the photoreal look: our own 3D model, script and voice. Red marks what fails and blue what holds. Scene pipeline/parts/scene_columns.py, video pipeline/parts/compose_columns.py, words pipeline/parts/specs/bonus-columns.json.
 
 ==============================
@@ -26,7 +28,7 @@ Save this and send it to a builder. Follow @the_section_cut for a new constructi
 
 #construction #concrete #rebar #structuralengineering #civilengineering #columns #howitsbuilt #sectioncut
 
-Cover frame: the opening title card ("Square or round: which is stronger?"), about 1 second in (two grey concrete columns, one square and one round, each on a pad footing and each carrying a dark steel weight with an orange band, against a pale blue wall).
+Cover frame: the opening title card ("Square or round: which is stronger?"), about 1 second in (two grey concrete columns, one square and one round, each on a pad footing and each carrying a dark steel weight lettered "100 TON" with an orange band, on a concrete slab on a building site: a concrete frame going up and a yellow tower crane behind, blue sky).
 
 YOUTUBE SHORT (same file)
 Title: Square or round: which concrete column is stronger?
@@ -57,4 +59,5 @@ Read on December 23, 2026.
 - How they fail: "Spiral columns are more ductile in failure"; design failure is "the spalling of the cover concrete" and "Even with the cover cracked the column will continue to carry load"; ties "restrain the expansion of the core concrete and the outward buckling of the longitudinal bars": the same Michigan lecture. The spiral "prevents catastrophic failure, instead giving rise to a much slower ductile failure": Wikipedia, "Reinforced concrete column" (read for the wording only; the lecture is the source).
 - Sizes: spiral clear spacing between 1 in and 3 in, spiral bar at least 3/8 in; ties No. 3 for bars up to No. 10, spaced no more than 16 bar diameters, 48 tie diameters or the least width of the column; at least 4 bars in a square tied column and 6 in a round one: the same Michigan lecture.
 - The model (typical values chosen for the picture; only the spiral spacing is stated on screen): a 16 in square column (256 sq in) and an 18 in round column (254 sq in), each with eight No. 8 bars and 1 1/2 in of cover; No. 3 ties 12 in apart (16 in would be allowed here); a No. 3 spiral at a 2 in pitch.
+- The lettering "100 TON" on each weight: 100 short tons is 200 kips, well inside what the square column in the model is designed for (0.65 x 0.80 x [0.85 x 4 ksi x (256 - 6.32) + 60 ksi x 6.32] = about 640 kips, with 4,000 psi concrete and Grade 60 bars; worked out with the formulas above, not quoted). A steel block that size would itself weigh about 3 tons: the lettering is a picture of the load, not the weight of the block.
 - The pictures are simplified. A square column can be built with a spiral and a round one with ties; the video shows the usual pairing and the caption says "usually". The weights are a picture of "the same load": real columns of this size carry far more than a block of steel that size weighs. The overloaded columns are a picture of the idea (cover gone, bars buckled between the ties and the core sheared in the tied column; shell gone and the core still wrapped in the spiral column), not the result of a test or a calculation, and the tied column is shown short of collapse. Columns are also loaded off-centre and sideways in real buildings; the video is about straight-down load only.

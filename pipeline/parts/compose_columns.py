@@ -377,8 +377,8 @@ def pic_s1(tau, T, c, g, ui):
             outline(c, g, polys("hero", part), c_, a * (0.55 + 0.45 * flash), 0.05 + 0.20 * flash, glow=0.8)
         m = mid("hero", "sq_mid", "rd_mid"); mx, my = on(c_, m)
         label(c, "SAME CONCRETE + STEEL", 0, 0, W / 2, my + 40, tau - 0.30, size=40, dot=False)
-        b = mid("hero", "sq_blk", "rd_blk"); bx, by = on(c_, b)
-        label(c, "SAME LOAD", 0, 0, W / 2, by + 6, tau - 0.50 * T, color=NAVY, size=44, dot=False)
+        b = mid("hero", "sq_top", "rd_top"); bx, by = on(c_, b)                 # just under the two weights, clear of the lettering on them
+        label(c, "SAME LOAD", 0, 0, W / 2, by + 58, tau - 0.50 * T, color=NAVY, size=44, dot=False)
         draw_card(c, 0, tau)
     return img
 
@@ -399,7 +399,7 @@ def pic_s2a(tau, T, c, g, ui):
         draw_card(c, 1, tau)
     return img
 
-S_CAGE = 0.635                                   # the whole width of the cage still
+S_CAGE = 1.016 * W / 1296                        # the whole width of the cage still (rendered at scale 0.9)
 
 def cam_cage(u, z0=S_CAGE, z1=S_CAGE + 0.02):
     return cam_win("cage", z0 + (z1 - z0) * u)
