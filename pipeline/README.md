@@ -12,7 +12,7 @@ Folder `dayNN/`:
 
 | File | Spec |
 | --- | --- |
-| `am-reel.mp4` | Morning video. 1080x1920, 30 fps, H.264 + AAC, 25 to 30 s, narrated. The hook lands in the first second. The opening title card is the cover. On-screen cards repeat the narration for sound-off viewing. Closes with a real-life payoff line, then a save or send prompt with "Follow @the_section_cut". |
+| `am-reel.mp4` | Morning video. 1080x1920, 30 fps, H.264 + AAC, 25 to 30 s, narrated. The hook lands in the first second. The opening title card is the cover. On-screen cards repeat the narration for sound-off viewing. Closes with a real-life payoff line, then a save or send prompt with "Follow @the_section_cut" and the three pages under it (see "The three pages on every video"). |
 | `pm-reel.mp4` | Night video. Same spec, a different topic. |
 | `captions.txt` | One caption per video, 6 to 8 hashtags each. |
 
@@ -42,7 +42,24 @@ Days 1 to 3 also had a carousel (`post-slide-N.jpg`, 1080x1350) and a still quiz
 - Navy cards `#141B34`, white text, orange accent `#F7941D`, hint text `#FFC56B`.
 - Font: Poppins (Bold for titles, Medium for body).
 - Numbered orange badges on the parts being explained.
-- Footer pill with the logo (`pipeline/assets/logo.png`) and `@the_section_cut`.
+- Footer pill with the logo (`pipeline/assets/logo.png`), `@the_section_cut` and, under it, `Instagram · TikTok · YouTube` (see the next section).
+
+## The three pages on every video (from December 24, 2026)
+
+On December 23, 2026 the owner asked that, from now on, every video names his three pages, so that a viewer on one can follow the other two. The handle is the same on all three: `@the_section_cut` on Instagram, on TikTok and on YouTube (YouTube shows it as `@The_section_cut`; handles there ignore capitals). Every video, in every format, carries it twice:
+
+1. The pill, bottom left, on every frame before the closing card: the logo, `@the_section_cut` in white, and under it `Instagram · TikTok · YouTube` in the hint colour. It is 484 x 92 px at x 48, y 1378 to 1470. Most viewers leave before the end, so this is the one most of them see.
+2. The closing card, three lines: the save or send line in orange, `Follow @the_section_cut` in white, `on Instagram · TikTok · YouTube` in the hint colour.
+
+Names in words only: no platform logos (see Rules). Do not shorten it to one or two of the three, and do not move it.
+
+Where it is drawn:
+
+- "Parts of ..." and photoreal videos: `draw_handle` and `draw_cta` in `parts/compose.py` and `parts/compose_balcony.py`. Nothing to do for a new video; it comes out with the label.
+- Section-cut videos: `pagesPill()` and the three-line closing card in `src/scene-day21am.js` and `src/scene-day21pm.js`. Copy one of these two for a new scene, not an older one: scene files before Day 21 have no pill and a two-line card. Lay the drawing out so that no label, badge or moving part sits under the pill (x 48 to 532, y 1378 to 1470) while it is on screen. The two Day 21 scenes were drawn before the pill existed, so a badge or two of theirs sits under it; do not copy that.
+- A finished video made before this date that is going out again (an Instagram hit posted to YouTube or TikTok, for example): `parts/relabel.py` covers the old pill and the old closing card with the new ones and leaves the rest of the picture and the sound as they were. It works on videos made with `parts/compose.py` or `parts/compose_balcony.py` (December 17, 2026 onward). If a label in the old video sits just right of the old pill, the script says so; run it again with `pill=narrow` (the same words with a small logo, 404 px wide) and look at those frames. `bonus-balcony/reel.mp4` was relabelled this way on the night of December 23, 2026, before it was posted. For an older section-cut video, change its scene file as above and render it again.
+
+Before handing a video over, look at one frame from the middle and one from the end and check that both show all three names, spelled as above.
 
 ## How Day 1 was made
 

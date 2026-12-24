@@ -29,6 +29,8 @@ RED_BGR = (34, 40, 232)
 BLUE_BGR = (240, 118, 30)
 CARD_X, CARD_Y, CARD_W = 60, 250, 960
 SAFE_BOTTOM = 1470
+HANDLE = "@the_section_cut"                    # the same handle on all three pages
+PAGES = "Instagram \u00b7 TikTok \u00b7 YouTube"       # every video names them: on the pill and on the closing card
 
 # ------------------------------------------------------------------ timeline and voice mix
 seg = json.load(open(os.path.join(VO, "segments.json")))
@@ -253,24 +255,29 @@ def draw_payoff(c, tau):
     c.restore()
 
 def draw_cta(c, tau):
+    """closing card: save or send, follow, and the three pages (Instagram, TikTok, YouTube)"""
     a = ease(tau / 0.25); sc = 0.9 + 0.1 * back(tau / 0.3)
-    l1, l2 = spec["cta"], "Follow @the_section_cut"
-    font(c, 46, "bold"); w1 = tw(c, l1); font(c, 40, "medium"); w2 = tw(c, l2)
-    w = 28 + 104 + 28 + max(w1, w2) + 52; h = 160; x = W / 2 - w / 2; y = 1300
+    l1, l2, l3 = spec["cta"], "Follow " + HANDLE, "on " + PAGES
+    font(c, 46, "bold"); w1 = tw(c, l1); font(c, 40, "medium"); w2 = tw(c, l2); font(c, 32, "medium"); w3 = tw(c, l3)
+    w = 28 + 104 + 28 + max(w1, w2, w3) + 52; h = 200; x = W / 2 - w / 2; y = SAFE_BOTTOM - 6 - h
     c.save(); c.translate(W / 2, y + h / 2); c.scale(sc, sc); c.translate(-W / 2, -(y + h / 2))
     shadow(c, x, y, w, h, 80, 0.25 * a)
     c.set_source_rgba(*NAVY, a); rrect(c, x, y, w, h, 80); c.fill()
-    c.save(); rrect(c, x + 28, y + 28, 104, 104, 22); c.clip(); c.set_source_surface(logo_surface(), x + 28, y + 28); c.paint_with_alpha(a); c.restore()
-    font(c, 46, "bold"); c.set_source_rgba(*ORANGE, a); c.move_to(x + 160, y + 72); c.show_text(l1)
-    font(c, 40, "medium"); c.set_source_rgba(1, 1, 1, a); c.move_to(x + 160, y + 124); c.show_text(l2)
+    c.save(); rrect(c, x + 28, y + 48, 104, 104, 22); c.clip(); c.set_source_surface(logo_surface(), x + 28, y + 48); c.paint_with_alpha(a); c.restore()
+    font(c, 46, "bold"); c.set_source_rgba(*ORANGE, a); c.move_to(x + 160, y + 68); c.show_text(l1)
+    font(c, 40, "medium"); c.set_source_rgba(1, 1, 1, a); c.move_to(x + 160, y + 120); c.show_text(l2)
+    font(c, 32, "medium"); c.set_source_rgba(*HINT, a); c.move_to(x + 160, y + 166); c.show_text(l3)
     c.restore()
 
 def draw_handle(c, a=0.9):
-    s = "@the_section_cut"; font(c, 30, "semi"); w = 22 + 44 + 14 + tw(c, s) + 28; h = 64; x = 48; y = SAFE_BOTTOM - h
+    """logo, handle and the three pages, bottom left, on every frame before the closing card"""
+    font(c, 30, "medium"); w1 = tw(c, HANDLE); font(c, 25, "medium"); w2 = tw(c, PAGES)
+    w = 14 + 64 + 16 + max(w1, w2) + 30; h = 92; x = 48; y = SAFE_BOTTOM - h
     c.set_source_rgba(*NAVY, 0.82 * a); rrect(c, x, y, w, h, 32); c.fill()
-    c.save(); c.translate(x + 12, y + 10); c.scale(44 / 104, 44 / 104); rrect(c, 0, 0, 104, 104, 22); c.clip()
+    c.save(); c.translate(x + 14, y + 14); c.scale(64 / 104, 64 / 104); rrect(c, 0, 0, 104, 104, 22); c.clip()
     c.set_source_surface(logo_surface(), 0, 0); c.paint_with_alpha(a); c.restore()
-    c.set_source_rgba(1, 1, 1, a); c.move_to(x + 12 + 44 + 14, y + 43); c.show_text(s)
+    font(c, 30, "medium"); c.set_source_rgba(1, 1, 1, a); c.move_to(x + 14 + 64 + 16, y + 41); c.show_text(HANDLE)
+    font(c, 25, "medium"); c.set_source_rgba(*HINT, a); c.move_to(x + 14 + 64 + 16, y + 75); c.show_text(PAGES)
 
 def outline(c, g, pl, c_, a_line, fill=0.12, thin=False, glow=1.0):
     """white outline and soft fill on a masked part; g is the quarter-size glow context"""
