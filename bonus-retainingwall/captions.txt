@@ -1,0 +1,61 @@
+THE SECTION CUT - BONUS: CAN YOU NAME EVERY PART OF A RETAINING WALL? (one video)
+
+Made on December 23, 2026 (night) and scheduled for December 25, 2026, 9:00 AM, as that day's morning video. The owner sent two benchmark reels that night (see bonus-columns/captions.txt), asked for two videos like them for the page, and said they could go up in two days. This is the second.
+
+Format: a "Parts of ..." reel: our own photoreal 3D model, script and voice. Day 11 AM ("Why doesn't this wall tip over?") covered how a retaining wall works, as a flat section-cut drawing; this one names the parts. Scene pipeline/parts/scene_retwall.py, words pipeline/parts/specs/bonus-retainingwall.json, video pipeline/parts/compose.py.
+
+==============================
+VIDEO (reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: Parts of a retaining wall (stem, toe, heel, shear key, rebar, drainage gravel, drain pipe, weep holes)
+==============================
+Can you name every part of a retaining wall? There are 8 here.
+
+1. Stem: the upright wall. It holds back the soil, standing up from the footing like a cantilever.
+2. Toe: the part of the footing that sticks out in front of the wall.
+3. Heel: the part of the footing under the soil. The weight of the soil on it helps hold the wall down.
+4. Shear key: a rib of concrete under the footing. It grips the ground so the wall cannot slide forward.
+5. Rebar: steel bars inside the concrete. The main bars run up the soil side of the stem, the side that is stretched when the soil pushes.
+6. Drainage gravel: clean stone behind the wall. Water drops through it instead of building up pressure.
+7. Drain pipe: a pipe with holes at the foot of the gravel. It collects the water and carries it away.
+8. Weep holes: small pipes through the wall that let trapped water out at the front.
+
+Trapped water adds its own pressure behind a wall, so the last three matter as much as the concrete.
+
+A typical concrete cantilever retaining wall, simplified. Sizes, steel and drainage come from the engineer's drawings and local code.
+
+Save this and send it to a builder. Follow @the_section_cut for a new construction detail every day.
+
+#construction #retainingwall #concrete #rebar #civilengineering #drainage #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Can you name every part of a retaining wall?"), about 1 second in (a grey concrete retaining wall in a block of ground with grass on top, cut through at the near end so its T-shaped section, its bars, the gravel behind it and a white drain pipe show; white room).
+
+YOUTUBE SHORT (same file)
+Title: Can you name every part of a retaining wall?
+Description:
+The 8 parts of a concrete retaining wall: stem, toe, heel, shear key, rebar, drainage gravel, drain pipe and weep holes. The soil on the heel helps hold the wall down, the key stops it sliding, and the gravel, pipe and weep holes let water out so it cannot build up pressure behind the wall. A typical cantilever wall, simplified. The engineer's drawings and local code set the real one.
+
+Subscribe for a new construction detail every day.
+
+#construction #retainingwall #concrete #Shorts
+
+TIKTOK (same file)
+Can you name every part of a retaining wall? There are 8 here.
+
+Stem: the wall you see. Toe: the footing out front. Heel: the footing under the soil, which holds the wall down. Shear key: stops the wall sliding. Rebar: on the soil side, where the wall is stretched. Drainage gravel, drain pipe and weep holes: they let water out so it cannot build up pressure behind the wall.
+
+A typical concrete cantilever wall, simplified. The engineer's drawings and local code set the real one.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#construction #retainingwall #concrete #rebar #civilengineering #drainage #howitsbuilt #sectioncut
+
+FACTS CHECKED (not for posting)
+Read on December 23, 2026.
+- Stem, toe, heel, base: a cantilever retaining wall is "a relatively thin stem and a base slab"; "The base is divided into two parts, the heel and toe. The heel is the part of the base under the backfill": StructurePoint, "Reinforced Concrete Cantilever Retaining Wall Analysis and Design (ACI 318-14)". The same names, with the toe in front of the wall and the heel behind it: lecture notes "Design of cantilever retaining wall" (slideshare.net/SRUTHIRAJ18).
+- The soil on the heel holds the wall down: stability "is maintained by the weight of the retaining wall and the weight of the earth on the heel slab": A. D. Patel Institute of Technology notes, "Cantilever retaining wall" (slideshare.net, 249798927).
+- Shear key: the StructurePoint example has "a shear key for sliding resistance"; a base key has been used "where sufficient sliding stability is not possible": FAMU-FSU College of Engineering course notes, "Stability of Cantilever Retaining Wall Against Sliding". The same notes say opinions differ on where a key works best; the model puts it under the stem, the common textbook place.
+- Stem thickest at the base; footing 0.4 to 0.7 of the height; stem and base about a tenth to a twelfth of the height thick: the FAMU-FSU notes ("Common Proportions of Cantilever Wall").
+- Main bars on the soil side: the ACI design example read through Tekla's verification page has No. 7 bars on the inside face of the stem and No. 5 on the outside face, with the footing's cross bars in the top of the heel and the bottom of the toe (support.tekla.com, "Verification Example - RC Cantilever Retaining Wall"). A cantilever pushed from the soil side is stretched on that side (basic bending; no page needed).
+- Drainage: every retaining wall needs a way "to minimise the build up of water pressure"; free-draining backfill, an agricultural drain behind the wall and "a series of weep holes in the base of the wall": RMIT University, BuildRight, "Retaining walls: construction requirements". A vertical drainage layer with a perforated pipe at the bottom that "runs along the full length of the wall" and connects to weep pipes: TRL Report 483. Weep holes "are likely to become clogged during the lifespan of the wall": a research report on retaining wall drains in the U.S. National Transportation Library (rosap.ntl.bts.gov/view/dot/32246).
+- The model (typical values chosen for the picture; none is stated on screen): 10 ft from the underside of the footing to the top; stem 12 in thick at the bottom and 8 in at the top; footing 12 in thick and 6 ft wide (toe 18 in, heel 3 ft 6 in); a 12 in shear key under the stem; No. 5 main bars with No. 4 bars along the wall; a 12 in band of gravel behind the stem, wrapped in filter fabric (drawn, not named); a 4 in perforated pipe; 3 in weep pipes. These were chosen inside the proportions above and are not a design.
+- The pictures are simplified. One set of bent bars is shown standing clear of the concrete so the steel can be seen; in a real wall the bars are spaced along its whole length and are all inside the concrete. A wall may have weep holes, a drain pipe, or both; the video shows both. Not drawn: the bars' laps and hooks in full, waterproofing on the soil side, a joint between footing and stem, and where the drain pipe ends.

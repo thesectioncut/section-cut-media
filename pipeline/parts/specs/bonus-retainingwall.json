@@ -1,0 +1,150 @@
+{
+ "key": "bonus-retainingwall",
+ "title": "Parts of a Retaining Wall",
+ "segments": [
+  [
+   "hook",
+   "Can you name every part of a retaining wall?"
+  ],
+  [
+   "p1",
+   "The stem. The wall you see."
+  ],
+  [
+   "p2",
+   "The toe. The footing out front."
+  ],
+  [
+   "p3",
+   "The heel. Soil sits on it, and holds the wall down."
+  ],
+  [
+   "p4",
+   "The shear key. It stops the wall from sliding."
+  ],
+  [
+   "p5",
+   "The reebar. On the soil side, where the wall is stretched."
+  ],
+  [
+   "p6",
+   "Drainage gravel. Water runs down through it."
+  ],
+  [
+   "p7",
+   "The drain pipe. It carries that water away."
+  ],
+  [
+   "p8",
+   "And weep holes. They let water out the front."
+  ],
+  [
+   "out1",
+   "Eight parts. One retaining wall."
+  ],
+  [
+   "out2",
+   "Save this, and send it to a builder."
+  ]
+ ],
+ "hero": "hero",
+ "hook_lines": [
+  "Can you name every part",
+  "of a retaining wall?"
+ ],
+ "hook_hint": "There are 8 here. Count the ones you know.",
+ "hook_zoom": 1.2,
+ "recap_title": "8 parts, 1 retaining wall",
+ "cta": "Save + send to a builder",
+ "gaps": {
+  "part": 0.14,
+  "hook": 0.25,
+  "out": 0.25,
+  "tail": 0.6
+ },
+ "parts": [
+  {
+   "key": "p1",
+   "part": "stem",
+   "shot": "sect",
+   "name": "Stem",
+   "def": "The upright wall. It holds back the soil, standing up from the footing like a cantilever.",
+   "fact": "Thickest at the bottom, where it bends the most",
+   "label": "left"
+  },
+  {
+   "key": "p2",
+   "part": "toe",
+   "shot": "base",
+   "name": "Toe",
+   "def": "The part of the footing that sticks out in front of the wall.",
+   "fact": "Toe and heel together make the footing",
+   "label": "above"
+  },
+  {
+   "key": "p3",
+   "part": "heel",
+   "shot": "base",
+   "name": "Heel",
+   "def": "The part of the footing under the soil. The soil's weight on it helps hold the wall down.",
+   "fact": "Usually the longer side of the footing",
+   "label": "above"
+  },
+  {
+   "key": "p4",
+   "part": "key",
+   "shot": "base",
+   "name": "Shear key",
+   "def": "A rib of concrete under the footing. It grips the ground so the wall cannot slide forward.",
+   "fact": "Added when the footing alone would slide",
+   "label": "below"
+  },
+  {
+   "key": "p5",
+   "part": "rebar",
+   "shot": "steel",
+   "name": "Rebar",
+   "def": "Steel bars inside the concrete. The main bars run up the soil side of the stem.",
+   "fact": "That side is stretched when the soil pushes",
+   "label": "left",
+   "glow": 0.45
+  },
+  {
+   "key": "p6",
+   "part": "gravel",
+   "shot": "drain",
+   "name": "Drainage gravel",
+   "def": "Clean stone behind the wall. Water drops through it instead of building up pressure.",
+   "fact": "Trapped water pushes harder than soil alone",
+   "label": "right",
+   "recap": "Gravel",
+   "focus": [
+    0.5,
+    0.72
+   ],
+   "anchor": [
+    0.5,
+    0.68
+   ]
+  },
+  {
+   "key": "p7",
+   "part": "pipe",
+   "shot": "drain",
+   "name": "Drain pipe",
+   "def": "A pipe with holes at the foot of the gravel. It collects the water and carries it away.",
+   "fact": "Runs the full length of the wall",
+   "label": "below"
+  },
+  {
+   "key": "p8",
+   "part": "weep",
+   "shot": "weep",
+   "name": "Weep holes",
+   "def": "Small pipes through the wall. They let trapped water out at the front.",
+   "fact": "They can clog, so keep them clear",
+   "label": "above"
+  }
+ ],
+ "note": "segments is read aloud by ../tts.py; parts is what is shown."
+}

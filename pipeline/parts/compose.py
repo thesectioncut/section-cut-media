@@ -233,7 +233,7 @@ def draw_recap(c, tau):
         ai = a * ease((tau - 0.10 - 0.05 * i) / 0.2)
         x = CARD_X + 64 + col * (CARD_W / 2 - 14); y = CARD_Y + 64 + 70 + 26 + row * 84 + 40
         badge(c, x + 30, y, 30, str(i + 1), ai)
-        font(c, 44, "semi"); c.set_source_rgba(1, 1, 1, ai); c.move_to(x + 30 + 30 + 20, y + 16); c.show_text(p["name"])
+        font(c, 44, "semi"); c.set_source_rgba(1, 1, 1, ai); c.move_to(x + 30 + 30 + 20, y + 16); c.show_text(p.get("recap", p["name"]))   # "recap": a shorter name for this list, when the full one does not fit its column
     c.restore()
 
 def draw_cta(c, tau):
