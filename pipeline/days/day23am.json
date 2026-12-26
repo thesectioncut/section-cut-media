@@ -1,0 +1,14 @@
+{
+ "day": "day23am",
+ "topic": "How a bookcase hides a secret door (full of books, it is heavy, and regular side hinges would sag; so many turn on a pivot in the floor, and the floor carries the weight; a deep bookcase swings wide, so it needs a gap, and the trim hides it; a hidden catch holds it shut, and on some you pull a book to open it; but it needs a gap at the floor to swing, and that is where to look)",
+ "segments": [
+  ["hook", "How does a bookcase hide a secret door? Hint: look at the floor."],
+  ["s1", "Full of books, it's heavy. Regular side hinges would sag."],
+  ["s2", "So many turn on a pivot in the floor. The floor carries the weight."],
+  ["s3", "A deep bookcase swings wide, so it needs a gap. The trim hides it."],
+  ["s4", "A hidden catch holds it shut. On some, you pull a book to open it."],
+  ["out1", "But it needs a gap at the floor to swing. That's where to look."],
+  ["out2", "Save this, and send it to a friend who wants a secret room."]
+ ],
+ "gaps": {"lead": 0.15, "hook_tail": 0.1, "tear": 0.3, "vo": 0.1, "step": 0.15, "fin": 0.2, "out1": 0.3, "out2": 0.2, "tail": 0.4}
+}
