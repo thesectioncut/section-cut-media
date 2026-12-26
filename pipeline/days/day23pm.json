@@ -1,0 +1,15 @@
+{
+ "day": "day23pm",
+ "topic": "How base isolation lets a building ride out an earthquake (the ground shakes sideways, and a regular building shakes with it; this one sits on bearings, above its foundation; each is layers of rubber and steel, stiff up and down and soft sideways; so the ground slides below, and the building moves much less; a gap around it, the moat, gives it room to move; that is how a Los Angeles hospital stayed open after the 1994 quake)",
+ "segments": [
+  ["hook", "How does a building slide through an earthquake? Hint: it sits on rubber."],
+  ["s1", "The ground shakes sideways, and a regular building shakes with it."],
+  ["s2", "This one sits on bearings, above its foundation."],
+  ["s3", "Each is layers of rubber and steel: stiff up and down, soft sideways."],
+  ["s4", "So the ground slides below, and the building moves much less."],
+  ["s5", "A gap around it, the moat, gives it room to move."],
+  ["out1", "That's how a Los Angeles hospital stayed open after the nineteen ninety-four quake."],
+  ["out2", "Save this, and send it to a future engineer."]
+ ],
+ "gaps": {"lead": 0.15, "hook_tail": 0.1, "tear": 0.25, "vo": 0.1, "step": 0.1, "fin": 0.15, "out1": 0.25, "out2": 0.2, "tail": 0.3}
+}

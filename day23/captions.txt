@@ -61,3 +61,67 @@ Read on December 26, 2026. No building code describes how a hidden bookcase door
 - It needs a gap at the floor: "at the very least you have to leave a gap at the bottom of the case for floor clearance": JLC, 2007. "the gap under the door is less noticeable hidden under a toe kick", "a light inadvertently left on would shine under the slight gap below the toe kick" and "A dragging door would be a dead giveaway.": Fine Homebuilding.
 - Checked and left out: how much the hardware carries (the pages read give 400 lb, 500 lb, 560 lb, 1,000 lb and a system "tested to 1,540 lbs"); which way a hidden bookcase should swing (JLC says its hidden pivots "work only on inswinging bookcases"; Murphy Door's and Lee Valley's kits open in or out; a forum post about a Florida rule could not be confirmed); wheels and casters under the case (the pages disagree on whether they work, and two say they mark the floor).
 - The drawing is simplified and not to scale. Front view: a wall seen from a room, with a bookcase set in an opening and white trim around it; the bookcase swings in, away from the viewer, and is drawn with a simple perspective. In step 1 the same bookcase is drawn on three side hinges and drops at its far corner. In step 2 a round window shows the bottom pivot larger and cut through, as plain blocks (a bearing in the bottom of the case, a pin, a plate on the floor), not any maker's product. Step 3 is seen from above, with the wall cut through: the pivot is drawn near the back corner of the case, which is one place builders put it (JLC's author sets his 2 1/4 in from the side and 1 3/4 in from the front); where it goes sets where the gaps have to be. The gaps are drawn several times wider than they are. In step 4 the catch is shown through the trim, and the red book leans when it is pulled. In the payoff, light from the room behind shows in the gap under the bookcase. Not drawn: the door frame behind the trim, the stops, the baseboard and toe kicks of any cabinets beside it, floor finishes.
+
+==============================
+NIGHT VIDEO (pm-reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: How base isolation lets a building ride out an earthquake (the ground shakes sideways, and a regular building shakes with it; this one sits on bearings, above its foundation; each is layers of rubber and steel, stiff up and down and soft sideways; so the ground slides below, and the building moves much less; a gap around it, the moat, gives it room to move; that is how a Los Angeles hospital stayed open after the 1994 quake)
+==============================
+How does a building slide through an earthquake? It sits on rubber.
+
+In an earthquake the ground shakes from side to side. A regular building is fixed to the ground, so it shakes with it.
+
+A base-isolated building is not fixed in the usual way. It sits on bearings, called isolators, placed between the foundation and the building.
+
+Each bearing is a stack of rubber layers with thin steel plates between them. The stack is stiff up and down, so it carries the building's weight, and flexible sideways, so it can lean. Some also have a lead core that soaks up part of the energy as heat.
+
+So when the ground moves, the bearings lean and the ground slides back and forth under the building. The building still moves, but more slowly and much less.
+
+It needs room for that. A gap is left all the way around the building, often called a moat, and the pipes and cables that cross it are made flexible.
+
+It has been tested for real. USC University Hospital in Los Angeles stands on 149 isolators. In the magnitude 6.7 Northridge earthquake of 1994 they cut the motion fed into the base of the building by about two-thirds, and the hospital stayed open.
+
+Base isolation does not make a building earthquake-proof, and it does not suit every building or every site. The drawing is simplified and not to scale, and the shaking is drawn much larger than it is.
+
+Save this and send it to a future engineer. Follow @the_section_cut for a new construction detail every day.
+
+#engineering #earthquake #baseisolation #structuralengineering #civilengineering #seismic #howitworks #sectioncut
+
+Cover frame: the opening title card ("How does a building slide through an earthquake?"), about 1.9 seconds in (the ground cut through under two buildings: a brick building at the left leans, under a label "shaking hard"; a white hospital at the right stands in a shallow pit on five leaning bearings, with an orange question mark and "barely moving" on it; a red arrow with two heads in the soil says "earthquake!").
+
+YOUTUBE SHORT (same file)
+Title: How does a building slide through an earthquake? Base isolation explained
+Description:
+A regular building is fixed to the ground, so it shakes with it. A base-isolated building sits on bearings between the foundation and the building: layers of rubber and steel, stiff up and down and flexible sideways. The ground slides below and the building moves much less. A gap around it, the moat, gives it room to move. A Los Angeles hospital on bearings like these stayed open after the 1994 Northridge earthquake. Simplified and not to scale.
+
+Subscribe for a new construction detail every day.
+
+#engineering #earthquake #baseisolation #Shorts
+
+TIKTOK (same file)
+How does a building slide through an earthquake? It sits on rubber.
+
+The ground shakes sideways, and a regular building shakes with it. This one sits on bearings, between its foundation and the building.
+
+Each bearing is layers of rubber and steel: stiff up and down, soft sideways. So the ground slides below, and the building moves much less.
+
+A gap around it, the moat, gives it room to move. That is how a Los Angeles hospital stayed open after the 1994 Northridge earthquake.
+
+Simplified and not to scale.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#engineering #earthquake #baseisolation #structuralengineering #civilengineering #seismic #howitworks #sectioncut
+
+FACTS CHECKED, NIGHT VIDEO (not for posting)
+Read on December 26, 2026. The pages are a U.S. Geological Survey fact sheet page, a New Zealand government-funded science education site (Science Learning Hub, University of Waikato), a university textbook (Robert Yeats, Oregon State University, on LibreTexts), PBS NOVA (an article by James Kelly), STRUCTURE magazine (Mason Walters, SE), USC's Illumin magazine, an engineer's explainer (Practical Engineering) and, for two general points, HowStuffWorks and Wikipedia.
+- A regular building is fixed to the ground: base isolation means "replacing the direct, rigid connection of a structure to the earth beneath it": Mason Walters, "Seismic Isolation: The Gold Standard of Seismic Protection", STRUCTURE magazine, July 2015 (structuremag.org/article/seismic-isolation-the-gold-standard-of-seismic-protection/). The brick building that leans and cracks is our picture of a fixed building in strong shaking, not a record of any real one.
+- It sits on bearings, above its foundation: "resting on flexible bearings or pads known as base isolators": Science Learning Hub, "Base isolation and seismic dampers" (sciencelearn.org.nz/resources/1022-base-isolation-and-seismic-dampers; published July 21, 2007, updated October 28, 2019). "floating a building above its foundation on a system of bearings, springs or padded cylinders": HowStuffWorks, "Earthquake-resistant Foundations and Materials". "where the building is separated from the ground using dampers or bearings": James Kelly, "A Tested, Inexpensive Way to Protect Buildings from Earthquakes", PBS NOVA, November 13, 2013 (pbs.org/wgbh/nova/article/rubber-bearings-seismic-protection).
+- Layers of rubber and steel: "A laminated rubber bearing consists of thin steel plates (about 3 millimeters in thickness)": USGS fact sheet page (pubs.usgs.gov/fs/2003/fs068-03/eval.html). "alternating laminations of rubber and steel": Robert S. Yeats, "Living with Earthquakes in the Pacific Northwest", section 7.3.3, "Base Isolation" (geo.libretexts.org). "Modern isolation bearings use a composite of steel plates with rubber in between them.": Wesley Crump, "Earthquake-Proof Foundations", Practical Engineering, March 3, 2026 (practical.engineering/blog/2026/3/3/earthquake-proof-foundations). The video draws five and six rubber layers; real bearings have many more.
+- Stiff up and down, soft sideways: "the bearing can move in a horizontal direction but is stiff in a vertical direction": Science Learning Hub. "high stiffness in the vertical direction while being very flexible in the horizontal direction": PBS NOVA.
+- The lead core (caption only): "They consist of three basic components - a lead plug, rubber and steel, which are generally placed in layers." and "the kinetic energy of the earthquake is absorbed into heat energy as the lead is deformed": Science Learning Hub. Not every bearing has one (PBS NOVA describes rubber bearings without it, and STRUCTURE describes sliding ones), so the caption says "some" and the video leaves it out.
+- The ground slides below and the building moves much less: "The isolators reduced the level of motion fed into the base of the building by about two-thirds." and "The peak shaking at roof level was only about 40% of that recorded on the ground about 200 feet from the building": USGS, on USC University Hospital in the 1994 Northridge earthquake. "the building itself moves much more slowly, thereby reducing accelerations and maximum shear forces": Yeats. "a building can move around 300 mm or more relative to the ground": Science Learning Hub. The building does still move: "Buildings built on rubber bearings will still shake during an earthquake": PBS NOVA. So the video says "much less", not "stays still", and the label in the opening says "barely moving" with a question mark.
+- The moat: "a rattle space or moat has to be put in place around the building": Science Learning Hub. "buildings equipped with a seismic isolation system often have some kind of "moat" around them" and "For the system to work, a building's only connection to the ground has to be through the bearings.": Practical Engineering. "A six-inch slot around the building is built for this purpose and covered by a replaceable metal grating.": Yeats (one building). Flexible pipes and cables (caption only): "engineers have to design sometimes elaborate, flexible connections for water, sewer, gas, and electricity": Practical Engineering.
+- The hospital: "The 8-story steel superstructure of the University of Southern California (USC) University Hospital in Los Angeles is supported by 149 isolators" and "1994 Northridge earthquake (magnitude 6.7)": USGS. "But one hospital stayed open." and "The facility was one of the few in the area that was able to accept new patients after the earthquake.": Practical Engineering, which also says "eleven of the area's hospitals were completely or partially closed". The video's label says "on 149 bearings": USGS's word is isolators. The hospital in the drawing is not a drawing of that building: it has five floors and five bearings.
+- Limits (caption only): "Contrary to popular belief, base isolation does not make a building earthquake proof.": Wikipedia, "Seismic base isolation". "It is not suitable for all types of structures such as taller buildings" and "base isolation is designed for hard soil, not soft": Science Learning Hub. "There are situations where a base isolation can actually amplify the shaking if it's not carefully tuned.": Practical Engineering.
+- Checked and left out: how far a building moves on its bearings (the pages give "about six inches" for one building and "around 300 mm or more" in general); which is the largest isolated building (two pages name two different airport terminals in Istanbul); other isolated buildings named on the pages (Los Angeles City Hall, San Francisco and Oakland city halls, the Salt Lake Temple, a Red Cross hospital in Japan in 2011); the exact date of the Northridge earthquake (not on the pages read); sliding bearings (the friction pendulum).
+- The drawing is simplified and not to scale. One picture: the ground cut through, with a brick building at the left on a footing in the soil and a hospital at the right that stands in a shallow pit, on five bearings over a concrete foundation, with a gap on each side covered by a plate at ground level. The camera does not shake: the ground, the pit, the foundation, the trees and the foot of the brick building move from side to side, the hospital moves slowly and a little, and each bearing leans between the two. The shaking is drawn much larger than it is. In step 3 a round window shows one bearing larger and cut through; there the block under it moves and the building over it stays. In step 4 two dashed lines mark where the hospital stood. In the payoff the hospital's windows light up. Not drawn: the lead core, the bolts that fix the bearings, the columns and floors inside the hospital, the flexible pipes that cross the gap, and any dampers.
