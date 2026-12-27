@@ -1,0 +1,15 @@
+{
+ "day": "day24pm",
+ "topic": "How a stone arch stands with no mortar (each stone is a wedge, wider at the top; they are laid over a wooden frame, from both sides; the last stone, the keystone, locks them, then the frame comes out; weight presses the wedges together, not apart; but the arch pushes outward, so it needs heavy supports; that is how a Roman aqueduct in Spain still stands: 167 arches, no mortar)",
+ "segments": [
+  ["hook", "How does a stone arch stand with no glue? Hint: gravity is the glue."],
+  ["s1", "Each stone is a wedge: wider at the top."],
+  ["s2", "They're laid over a wooden frame, from both sides."],
+  ["s3", "The last stone, the keystone, locks them. Then the frame comes out."],
+  ["s4", "Weight presses the wedges together, not apart."],
+  ["s5", "But the arch pushes outward, so it needs heavy supports."],
+  ["out1", "That's how a Roman aqueduct in Spain still stands: one hundred sixty-seven arches, no mortar."],
+  ["out2", "Save this, and send it to a history fan."]
+ ],
+ "gaps": {"lead": 0.15, "hook_tail": 0.1, "tear": 0.25, "vo": 0.1, "step": 0.1, "fin": 0.15, "out1": 0.25, "out2": 0.2, "tail": 0.3}
+}

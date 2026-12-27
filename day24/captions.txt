@@ -62,3 +62,67 @@ Read on December 27, 2026. No building code explains why tall buildings have rev
 - Limits (caption only): "Granted, a revolving door isn't airtight" and "Every time the door spins, some air will leave the building and some will come in": the Boon Edam course. "Some jurisdictions require them to be flanked by at least one hinged door": Wikipedia.
 - Checked and left out: how many people at MIT used the revolving door (23 percent) and the money and carbon the study said could be saved; the first revolving door in New York in 1899; the German patent of 1881; summer, when the flow can reverse ("That can make it difficult to close outward swinging doors": WBEZ); vestibules with two sets of doors, the other fix; that a swing door slams (not on the pages read).
 - The drawing is simplified and not to scale. The building has eleven floors and a lobby: a real skyscraper has many more. One shaft in the middle stands for the elevator shafts and stairs, and it is drawn open to the lobby; the arrows show the air rising in it, leaking out through the top two floors, and coming in at the door. The arrows are a picture of the direction of flow, not a measure of it. The round window looks down on the door from above: the swing door opens out to the street, sticks, then comes open; the revolving door has four wings in a round enclosure whose two walls are each a little wider than the gap between two wings, so that a wing always meets each wall. In step 4 the blue arrows stop at the door; in fact a little air still gets through (see Limits). Not drawn: the vestibule, the swing doors that stand beside a revolving door, the elevator cars, the heating.
+
+==============================
+NIGHT VIDEO (pm-reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: How a stone arch stands with no mortar (each stone is a wedge, wider at the top; they are laid over a wooden frame, from both sides; the last stone, the keystone, locks them, then the frame comes out; weight presses the wedges together, not apart; but the arch pushes outward, so it needs heavy supports; that is how a Roman aqueduct in Spain still stands: 167 arches, no mortar)
+==============================
+How does a stone arch stand with no glue? Gravity is the glue.
+
+Each stone in the ring is cut as a wedge, wider at the top than at the bottom. Builders call these stones voussoirs.
+
+An arch cannot hold itself up until it is complete, so it is built over a temporary wooden frame, called centering. The stones go on from both sides, working up toward the middle.
+
+The last stone, at the top, is the keystone. Once it is in, the stones are locked in place and the frame can come out.
+
+From then on, weight is what holds it together. Pushing down on an arch presses the wedges against each other instead of pulling them apart, and stone is very strong when it is squeezed.
+
+There is a catch. An arch pushes outward at its feet as well as down. That push is called thrust, and it needs something heavy to push back: thick piers, abutments, or the next arch in the row.
+
+Some Roman arches have no mortar at all. The aqueduct of Segovia, in Spain, is granite blocks set dry: 167 arches, up to about 28 meters (92 feet) high, built in the early 2nd century, some 1,900 years ago.
+
+The drawing is simplified and not to scale. A real arch is designed for its span, its load and its supports.
+
+Save this and send it to a history fan. Follow @the_section_cut for a new construction detail every day.
+
+#engineering #architecture #arch #romanengineering #civilengineering #masonry #howitworks #sectioncut
+
+Cover frame: the opening title card ("How does a stone arch stand with no glue?"), about 2.3 seconds in (a round stone arch of eleven wedge-shaped stones on two stone piers, standing free on green ground, with an orange question mark in its opening over the label "what holds it up?"; a label at the upper right, "no mortar", points to a joint between two stones).
+
+YOUTUBE SHORT (same file)
+Title: How does a stone arch stand with no glue? The keystone explained
+Description:
+Each stone in an arch is a wedge, wider at the top. The stones are laid over a temporary wooden frame, from both sides. The last stone, the keystone, locks them, and the frame comes out. Weight presses the wedges together instead of apart, and the arch pushes outward at its feet, so it needs heavy supports. The Roman aqueduct of Segovia, in Spain, was built this way with no mortar: 167 arches. Simplified and not to scale.
+
+Subscribe for a new construction detail every day.
+
+#engineering #architecture #romanengineering #Shorts
+
+TIKTOK (same file)
+How does a stone arch stand with no glue? Gravity is the glue.
+
+Each stone is a wedge, wider at the top. They are laid over a wooden frame, from both sides.
+
+The last stone, the keystone, locks them. Then the frame comes out.
+
+Weight presses the wedges together, not apart. But the arch pushes outward, so it needs heavy supports.
+
+That is how the Roman aqueduct of Segovia, in Spain, still stands: 167 arches, no mortar.
+
+Simplified and not to scale.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#engineering #architecture #arch #romanengineering #civilengineering #masonry #howitworks #sectioncut
+
+FACTS CHECKED, NIGHT VIDEO (not for posting)
+Read on December 27, 2026. No building code explains how a dry stone arch works, so the pages are a construction-industry reference (Designing Buildings, "Arches" and "Arch construction"), a science magazine (American Scientist, "Overarching Problems", November-December 2012; only the opening part can be read without a subscription), an encyclopedia entry (Richard Sheposh, "Arch (architecture)", EBSCO Research Starters, 2022), the Mason Contractors Association of America ("Arches: Masonry Arches"), Wikipedia ("Arch", "Voussoir", "Keystone (architecture)"), and, for the aqueduct, the American Society of Civil Engineers' landmark page, the city of Segovia's tourism office and Smarthistory.
+- Each stone is a wedge, wider at the top: "Wedge-shaped blocks, called voussoirs, are set flank-to-flank with the upper edge being wider than the lower edge.": Designing Buildings, "Arches" (designingbuildings.co.uk/Arches). "is a wedge-shaped element, typically a stone, which is used in building an arch or vault.": Wikipedia, "Voussoir".
+- Laid over a wooden frame: "temporary supports from below, usually in the form of timber 'centres'" which "must be provided until the keystone has been set in place": Designing Buildings. "a timber scaffolding, commonly known as falsework or centering": American Scientist (americanscientist.org/node/365). From both sides: the stones were set "inward toward the center more or less symmetrically from each abutment": American Scientist. An arch cannot stand until it is complete (caption only): "an arch must have all of its stones assembled properly before it can support itself": American Scientist. "a masonry arch or vault cannot be self-supporting until the keystone is placed": Wikipedia, "Keystone (architecture)".
+- The last stone, the keystone, locks them: "with the last and topmost one to be put into place called the keystone": American Scientist. "it is the final piece placed during construction and locks all the stones into position": Wikipedia, "Keystone (architecture)". "The keystone is the last block placed during construction of an arch, locking the other pieces into position": EBSCO (ebsco.com/research-starters/architecture/arch-architecture). The video does not say the keystone carries more than the other stones: Wikipedia's page says it "experiences the least stress of any of the voussoirs" (marked there as needing a citation) and that keystones "are often enlarged beyond the structural requirements and decorated". It is coloured orange only so that it can be followed.
+- Then the frame comes out: "After the keystone was in place, the falsework was knocked out from under the stonework, leaving the completed arch spanning the gap between abutments.": American Scientist. For an arch laid in mortar the frame stays until the mortar has set ("the centering is removed at around 7 days after construction": MCAA); the video shows a dry arch.
+- Weight presses the wedges together, not apart: "Downward pressure on the arch has the effect of forcing the voussoirs together instead of apart." and "Arches are compressive structures, that is, there are no tensile stresses.": Designing Buildings. "Arches channel the force of the weight into compressive stress, compacting the blocks into each other.": EBSCO. Stone is strong when squeezed (caption only): "the stones can withstand virtually unlimited amount of pressure (up to 100 N per mm2), while the tensile strength was very low": Wikipedia, "Arch". "The arch makes use of the high compressive strength inherent in masonry": MCAA (masoncontractors.org/technical-talks/masonry-arches/).
+- The arch pushes outward, so it needs heavy supports: "The outward thrust exerted by an arch at its base must be restrained": Designing Buildings. "the horizontal forces at the ends of an arch (so called thrust) caused the need for heavy abutments": Wikipedia, "Arch". "passes the thrust on to the buttresses, piers or abutments": Wikipedia, "Voussoir". The next arch in the row (caption only): "the horizontal thrust of each arch is counterbalanced by its neighbors, and only the end arches need to buttressed": Wikipedia, "Arch".
+- The aqueduct: "Constructed using large granite blocks set 'dry' (without mortar)", "Total number of arches: 167.", "Maximum height: 28.10 m." and "Early 2nd century AD (reign of Emperor Trajan).": Turismo de Segovia, "Aqueduct" (turismodesegovia.com/en/monuments/1-acueduct). Granite blocks "carefully fitted together to support themselves without the use of mortar": American Society of Civil Engineers, "Acueducto de Segovia" (asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/acueducto-de-segovia). ASCE's page lists the date as "1-99 AD", so the caption gives the tourism office's "early 2nd century" and "some 1,900 years"; the video gives no date. The same is said of arches in general: "this is such an effective construction method that no mortar was required between the stones": Smarthistory, on the Pont du Gard.
+- Checked and left out: how many blocks the aqueduct has (ASCE says "over 24,000", another page "approximately 20,400"); its length (the pages give 270 m, 728 m and 959 m for different parts); the Pont du Gard's figures (its dates differ between pages); the word "abutment" on screen ("heavy supports" is plainer); mortar ("gravity is the glue" is our way of saying it, not a quotation).
+- The drawing is simplified and not to scale. One picture, seen from the front: a round arch of eleven wedge-shaped stones on two stone piers, drawn flat. The opening shows the wooden frame dropping out from under a finished arch. In step 1 one stone is shown about two and a half times larger. In step 2 the frame comes up and the stones are set from both feet toward the top; real builders did not set them in two seconds. In step 4 the orange marks run from the top stone down both sides and into the piers: a picture of the path of the load, not a measure of it. In step 5 the red arrows show the push at the feet and the green ones the supports pushing back. In the payoff a pale row of arches in two tiers fades in behind: a simple picture of an aqueduct, not a drawing of Segovia's. Not drawn: the wedges and sand boxes builders used to lower a frame gently, cranes, the wall or road an arch usually carries, mortar.
