@@ -1,0 +1,100 @@
+{
+ "key": "bonus-frenchdrain",
+ "title": "How a French drain is built",
+ "segments": [
+  [
+   "hook",
+   "What's under this strip of river rock?"
+  ],
+  [
+   "s1",
+   "First, a trench. Sloped, so water runs downhill."
+  ],
+  [
+   "s2",
+   "Then filter fabric, to keep the soil out."
+  ],
+  [
+   "s3",
+   "A bed of gravel, and a pipe full of holes."
+  ],
+  [
+   "s4",
+   "Clean stone fills the trench."
+  ],
+  [
+   "s5",
+   "And river rock finishes the top."
+  ],
+  [
+   "s6",
+   "Now rain drops through the stone, into the pipe, and away from the house."
+  ],
+  [
+   "out1",
+   "That's a French drain."
+  ],
+  [
+   "out2",
+   "Save this, and send it to a homeowner."
+  ]
+ ],
+ "hook_lines": [
+  "What's under this strip",
+  "of river rock?"
+ ],
+ "hook_hint": "A drain you never see. Built in 5 steps.",
+ "steps": [
+  {
+   "title": "Dig a sloped trench",
+   "line": "It falls toward an outlet, so water flows.",
+   "fact": "Typical: 1 in. of fall every 8 ft (about 1%)",
+   "label": "TRENCH"
+  },
+  {
+   "title": "Line it with filter fabric",
+   "line": "Water gets through. Soil stays out.",
+   "fact": "Without it, silt clogs the gravel",
+   "label": "FABRIC"
+  },
+  {
+   "title": "Lay the pipe on gravel",
+   "line": "A 4 in. pipe full of holes collects water.",
+   "fact": "Typical: 2 to 3 in. of stone under it",
+   "label": "PIPE"
+  },
+  {
+   "title": "Fill with clean stone",
+   "line": "Washed gravel leaves gaps for the water.",
+   "fact": "Typical: 3/4 to 1 in. washed stone",
+   "label": "GRAVEL"
+  },
+  {
+   "title": "Finish with river rock",
+   "line": "An open top lets rain straight in.",
+   "fact": "Other drains are capped with soil and grass",
+   "label": "RIVER ROCK"
+  },
+  {
+   "title": "Now follow the water",
+   "line": "Through the stone, into the pipe, and away from the house."
+  }
+ ],
+ "payoff": [
+  "A French drain.",
+  "It carries water away from the house."
+ ],
+ "cta": "Save + send to a homeowner",
+ "note": "segments is read aloud by ../tts.py; steps, hook_lines, payoff and cta are what is shown. compose_frenchdrain.py reads the rest.",
+ "gaps": {
+  "hook": 0.4,
+  "s1": 0.55,
+  "s2": 0.6,
+  "s3": 0.6,
+  "s4": 0.95,
+  "s5": 0.9,
+  "s6": 0.5,
+  "out1": 0.35,
+  "out2": 0.8
+ }
+}

@@ -90,6 +90,21 @@ Start the real stills in the background and write the script and caption while t
    - To try camera angles without editing the scene file, pass them in the `SHOTS_JSON` environment variable (see `scene_roof.py`).
 4. Look at a frame for every part before the full video: the glow is on the right surface, the label does not cover the part, nothing sits under the top card or below `y = 1470` (Instagram's own buttons cover the bottom of a reel), and nothing that matters sits under the pill, bottom left (x 48 to 532, y 1378 to 1470).
 
+## A build in stages (the French drain, December 25, 2026)
+
+`scene_frenchdrain.py` builds one outdoor scene (a trench beside a house, cut open at the near end) in five stages and renders a still of each on one camera: 1 the empty trench, 2 filter fabric, 3 gravel bed and pipe, 4 gravel fill, 5 river rock. `fd_geom.py` holds the sizes, the camera and the world-to-pixel maths that the scene and the video script share. Everything random (stones, grass, planting) has its own seed, so the stages line up pixel for pixel.
+
+```
+python3 scene_frenchdrain.py --out R --stage 5 --scale 1.0 --samples 40                                # the full still, 1296 x 2304, about 7 minutes
+python3 scene_frenchdrain.py --out R --stage 1 --scale 1.0 --samples 40 --border 470 1150 720 1830     # stages 1 to 4: only the trench changes, so render that region (about 2 minutes each)
+python3 scene_frenchdrain.py --out R --masks                                                           # the part masks, worked out from the geometry, no render
+python3 -I ../tts.py <model> <voices> VO af_heart 1.0 specs/bonus-frenchdrain.json
+python3 -I compose_frenchdrain.py specs/bonus-frenchdrain.json R VO OUT frames=1.0,3.9,7.2           # look at frames first
+python3 -I compose_frenchdrain.py specs/bonus-frenchdrain.json R VO OUT                              # one file per beat, then joined; only=3,4 renders those beats again
+```
+
+Then add the sound as for every other video. `compose_frenchdrain.py` lays the region renders over the full still, grades them (a mild S curve, a little warmer), and uses the same cards, labels, pill and closing card as `compose_balcony.py`. The camera has a shifted lens, so the cut face is square to the picture and a point on it maps to a pixel by plain arithmetic; that is how the labels, the arrows and the masks are placed without a mask render. `bpy` (the Blender module from pip) and Poppins SemiBold (from the `google/fonts` repository on GitHub) may need installing first.
+
 ## Topics
 
 "Parts of ..." topics are written that way in `../TOPICS.md` (for example "Parts of a roof"). A topic that does not start with "Parts of" is a section-cut video and uses the scripts one folder up.

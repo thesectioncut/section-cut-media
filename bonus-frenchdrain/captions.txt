@@ -1,0 +1,58 @@
+THE SECTION CUT - BONUS: WHAT'S UNDER THIS STRIP OF RIVER ROCK? (one video)
+
+Made on December 25, 2026. The owner sent a benchmark reel (a photoreal trench beside a house, cut open to show a French drain: river rock, drain gravel, filter fabric and a perforated pipe) and asked for this type of graphics for the channel, rendered like it. A test still of our own model was sent first, with a plain note on how it differs from the benchmark (the benchmark is AI-generated video; ours is a path-traced 3D model), and the owner said that was fine. The finished video was sent to the owner the same day. On December 26, 2026, in the evening, the owner asked for it to be posted on TikTok and Instagram at once: an Instagram reel, the same file as a story, and a TikTok. It was not sent to YouTube (not asked for, and YouTube had its one post of the day).
+
+Format: a build told in steps, in the photoreal look. Our own 3D model, script and voice. Day 8 AM ("Why bury a pipe full of holes?") covered what a French drain does, as a flat section-cut drawing; this one shows how it is put together, stage by stage, on one camera. Scene pipeline/parts/scene_frenchdrain.py (with fd_geom.py), words pipeline/parts/specs/bonus-frenchdrain.json, video pipeline/parts/compose_frenchdrain.py.
+
+==============================
+VIDEO (reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: How a French drain is built (trench, filter fabric, gravel bed and perforated pipe, gravel fill, river rock, then where the water goes)
+==============================
+What's under that strip of river rock beside a house? Often, a French drain. Here's how one is built.
+
+1. A trench, dug with a steady fall toward an outlet. Typical: about 1 inch of fall for every 8 feet, roughly 1%.
+2. Filter fabric lines the trench. Water gets through and soil stays out, so silt cannot clog the stone.
+3. A few inches of gravel, then a 4 inch pipe full of holes on top of it.
+4. Clean, washed stone fills the trench around the pipe. Typical: 3/4 to 1 inch stone.
+5. River rock on top. An open top lets rain straight in. Other drains are closed over with fabric and covered with soil and grass.
+
+Then the water does the rest: down through the stone, into the pipe, and away from the house.
+
+A typical French drain, simplified, and drawn deep because it sits beside a foundation. Depth, slope, fabric and where it empties depend on your soil, your climate and local code. Call 811 before you dig.
+
+Save this and send it to a homeowner. Follow @the_section_cut for a new construction detail every day.
+
+#construction #frenchdrain #drainage #landscaping #foundation #homeimprovement #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("What's under this strip of river rock?"), about 1 second in (a bed of river rock running along a house wall with lawn beside it; the ground is cut away at the near end, so the drain shows in section: river rock over grey drain gravel in a grey fabric liner, with a slotted pipe at the bottom, against brown soil and the concrete foundation).
+
+YOUTUBE SHORT (same file)
+Title: What's under this strip of river rock?
+Description:
+How a French drain is built, in 5 steps: a sloped trench, filter fabric, a perforated pipe on a bed of gravel, clean stone, and river rock on top. Rain drops through the stone, into the pipe, and runs away from the house. A typical drain, simplified. Soil, climate and local code set the real one.
+
+Subscribe for a new construction detail every day.
+
+#construction #frenchdrain #drainage #Shorts
+
+TIKTOK (same file)
+What's under that strip of river rock beside a house? Often, a French drain.
+
+A sloped trench. Filter fabric to keep the soil out. A pipe full of holes on a bed of gravel. Clean stone around it. River rock on top. Rain drops through the stone, into the pipe, and away from the house.
+
+A typical French drain, simplified. Soil, climate and local code set the real one. Call 811 before you dig.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#construction #frenchdrain #drainage #landscaping #foundation #homeimprovement #howitsbuilt #sectioncut
+
+FACTS CHECKED (not for posting)
+Read on December 25, 2026.
+- Slope: dig the trench "sloping in the direction you want the water to go; a slope of 1 inch for every 8 feet in length is generally recommended": Bob Vila, "French Drains 101" (bobvila.com/articles/french-drains). At least 1 percent, given there as one inch for every 10 feet: The Home Depot, "How to Install a French Drain". The card says "1 in. of fall every 8 ft (about 1%)".
+- Filter fabric keeps soil out of the stone: the geotextile "prevents backfill from washed-in soil mixing into the gravel, clogging pore space and reducing drainage": LSU AgCenter, "Landscape Ornamental Series: Installing and Maintaining a French Drain" (lsuagcenter.com). Non-woven geotextile is the usual kind: LawnStarter, "How to Install a French Drain in Your Yard".
+- Pipe: a perforated pipe, "typically 4" in diameter", laid in the base of the trench: LSU AgCenter, same page. Either rigid PVC with holes or flexible pipe with slits: Bob Vila, same page. The model's pipe is slotted all round. Where a rigid pipe has holes on one side only, guides lay it with the holes down (The Home Depot, same page); the video does not go into that.
+- Gravel bed under the pipe: a trench deep enough for "2 to 3 inches of gravel at the bottom": Hunker, "How To Install A French Drain In Your Yard". A 3-inch layer of clean stone on the fabric before the pipe: Lawn Love, "How to Install a French Drain in 9 Steps".
+- Stone: washed, coarse, at least 1/2 inch, with 3/4 inch recommended: Bob Vila, same page. 3/4-inch crushed stone: This Old House, "French drain installation". Washed gravel fill "typically 1 in." in diameter: LSU AgCenter. The card says "3/4 to 1 in. washed stone".
+- Gravel left showing at the surface beside a building is one way to finish it (LSU AgCenter's photos, "Gravel covers a trench on the side of a building"); others fold the fabric over the stone and cover it with topsoil and grass (Hunker; DripWorks, "How to Install a French Drain: DIY Guide"). River rock as the top layer is a finish, not a rule; the card says so.
+- Sizes: LSU AgCenter gives a trench 12 to 18 inches wide and 18 to 24 inches deep. The model's trench is wider and deeper than that (about 27 inches at the top, 35 inches deep), drawn that way so the layers read clearly beside a foundation. No trench size is given on screen, and the caption says it is drawn deep.
+- Call 811 before digging: Lawn Love, same page.
