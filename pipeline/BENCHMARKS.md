@@ -1,10 +1,68 @@
 # Benchmarks: accounts and reels to learn from
 
-Last refreshed: 2026-12-21. Refresh every Monday (see "How to refresh").
+Last refreshed: 2026-12-21. Refresh every Monday (see "How to refresh"). The page's own results and the house rules below were added on 2026-12-27; that was not a Monday refresh, and the benchmark table was not re-read that day.
 
 These are the closest public matches to what @the_section_cut does: construction and engineering education, shown visually. The figures come from public web pages, not from Instagram itself, and each has a different date. Treat them as rough scale, not a ranking. Engagement rates (ER) are each tool's own formula, so compare them only within one source.
 
 Learn the FORMAT from them (hook, pacing, structure). Never copy their scripts, drawings, footage, music or wording.
+
+## What the page's own numbers say (read in Buffer on December 27, 2026)
+
+On December 27, 2026 the owner said the everyday posts need better graphics and better content, and asked for a look at what goes viral and holds an audience. The best evidence is the page's own 52 Instagram reels. The figures are Instagram views, saves and shares as Buffer showed them that morning. A video posted in the last two days is still growing, so its figure is low.
+
+By kind of video:
+
+| Kind of video | Reels | Views, all | Median views | Saves | Shares | Saves per 100 views | Shares per 100 views |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Photoreal "Parts of ..." | 12 | 164,313 | 2,986 | 3,216 | 899 | 1.96 | 0.55 |
+| Photoreal "why" and landmark | 4 | 6,592 | 1,717 | 30 | 9 | 0.46 | 0.14 |
+| Flat drawing | 35 | 31,792 | 766 | 200 | 60 | 0.63 | 0.19 |
+
+The twelve "Parts of" videos are 81% of every view the page has had. Video by video (photoreal unless marked flat):
+
+| Video | Posted (Eastern time) | Views | Saves | Shares |
+| --- | --- | --- | --- | --- |
+| Parts of a steel beam | Dec 22, 7 PM | 67,978 | 1,385 | 404 |
+| Parts of a wall frame | Dec 18, 7 PM | 55,321 | 1,083 | 307 |
+| Parts of a roof truss | Dec 21, 9 AM | 15,017 | 217 | 89 |
+| Parts of a deck | Dec 20, 7 PM | 7,125 | 136 | 19 |
+| Parts of a retaining wall | Dec 25, 9 AM | 5,376 | 112 | 21 |
+| Parts of a roof | Dec 18, 9 AM | 3,301 | 100 | 22 |
+| Parts of a brick wall | Dec 22, 3:30 PM | 2,672 | 56 | 14 |
+| Square or round column ("why") | Dec 25, 7 PM | 2,495 | 15 | 6 |
+| Parts of a window | Dec 20, 9 AM | 2,108 | 49 | 3 |
+| Fire damper (flat; the best flat video) | Dec 4, 10 PM | 2,006 | 22 | 9 |
+| Balcony ("why") | Dec 24, 7 PM | 1,979 | 12 | 3 |
+| Parts of a foundation | Dec 19, 7 PM | 1,877 | 26 | 6 |
+| Parts of a stair | Dec 17, 9 AM | 1,559 | 23 | 7 |
+| Parts of a gutter | Dec 22, 9:30 AM | 1,525 | 24 | 6 |
+| Alamillo Bridge (landmark) | Dec 20, 8 PM | 1,455 | 2 | 0 |
+| Pivot door (flat) | Dec 23, 9 AM | 944 | 0 | 1 |
+| One Thousand Museum (landmark) | Dec 21, 11 AM | 663 | 1 | 0 |
+| Parts of a door | Dec 22, 12:30 PM | 454 | 5 | 1 |
+| Taipei 101 damper (flat) | Dec 23, 7 PM | 319 | 1 | 0 |
+| Pocket door (flat) | Dec 24, 9 AM | 261 | 0 | 0 |
+| Bookcase door (flat) | Dec 26, 9 AM | 213 | 0 | 0 |
+| Base isolation (flat) | Dec 26, 7 PM | 167 | 0 | 0 |
+
+Read again on December 28, 2026, just after midnight, for the newest videos: the French drain (photoreal, built in stages; posted December 26 at 8:15 PM) had 3,707 views, 41 saves and 12 shares, the most of any video since December 25; the revolving door (flat; December 27, 9 AM) 1,260; base isolation (flat) 771; the bookcase door (flat) 261; the stone arch (flat; five hours old) 158.
+
+The thirty flat videos of November 29 to December 13 ran from 28 to 2,006 views, with a median of 1,065. The five flat videos of December 23 to 26 had a median of 261.
+
+## House rules (from December 27, 2026)
+
+These come from the table above and from the owner's instruction of December 27, 2026. They come before the general lessons further down.
+
+1. **Photoreal only.** Every video is a photoreal 3D render in the look of the retaining wall and the steel beam (the owner: "the soil or beam post"; "they need to look like that"). No flat drawings. See "The look" in `README.md`.
+2. **One "Can you name every part of ...?" a day.** It is the page's hit format: about three times the saves and the shares per view of anything else here, which are the signals Instagram uses to show a reel to people who do not follow the page (lessons 7 and 13).
+3. **Subject decides inside that format.** Structure and framing that trades and engineers handle every day did 5,000 to 68,000 views (steel beam, wall frame, roof truss, deck, retaining wall). House fittings did 450 to 2,100 (door, gutter, stair, window). Choose structure, framing, concrete and rebar, steel, foundations, formwork and site work first.
+4. **Doors, novelties and landmarks are parked.** They are the bottom of the table in both looks (door parts 454, pivot door 944, One Thousand Museum 663, Taipei 101 319, pocket door 261, bookcase door 213). The door topics the owner asked for on December 22 stay in the Backlog, at the end, until he asks for them again; he was told on December 27.
+5. **The day's second video is a photoreal "why"** in one of three shapes, each of which a benchmark reel the owner sent uses: wrong and right, with the failure shown first ("What happens if ..."); A against B ("Which is stronger ..."); or built in stages ("How is ... built"). These have had fewer views here than the "Parts of" videos so far (median 1,717 on December 27; the French drain, built in stages, reached 3,707 in its first day), so keep them on structure too and watch the numbers.
+6. **Hook: a question the viewer answers about himself, with a number.** "Can you name every part of a steel beam? There are 7 here. Count the ones you know." For a "why", put the failure or the stake in the first frame.
+7. **First frame: the object, large, already cut open, in daylight.** No fade-in and no wide empty shot. The opening card is the cover, so the cover shows the render.
+8. **Close on one fact worth keeping,** then the save or send prompt naming who to send it to. The steel beam video ends on how to read "W12x40"; the concrete beam on what a No. 6 bar is.
+9. **Do not repeat a subject to chase a hit, but do make its relatives.** Steel beam led to concrete beam; wall frame leads to floor frame and rafter roof; retaining wall to footing and block wall.
+10. **Count by kind every week.** The weekly researcher compares views, saves and shares by kind of video and by subject and re-ranks the Backlog; if a rule here stops being true, it says so.
 
 ## Benchmark set
 
@@ -47,18 +105,31 @@ Left out this refresh, kept here so the history is not lost:
 10. Teaching beats reposting. On the 2026 HypeAuditor engineering list as read 2026-12-14, the clip-aggregator pages with 0.5M to 1.7M followers sat at about 0.2% to 0.3% engagement, while explainer-style accounts on the same list reached 0.65% to 1.66%. The list read 2026-12-21 (at the /es/ address, because the usual address could not be read) points the same way but less sharply: @engineeringmindset shows 1.28%, not 1.66%, and the six accounts above 500K followers run from 0.01% to 0.64%, four of them between 0.15% and 0.28%. The list does not describe what each account posts, so it is not known which of those six are clip pages. Hold this lesson loosely until the usual address can be read again. @jaredowenanimations averages more reel plays (134K, re-read 2026-12-21, unchanged; 191K on 2026-12-07) than it has followers (100K), so explainers travel beyond the follower base.
 11. Original work only. Metricool (re-read 2026-12-21, unchanged) says Instagram now penalizes reposted content, especially with a visible third-party watermark, and that accounts posting 10 or more reposts within 30 days can be dropped from recommendations. Every drawing, script and voice track here is made for the page; keep it that way and never post a file that carries a third-party watermark.
 12. Video is the right format while the page is small. On Socialinsider's 2026 data (page updated 2026-12-03) reels had the highest reach rate for accounts under 50K followers: 9.78% of followers at 1K to 5K, 7.55% at 5K to 10K and 7.10% at 10K to 50K. Carousels edge ahead only from 50K followers up (5.85% against 5.60%, then 6.00% against 5.00%).
+13. Sends reach new people. SocialPilot's page on the Reels algorithm (the September 2026 edition, read 2026-12-27) gives the ranking order as watch time and completion first, then sends per reach, then likes per reach, and calls sends by direct message the strongest signal for reaching people who do not follow the account. Sprout Social's page on the Instagram algorithm (read 2026-12-27; no date shown) says the same of sends per reach. eClincher's 2026 guide (read 2026-12-27) adds that saves now weigh more than likes. This is why a video that is kept and sent (house rule 2) travels.
+14. A format people recognise beats a new idea every day. Async's "5 Instagram Reels formats to try in 2026" and InVideo's post-ideas guide (both read 2026-12-27; neither gives figures) say to repeat a strong format until the audience knows it on sight. The page's "Can you name every part of ...?" is that format.
+15. Show what goes wrong first. A case study of an Instagram reel by @luxebuildlab on alici.ai (a photoreal 3D cut through a hillside road; read 2026-12-27 as a copy stored on 2026-10-26; it gives no view figures, and its reasons are its own guesses) describes a 56-second video that spends its first half on the wrong ways to hold a slope, with the wall collapsing in the first seconds, before it shows the right one. The reel the owner sent on December 21 (@civilstudyline, "What happens when a window is built without a ...") opens the same way. Use this shape for "why" topics (house rule 5).
 
 ## How to apply this every day
 
 - Write the hook first. If the first second is not interesting on its own, rewrite it. About two in three plays are gone by second three, so the title card has to carry the question by itself.
 - Keep the reel at 25 to 30 seconds. Trim narration before adding animation.
+- Read "House rules" first: they decide the look, the kind of video and the subject.
 - Start the first layer or part moving by second 4, well inside the 8-second average watch time.
 - Close with a real-life payoff line and a save or send prompt that names who to send it to.
-- Keep the look and the voice of Day 1.
+- Keep the photoreal look of the retaining wall and the steel beam (house rule 1), and the voice of Day 1.
 
 ## How to refresh (Mondays)
 
 Search the web for the most-followed and most-viewed Instagram accounts and reels in construction education, building science, civil engineering and animated cut-away explainers. Prefer pages that show numbers and dates. Update the table (keep ten), the date at the top, and the lessons if something new shows up. Note the source and date beside every figure. If a figure cannot be found, write "not found" rather than guessing.
+
+Pages read on 2026-12-27 for lessons 13 to 15 (not a Monday refresh):
+
+- SocialPilot, "Instagram Reels Algorithm" (https://www.socialpilot.co/blog/instagram-reels-algorithm; the copy read was the September 2026 edition): the ranking order and the weight of sends. No account figures.
+- Sprout Social, "Instagram algorithm" (https://sproutsocial.com/insights/instagram-algorithm/): sends per reach, watch time past three seconds. No date shown.
+- eClincher, "How the Instagram Algorithm Works in 2026" (https://www.eclincher.com/articles/how-the-instagram-algorithm-works-in-2026): saves above likes. No date shown.
+- Async, "5 Instagram Reels formats to try in 2026" (https://async.com/blog/instagram-reels-formats/) and InVideo, "Instagram post ideas" (https://invideo.io/blog/instagram-post-ideas/): repeatable formats. No figures.
+- Alici, case study of a slope-protection reel by @luxebuildlab (https://alici.ai/formulas/media/luxebuildlab/8e8463f0-0e55-5b1b-9921-fccdff25b864-slope-protection-engineering-animation): the failure-first structure. No figures; the copy read was stored on 2026-10-26.
+- Searches that day for view counts of photoreal construction and civil engineering animation reels returned freelancers' adverts and no page with figures. The accounts whose reels the owner has sent as benchmarks (@structpoint, @civilstudyline, @homerivousa, @collingenieria, @architectzvideos, @magistium_) still have no figure on file: look for them at the next Monday refresh.
 
 Pages read on 2026-12-21, with what each gave:
 

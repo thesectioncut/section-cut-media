@@ -1,0 +1,65 @@
+THE SECTION CUT - BONUS: CAN YOU NAME EVERY PART OF A CONCRETE BEAM? (one video)
+
+Started on December 27, 2026 and finished in the first hours of December 28. On the morning of December 27 the owner said the everyday posts need better graphics and better content, asked for a look at what goes viral and holds an audience, and said to use the graphics of "the soil or beam post" from now on (the retaining wall, bonus-retainingwall/reel.mp4, and the steel beam, day20/pm-reel.mp4). This is the first video made under that rule. It was meant to be offered in place of that night's flat video (day24/pm-reel.mp4, the stone arch), but it was not finished in time: the session making it stood still for about 13 hours, waiting on a step that saved the change to the daily task, and the stone arch went out as scheduled at 7:00 PM. This video is not scheduled. It waits for the owner to say when to post it.
+
+Why this topic: on Instagram the steel beam video is the page's most-viewed (67,978 views, 1,385 saves and 404 shares in Buffer on December 27, 2026) and the wall frame is second (55,321). Both are "Can you name every part of ...?" videos about structure. A concrete beam is the same question about the other common kind of beam.
+
+Format: a "Parts of ..." reel: our own photoreal 3D model, script and voice. Scene pipeline/parts/scene_cbeam.py, words pipeline/parts/specs/bonus-concretebeam.json, video pipeline/parts/compose.py.
+
+==============================
+VIDEO (reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: Parts of a concrete beam (bottom bars, top bars, stirrups, hooks, lap splice, spacers, cover)
+==============================
+Can you name every part of a concrete beam? There are 7 here.
+
+1. Bottom bars: the main steel, along the bottom. At midspan the bottom of the beam is stretched, concrete cracks when it is stretched, and the steel takes the pull.
+2. Top bars: steel along the top. Over a support, the top of the beam is the side that is stretched. In a cantilever, the top bars are the main ones.
+3. Stirrups: closed loops around the long bars. They resist shear and hold the cage together. They sit closest together near the supports, where shear is highest.
+4. Hooks: the bent ends of a stirrup. They wrap a bar and turn into the core, so the loop stays closed.
+5. Lap splice: where one bar ends, the next overlaps it, and the concrete around them passes the force from one to the other. The engineer sets the lap length on the drawings.
+6. Spacers: small supports clipped or tied to the cage, also called bar supports or chairs. They hold the steel the right distance from the form.
+7. Cover: the concrete between the surface and the nearest steel. It keeps water and air off the bars. ACI 318 asks for at least 1 1/2 in. on a beam that is not exposed to weather.
+
+How to read a bar size: in the US, up to No. 8, the bar number is the diameter in eighths of an inch. So a No. 6 bar is 6/8 in., or 3/4 in., across.
+
+A typical cast-in-place beam, simplified. Bar sizes, spacing, laps and cover come from the engineer's drawings and local code.
+
+Save this and send it to a future engineer. Follow @the_section_cut for a new construction detail every day.
+
+#construction #concrete #rebar #civilengineering #structuralengineering #beam #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Can you name every part of a concrete beam?"), about 1 second in (one storey of a grey concrete frame on a building site in daylight: columns with orange-capped starter bars and beams between them; the nearest beam is cut off square, and its rusty steel cage runs on out of the cut toward the camera, with white wheel spacers on it; long shadows on a damp floor slab below).
+
+YOUTUBE SHORT (same file)
+Title: Can you name every part of a concrete beam?
+Description:
+The 7 parts of a reinforced concrete beam: bottom bars, top bars, stirrups, hooks, lap splice, spacers and cover. The bottom bars take the pull at midspan, the top bars over the supports, the stirrups resist shear, and the cover keeps water and air off the steel. A typical cast-in-place beam, simplified. The engineer's drawings and local code set the real one.
+
+Subscribe for a new construction detail every day.
+
+#construction #concrete #rebar #Shorts
+
+TIKTOK (same file)
+Can you name every part of a concrete beam? There are 7 here.
+
+Bottom bars: steel where the beam is stretched at midspan. Top bars: for the stretch over each support. Stirrups: loops that resist shear. Hooks: they keep each stirrup closed. Lap splice: two bars overlap and act as one. Spacers: they hold the cage off the form. Cover: the concrete that protects the steel.
+
+And a No. 6 bar is 6/8 of an inch across: the bar number counts eighths of an inch.
+
+A typical cast-in-place beam, simplified. The engineer's drawings and local code set the real one.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#construction #concrete #rebar #civilengineering #structuralengineering #beam #howitsbuilt #sectioncut
+
+FACTS CHECKED (not for posting)
+Read on December 27, 2026.
+- Bottom steel at midspan, top steel over the supports: "For beam bending, positive span moment is on the bottom face, and negative supports moments are on the top face" and "Reinforcing steel must be provided for both (top and bottom steel)": Prof. Abdelhamid Charif, "Continuous Beams and One Way Slabs", Reinforced Concrete Design I lecture (slideshare.net). "The top bars over the supports are generally in tension": eng-tips.com thread "Continuous concrete beams" (practising engineers; supporting only). In a cantilever the top is stretched along its whole length: checked for bonus-balcony (see bonus-balcony/captions.txt).
+- Stirrups resist shear and are closest near the supports: shear forces "are maximum at supports of beams and decrease towards the middle of the beam span": The Constructor, "Design of reinforced concrete beam for shear". The most allowed spacing is half the effective depth, d/2, so that a stirrup crosses any diagonal crack: a chapter on shear design prepared for ACI SP-17 (University of Ottawa copy, "Chapter 2 - Shear Design SP 17"). The model's stirrups are 6 in apart in a beam about 17.5 in deep to its steel, inside that limit.
+- Hooks: "stirrup typically 90° or 135° bend": University of Colorado, CVEN 4555, chapter 8, "Anchorage and development of reinforcement". "Closed ties with 135° hooks": an ACI webinar slide deck (concrete.org, Parra). The model's hooks are 135 degrees with a 3 in straight end, at alternate top corners.
+- Lap splice: "A lap is when two pieces of reinforcing bar (rebar) are overlapped to create a continuous line of rebar"; bars that touch and are wired together "are preferred"; "the ACI 318 Building Code requires the engineer to indicate locations and lengths of all lap splices on the structural drawings": CRSI, "Lap Splices" (crsi.org/reinforcing-basics/reinforcing-steel/splicing-bars/lap-splices). The force passes through the concrete: bars must overlap "long enough for tensile stresses in one bar to be fully transferred to other bars": abstract of a Taylor & Francis book chapter on lap splices (10.1201/9780203859926-20).
+- Spacers: side-form spacers are "chairing devices" used "to positively position vertical reinforcing steel at the required clearance from the face of concrete (surface of forms)": Iowa DOT Construction Manual 11.40, "Reinforcement". "Bar supports" and "side-form spacers" are the headings in CRSI's Manual of Standard Practice (table of contents, crsi.org).
+- Cover: ACI 318-19 Table 20.5.1.3.1, as reproduced by ideCAD's ACI 318-19 detailing page: not exposed to weather or in contact with ground, "Beams, columns, pedestals: primary reinforcement, stirrups, ties, spirals and hoops: 1-1/2"; cast against and permanently in contact with ground, 3; exposed to weather, 2 for No. 6 through No. 18 bars and 1-1/2 for No. 5 and smaller. Cover "is measured to the outer edge of ties, stirrups, or spirals" (same page). ACI's own FAQ 903 confirms the 3 in figure and speaks of "protecting the reinforcement from weather" (concrete.org).
+- Bar sizes: "Bar numbers are based on the number of eighths of an inch included in the nominal diameter of the bars": ASTM A615 (footnote to its table, read on the ANSI webstore page). No. 6 = 0.750 in: New York State DOT, "Bar Reinforcement, Grade 60" size chart (dot.ny.gov/node/10781). The rule is exact up to No. 8; the caption says so.
+- The model (typical values chosen for the picture; only the cover and the bar size are stated on screen): a beam 12 in wide and 20 in deep, one storey up, between 18 in square columns; three No. 6 bottom bars and two No. 6 top bars; No. 3 stirrups 6 in apart; 1 1/2 in of cover to the stirrups; a lap of about 1.2 m (64 bar diameters) in one top bar; plastic wheel spacers and small concrete blocks. These are not a design.
+- The pictures are simplified. The cage is shown running on past the end of the concrete so the steel can be seen; in a real beam all of it is inside the concrete and the beam carries on to the next column. Not drawn: the extra top bars a real beam has over each support, the bars' anchorage into the columns, and the floor slab.
