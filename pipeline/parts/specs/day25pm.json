@@ -1,0 +1,33 @@
+{
+ "key": "day25pm",
+ "title": "What happens when rebar has too little cover?",
+ "segments": [
+  ["hook", "Same concrete. Same steel. Why did only one break?"],
+  ["s1", "The difference is the cover. Half an inch of concrete over the bars, or two inches."],
+  ["s2", "Thin cover lets water and air reach the steel. It rusts."],
+  ["s3", "Rust takes two to four times the room of the steel."],
+  ["s4", "It cracks the concrete, and pushes it off. That's spalling."],
+  ["s5", "Enough cover keeps water and salt away from the bars."],
+  ["out1", "Rust stains and cracks are the warning."],
+  ["out2", "Save this, and send it to a concrete crew."]
+ ],
+ "hook_lines": ["Same concrete, same steel.", "Why did one break?"],
+ "hook_hint": "Left: 1/2 in. of cover. Right: 2 in.",
+ "steps": [
+  {"title": "The difference is the cover",
+   "line": "Cover is the concrete between the surface and the steel.",
+   "fact": "Left: 1/2 in.    Right: 2 in."},
+  {"title": "Thin cover lets water in",
+   "line": "Water, air and salt reach the steel, and it starts to rust."},
+  {"title": "Rust swells",
+   "line": "Rust takes up 2 to 4 times the room of the steel it came from."},
+  {"title": "The cover breaks off",
+   "line": "The swelling cracks the concrete and pushes it off the bar. That is spalling."},
+  {"title": "Enough cover protects the steel",
+   "line": "Thick, dense concrete keeps water, air and salt away from the bars.",
+   "fact": "Outdoors: 1 1/2 to 2 in. (ACI 318)"}
+ ],
+ "payoff": ["Cover protects the steel.", "Rust stains and cracks are the warning."],
+ "cta": "Save + send to a concrete crew",
+ "note": "segments is read aloud by ../tts.py; steps, hook_lines, payoff and cta are what is shown. compose_cover.py reads the rest."
+}

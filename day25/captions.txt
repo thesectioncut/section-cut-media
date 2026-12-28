@@ -62,3 +62,60 @@ Read on December 28, 2026.
 - A 2x10 is 1 1/2 in. by 9 1/4 in.: NIST, Voluntary Product Standard PS 20-25, American Softwood Lumber Standard, Table 3, "Nominal and minimum-dressed sizes of boards, dimension, and timbers" (nist.gov/document/ps-20-25-final): nominal 2 = 1-1/2 dry, nominal 10 = 9-1/4 dry. The same in Engineering ToolBox's table: "2x10 | 1 1/2 x 9 1/4" (engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html).
 - The model (typical values chosen for the picture; only the bolt size and spacing, the 16 in. joist spacing and the 2x10 size are stated on screen): a house 16 ft wide over a crawl space; 8 in. concrete foundation walls on 16 x 8 in. footings; a treated 2x6 sill plate on a foam gasket, with 1/2 in. anchor bolts under 6 ft apart; 2x10 joists 16 in. on centre that lap 12 in. over the girder; a girder of three 2x10s on 6x6 treated posts 8 ft apart, each with a steel base on a 24 in. concrete pad and a steel cap; solid blocking at mid-span, staggered; 23/32 in. OSB subfloor; a plastic sheet on the crawl-space ground. These are not a design.
 - The pictures are simplified. The floor is cut open across the front and the rim joist is stopped short so the sill plate shows; the subfloor is cut back in steps so the joists show. Not drawn: nails and construction adhesive, the girder's bearing in the end walls, crawl-space vents and access, wall rebar beyond four bar ends, and the insulation and wiring a finished floor has.
+
+==============================
+NIGHT VIDEO (pm-reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: What happens when rebar has too little cover (two concrete piers, the same but for the cover over their steel: 1/2 in. and 2 in.; thin cover lets water and air reach the steel, and it rusts; rust takes 2 to 4 times the room of the steel; it cracks the concrete and pushes it off, which is spalling; enough cover keeps water and salt away from the bars)
+==============================
+Same concrete, same steel. Why did only one of these piers break? The cover.
+
+Cover is the concrete between the surface and the steel inside. Here the left pier has 1/2 in. of it. The right pier has 2 in.
+
+Sound concrete protects steel. It is so alkaline that a thin protective film forms on the bar, and the bar does not rust. But water, air and salt work their way in from the surface, and the thinner the cover, the sooner they reach the steel. Carbon dioxide from the air takes away the alkalinity, and salt breaks the protective film. Then, with water and oxygen, the bar rusts.
+
+Rust takes up more room than the steel it came from: about 2 to 4 times as much. That swelling cracks the concrete along the bar, and then pushes the cover off. This is called spalling. The signs to look for are rust stains and cracks.
+
+Enough cover, in dense concrete, keeps water, air and salt away from the steel for much longer. For concrete that is out in the weather, the U.S. concrete code, ACI 318, asks for 1 1/2 in. over bars up to No. 5 and 2 in. over larger bars, and 3 in. where concrete is cast against the ground.
+
+Typical values, simplified. The engineer's drawings and local code set the cover for a real structure.
+
+Save this and send it to a concrete crew. Follow @the_section_cut for a new construction detail every day.
+
+#construction #concrete #rebar #civilengineering #structuralengineering #concretecover #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Same concrete, same steel. Why did one break?"), about 1 second in (two square grey concrete piers side by side on a concrete pad in a lawn, in daylight, each sawn off flat at the top with its bars and ties standing out; on the left pier the concrete of one corner has broken off, a rusty bar and ties show in the break, rust stains run down both faces and pieces lie on the pad; the right pier is clean; an orange tag under the left one reads "1/2 IN." in red and one under the right "2 IN." in blue).
+
+YOUTUBE SHORT (same file)
+Title: Why did only one of these concrete piers break? Rebar cover explained
+Description:
+Two concrete piers with the same concrete and the same steel. One has 1/2 in. of concrete over its bars, the other 2 in. Thin cover lets water and air reach the steel, and it rusts. Rust takes 2 to 4 times the room of the steel, so it cracks the concrete and pushes it off. That is spalling. Enough cover keeps water and salt away from the bars. Typical values, simplified. The engineer's drawings and local code set the real ones.
+
+Subscribe for a new construction detail every day.
+
+#construction #concrete #rebar #Shorts
+
+TIKTOK (same file)
+Same concrete, same steel. Why did only one of these piers break? The cover: the concrete over the steel.
+
+The left pier has 1/2 in. of cover. The right one has 2 in.
+
+Thin cover lets water and air reach the steel, and it rusts. Rust takes 2 to 4 times the room of the steel, so it cracks the concrete and pushes it off. That is spalling.
+
+Enough cover keeps water and salt away from the bars. Rust stains and cracks are the warning.
+
+Typical values, simplified. The engineer's drawings and local code set the real ones.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#construction #concrete #rebar #civilengineering #structuralengineering #concretecover #howitsbuilt #sectioncut
+
+FACTS CHECKED, NIGHT VIDEO (not for posting)
+Read on December 28, 2026.
+- Concrete protects the steel: reinforcing steel in concrete is in a "non-corroding, passive condition" because of the concrete's "high alkalinity (pH>13)": NRMCA, Concrete in Practice CIP 25, "Corrosion of Steel in Concrete" (nrmca.org/wp-content/uploads/2021/01/25pr.pdf). "a passive film forms on the steel that reduces the rate of corrosion to a very low and harmless value"; "concrete cover provides chemical as well as physical protection to the steel": National Physical Laboratory (UK), Guide to Good Practice in Corrosion Control No. 9, "Corrosion of steel in concrete" (npl.co.uk). The two give different pH figures (above 13; "12.6 or more"), so no pH is on screen or in the caption.
+- What breaks the protection: "The primary cause of loss of alkalinity in concrete is atmospheric carbon dioxide (CO2)" (NPL). "when watersoluble chlorides are present, the passive layer protecting steel is disrupted", from "sea water or when deicing salts are applied"; "oxygen and moisture are required for the electrochemical reaction to occur" (NRMCA CIP 25).
+- Rust takes 2 to 4 times the room: rust occupies "two to four times the volume of the original steel" (NRMCA CIP 25). Other sources give other figures ("the volume of ferric oxide is 3 times that of solid steel"; "several times": FHWA report FHWA-HRT-11-060, fhwa.dot.gov/publications/research/infrastructure/bridge/11060/007.cfm), so the video uses NRMCA's range and says where it comes from here.
+- Cracking and spalling: "the expansive corrosion product usually leads to cracking delamination and ultimately spalling of the concrete cover" (NPL). "subsequent delamination and spalling of the concrete cover" (NRMCA). Signs: "cracking, rust-staining, or even spalling of the concrete cover" (NPL); "staining of the concrete by rust and spalling of the cover" (AZoM, "Steel Reinforced Concrete - Corrosion of the Reinforcing Steel", by Paul Lambert, from a Corrosion Protection Association monograph, azom.com/article.aspx?ArticleID=1318). NPL adds that rust can sometimes stay in solution and leave no sign at the surface; the caption says "the signs to look for", not "always".
+- Thin cover is where it starts: "Inadequate cover is invariably associated with areas of high corrosion risk due to both carbonation and chloride ingress"; the way to protect the steel is to "provide it with an adequate depth of cover by high strength, low permeability concrete" (AZoM). "Adequate cover over reinforcing steel is necessary"; "Quality concrete with a low permeability slows down the penetration of chloride salts" (NRMCA). In FHWA's tests, bars under 13 mm of cover cracked it after about a third of the rust that it took under 51 mm (10.6 against 29.7 micrometres of corrosion loss; same FHWA report).
+- The code's cover, for cast-in-place concrete that is not prestressed: ACI 318-19 Table 20.5.1.3.1. Cast against and permanently in contact with ground: 3 in. Exposed to weather or in contact with ground: 2 in. for No. 6 through No. 18 bars, 1 1/2 in. for No. 5 and smaller. Read in two reproductions of the table (ideCAD's ACI 318-19 detailing page, on December 27 for the concrete beam video; and an exam study guide, open-exam-prep.com, on December 28). ACI's own FAQ 903 confirms the 3 in. figure: "concrete cast against and permanently in contact with ground has 3-in. (76 mm) specified cover over reinforcement" (concrete.org/tools/frequentlyaskedquestions.aspx?faqid=903). ACI's table itself could not be opened, so the card says "1 1/2 to 2 in. (ACI 318)" and no more.
+- The model (typical values chosen for the picture; only the two covers, the 2-to-4 figure and the code's 1 1/2 to 2 in. are stated on screen): two piers 16 in. square, each with four No. 6 bars and No. 3 ties 8 in. apart; the cover to the ties is 1/2 in. in the left pier and 2 in. in the right. Both are sawn off flat so the section shows, with the bars standing on above the cut. These are not a design.
+- The pictures are simplified. Rusting like this takes years and depends on the weather, salt and the concrete; the video gives no time. Real spalls are less tidy, and a bar that has rusted enough to push the cover off has lost some of its section, which is not drawn. The right pier would weather too; it is shown clean to make the contrast plain.
