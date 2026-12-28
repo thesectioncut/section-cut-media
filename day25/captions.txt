@@ -1,0 +1,64 @@
+THE SECTION CUT - DAY 25 CAPTIONS (two videos: morning and night)
+
+December 28, 2026. Both videos are photoreal 3D renders, under the owner's rule of December 27, 2026 (`pipeline/README.md`, "The look"): one "Can you name every part of ...?" video about structure in the morning and one photoreal "why" at night (`pipeline/BENCHMARKS.md`, "House rules"). They are the first two topics of the Backlog as re-ranked on December 27.
+
+==============================
+MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: Parts of a floor frame (sill plate, rim joist, girder, post, joists, blocking, subfloor)
+==============================
+Can you name every part of a floor frame? There are 7 here.
+
+1. Sill plate: the first board on the foundation. Treated wood, held down with anchor bolts. The residential code asks for 1/2 in. bolts no more than 6 ft apart.
+2. Rim joist: the board on edge around the outside, also called a band joist. It caps the ends of the joists and keeps them from rolling over.
+3. Girder: the main beam under the floor. It holds up the joists in the middle of the house. This one is three 2x10s nailed together.
+4. Post: a column under the girder, wood or steel. It carries the load down to a footing of its own.
+5. Joists: the boards on edge that carry the floor, from the walls to the girder. Typically 16 in. apart, center to center. Where two meet over the girder, they overlap by at least 3 in.
+6. Blocking: short pieces fitted between the joists. They keep the joists from twisting and help stiffen the floor. X-shaped bridging does the same job.
+7. Subfloor: plywood or OSB panels fastened across the joists, usually glued and nailed. The finished floor goes on top.
+
+One to keep: a 2x10 is not 2 in. by 10 in. Dressed and dry, it is 1 1/2 in. by 9 1/4 in.
+
+A typical wood floor over a crawl space, simplified. Sizes, spans and fasteners come from the code tables or an engineer, and vary with the load, the lumber and local code.
+
+Save this and send it to a framer. Follow @the_section_cut for a new construction detail every day.
+
+#construction #framing #carpentry #floorframing #homebuilding #woodframe #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Can you name every part of a floor frame?"), about 1 second in (the floor frame of a small house in daylight, cut open across the front: a concrete foundation wall and its footing in section at the left, the green treated sill plate bolted on top, pale 2x10 joists running across to a girder on a post at the right, a row of blocking, and OSB subfloor cut back in steps; under the floor, the crawl space with stripes of sun on a plastic sheet; lawn, a pile of joists and a far tree line behind; the cut ground below).
+
+YOUTUBE SHORT (same file)
+Title: Can you name every part of a floor frame?
+Description:
+The 7 parts of a wood floor frame: sill plate, rim joist, girder, post, joists, blocking and subfloor. The sill plate is bolted to the foundation, the joists run from the walls to the girder, the posts hold the girder up, and the subfloor goes across the top. And a 2x10 is really 1 1/2 in. by 9 1/4 in. A typical floor over a crawl space, simplified. The code tables or an engineer set the real one.
+
+Subscribe for a new construction detail every day.
+
+#construction #framing #carpentry #Shorts
+
+TIKTOK (same file)
+Can you name every part of a floor frame? There are 7 here.
+
+Sill plate: treated wood, bolted to the foundation. Rim joist: it caps the ends of the joists. Girder: the main beam down the middle. Post: it holds the girder up.
+
+Joists: they carry the floor, typically 16 in. apart. Blocking: it keeps the joists from twisting. Subfloor: panels fastened across the joists.
+
+And a 2x10 is really 1 1/2 in. by 9 1/4 in.
+
+A typical floor over a crawl space, simplified. The code tables or an engineer set the real one.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#construction #framing #carpentry #floorframing #homebuilding #woodframe #howitsbuilt #sectioncut
+
+FACTS CHECKED, MORNING VIDEO (not for posting)
+Read on December 28, 2026.
+- Sill plate: "Pressure-treated lengths of 2x6 lumber, which form the first layer of the mudsill, are solidly attached to the foundation with bolts": Fine Homebuilding, "Components of a house frame" (finehomebuilding.com/project-guides/framing/components-of-a-house-frame). Sills on concrete or masonry should "use pressure-treated wood to protect against decay and insect attack": JLC Field Guide, "Dimensional Lumber Floors" (jlconline.com). The code section behind this, IRC R317.1, could not be read word for word, so the caption says "treated wood" and quotes no section.
+- Anchor bolts: "1/2-inch anchor bolts embedded 7 inches into concrete", "spaced at no more than 6 feet on center", and a bolt "within 12 inches but not closer than 7 bolt diameters from each plate end": American Wood Council, "What are the requirements for anchorage of wood sill plates and wood wall sole plates in the IRC?" (awc.org), which summarises IRC R403.1.6. JLC gives the same figures.
+- Rim joist: joists are held against rotation at their ends by "full-depth solid blocking not less than 2 inches (51 mm) nominal in thickness" or by "attachment to a full-depth header, band or rim joist": R502.7, read in the 2021 Seattle Residential Code, Chapter 5 (seattle.gov; same section numbers and wording as the IRC) and in the 2015 IRC, Chapter 5 (codes.iccsafe.org). "Band joist (rim joist)": JLC. Rim joists "rest entirely on the outer edge of the mudsills": Fine Homebuilding.
+- Girder and post: floor framing "consists specifically of the posts, girders, joists, and subfloor", "Wood or steel posts and girders support floor joists", "built-up girders": a US Navy builder training manual page, "Floor Framing" (constructionmanuals.tpub.com). "Where posts and beam or girder construction is used to support floor framing, positive connections shall be provided": R502.9 (same two code pages). Fine Homebuilding calls the girder the "support beam".
+- Joists: "Floor and ceiling joists are typically framed 24, 19.2 or 16 in. o.c.": JLC. "every 16 or 24 inches on center, although 16 inches is more common": Angi, "Parts of floor framing" (angi.com). Joists from opposite sides of a support "shall lap not less than 3 inches (76 mm)": R502.6.1. A joist end needs "not less than 1-1/2 inches (38 mm) of bearing on wood or metal": R502.6 (not on screen; the model has more).
+- Blocking: "short pieces of lumber, called blocking, be nailed between joists and rafters to reinforce or stiffen the floor or roof system": Fine Homebuilding. "solid or X-type bridging at mid-span will help stiffen any floor": JLC. The code asks for bridging only for joists deeper than a nominal 2x12 (R502.7.1), so the mid-span row here is good practice for 2x10s, not a code rule; nothing on screen or in the caption says it is required.
+- Subfloor: plywood or OSB, nailed and glued to the top edge of the joists: Fine Homebuilding (it says "floor sheathing"). Panel thicknesses by span rating, with "23/32, 3/4" for the 48/24 rating: Table R503.2.1.1(1) (same code pages). The model's panels are 23/32 in.; no thickness is given on screen.
+- A 2x10 is 1 1/2 in. by 9 1/4 in.: NIST, Voluntary Product Standard PS 20-25, American Softwood Lumber Standard, Table 3, "Nominal and minimum-dressed sizes of boards, dimension, and timbers" (nist.gov/document/ps-20-25-final): nominal 2 = 1-1/2 dry, nominal 10 = 9-1/4 dry. The same in Engineering ToolBox's table: "2x10 | 1 1/2 x 9 1/4" (engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html).
+- The model (typical values chosen for the picture; only the bolt size and spacing, the 16 in. joist spacing and the 2x10 size are stated on screen): a house 16 ft wide over a crawl space; 8 in. concrete foundation walls on 16 x 8 in. footings; a treated 2x6 sill plate on a foam gasket, with 1/2 in. anchor bolts under 6 ft apart; 2x10 joists 16 in. on centre that lap 12 in. over the girder; a girder of three 2x10s on 6x6 treated posts 8 ft apart, each with a steel base on a 24 in. concrete pad and a steel cap; solid blocking at mid-span, staggered; 23/32 in. OSB subfloor; a plastic sheet on the crawl-space ground. These are not a design.
+- The pictures are simplified. The floor is cut open across the front and the rim joist is stopped short so the sill plate shows; the subfloor is cut back in steps so the joists show. Not drawn: nails and construction adhesive, the girder's bearing in the end walls, crawl-space vents and access, wall rebar beyond four bar ends, and the insulation and wiring a finished floor has.

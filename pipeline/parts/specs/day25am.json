@@ -1,0 +1,132 @@
+{
+ "key": "day25am",
+ "title": "Parts of a Floor Frame",
+ "segments": [
+  [
+   "hook",
+   "Can you name every part of a floor frame?"
+  ],
+  [
+   "p1",
+   "The sill plate. Treated wood, bolted to the foundation."
+  ],
+  [
+   "p2",
+   "The rim joist. It caps the ends of the joists."
+  ],
+  [
+   "p3",
+   "The girder. The main beam, down the middle."
+  ],
+  [
+   "p4",
+   "The post. It holds the girder up."
+  ],
+  [
+   "p5",
+   "The joists. Typically sixteen inches apart."
+  ],
+  [
+   "p6",
+   "Blocking. It keeps the joists from twisting."
+  ],
+  [
+   "p7",
+   "And the subfloor. Panels, fastened across the joists."
+  ],
+  [
+   "out1",
+   "And a two by ten? It's really one and a half, by nine and a quarter inches."
+  ],
+  [
+   "out2",
+   "Save this, and send it to a framer."
+  ]
+ ],
+ "hero": "hero",
+ "hook_lines": [
+  "Can you name every part",
+  "of a floor frame?"
+ ],
+ "hook_hint": "There are 7 here. Count the ones you know.",
+ "hook_zoom": 1.0,
+ "outro_zoom": 1.05,
+ "recap_title": "A 2x10 is really 1½ x 9¼ in.",
+ "cta": "Save + send to a framer",
+ "gaps": {
+  "part": 0.14,
+  "hook": 0.25,
+  "out": 0.25,
+  "tail": 0.6
+ },
+ "parts": [
+  {
+   "key": "p1",
+   "part": "sill",
+   "shot": "wall",
+   "name": "Sill plate",
+   "def": "The first board on the foundation. Treated wood, held down with anchor bolts.",
+   "fact": "Bolts: 1/2 in., no more than 6 ft apart",
+   "label": "below"
+  },
+  {
+   "key": "p2",
+   "part": "rim",
+   "shot": "wall",
+   "name": "Rim joist",
+   "def": "The board on edge around the outside. It caps the ends of the joists and keeps them upright.",
+   "fact": "Also called a band joist",
+   "label": "right"
+  },
+  {
+   "key": "p3",
+   "part": "girder",
+   "shot": "under",
+   "name": "Girder",
+   "def": "The main beam under the floor. It holds up the joists in the middle of the house.",
+   "fact": "Here: three 2x10s nailed together",
+   "label": "above",
+   "label_dy": 70
+  },
+  {
+   "key": "p4",
+   "part": "post",
+   "shot": "under",
+   "name": "Post",
+   "def": "A column under the girder. It carries the load down to a footing of its own.",
+   "fact": "Wood or steel",
+   "label": "left"
+  },
+  {
+   "key": "p5",
+   "part": "joists",
+   "shot": "deck",
+   "name": "Joists",
+   "def": "The boards on edge that carry the floor, from the walls to the girder.",
+   "fact": "Typically 16 in. apart, center to center",
+   "label": "below"
+  },
+  {
+   "key": "p6",
+   "part": "blocking",
+   "shot": "deck",
+   "name": "Blocking",
+   "def": "Short pieces between the joists. They keep the joists from twisting and stiffen the floor.",
+   "fact": "Also done with X-shaped bridging",
+   "label": "below",
+   "thin": false
+  },
+  {
+   "key": "p7",
+   "part": "subfloor",
+   "shot": "hero",
+   "name": "Subfloor",
+   "def": "Plywood or OSB panels fastened across the joists. The finished floor goes on top.",
+   "fact": "Usually glued and nailed to the joists",
+   "label": "above",
+   "mask": "hero_sub",
+   "zoom": 1.2
+  }
+ ],
+ "note": "segments is read aloud by ../tts.py; parts is what is shown."
+}
