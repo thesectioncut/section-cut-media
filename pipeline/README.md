@@ -13,7 +13,7 @@ Every topic is now made in one of the photoreal formats. All of them are in `par
 | Topic | Format | Put together by | Reference |
 | --- | --- | --- | --- |
 | "Parts of ..." | One object. One part at a time is lit and labelled. | `parts/compose.py` | `day20/pm-reel.mp4`, `bonus-retainingwall/reel.mp4`, `bonus-concretebeam/reel.mp4`, `day25/am-reel.mp4`, `day26/am-reel.mp4` |
-| "Why ...", "What happens if ...", "Which is stronger ..." | A photoreal "why": the same model in two or three versions on one camera (right and wrong, before and after, A and B). Red is what fails or pushes, blue is what holds. | `parts/compose_balcony.py`, `parts/compose_columns.py`, `parts/compose_cover.py` | `bonus-balcony/reel.mp4`, `bonus-columns/reel.mp4`, `day25/pm-reel.mp4` |
+| "Why ...", "What happens if ...", "Which is stronger ..." | A photoreal "why": the same model in two or three versions on one camera (right and wrong, before and after, A and B). Red is what fails or pushes, blue is what holds. | `parts/compose_balcony.py`, `parts/compose_columns.py`, `parts/compose_cover.py`, `parts/compose_ledger.py` | `bonus-balcony/reel.mp4`, `bonus-columns/reel.mp4`, `day25/pm-reel.mp4`, `day26/pm-reel.mp4` |
 | "How is ... built" | A build in stages on one camera. | `parts/compose_frenchdrain.py` | `bonus-frenchdrain/reel.mp4` |
 
 Outdoors by default (see "Realistic outdoor render" below): a real place, daylight, depth of field, weathered materials. The white room is still right for a small object shown alone, as in the steel beam and the stair.

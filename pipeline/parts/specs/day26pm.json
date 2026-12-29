@@ -1,0 +1,32 @@
+{
+ "key": "day26pm",
+ "title": "What holds a deck to the house?",
+ "segments": [
+  ["hook", "Why did this deck fall off the house?"],
+  ["s1", "One board held it there: the ledger. Every joist hangs from it."],
+  ["s2", "This one was only nailed. Load pulls a deck outward, and nails pull straight out."],
+  ["s3", "The code asks for half-inch lag screws or bolts, through the ledger and into the house frame, in two staggered rows."],
+  ["s4", "And flashing on top keeps water out of the wall, so the wood does not rot."],
+  ["out1", "So look under your own deck. If that board is only nailed, get it checked."],
+  ["out2", "Save this, and send it to someone with a deck."]
+ ],
+ "hook_lines": ["Why did this deck", "fall off the house?"],
+ "hook_hint": "1 board held it there. It was only nailed.",
+ "hook_tag": "ONLY NAILED",
+ "steps": [
+  {"title": "The ledger holds the deck up",
+   "line": "A board fixed to the house. One end of every joist hangs from it."},
+  {"title": "Nails pull out",
+   "line": "Loads pull a deck away from the house, and a smooth nail slides back out the way it went in.",
+   "fact": "Nails alone are not allowed here (IRC R507.8)"},
+  {"title": "1/2 in. lag screws or bolts",
+   "line": "Through the ledger and into the house's band joist, in two staggered rows.",
+   "fact": "E.g. 15 in. apart for joists that span 12 ft (IRC table)"},
+  {"title": "Flashing keeps the wood dry",
+   "line": "Metal over the ledger sends rain out past it, away from the band joist.",
+   "fact": "Wet wood rots, and rot lets go of screws too"}
+ ],
+ "payoff": ["Look under your deck.", "Only nails in the ledger? Get it checked."],
+ "cta": "Save + send to a deck owner",
+ "note": "segments is read aloud by ../tts.py; steps, hook_lines, payoff and cta are what is shown. compose_ledger.py reads the rest; view holds the placing of labels and arrows."
+}

@@ -63,3 +63,62 @@ Read on December 29, 2026.
 - OSHA: "All columns shall be anchored by a minimum of 4 anchor rods (anchor bolts)": 29 CFR 1926.755(a)(1), under "General requirements for erection stability" (osha.gov, same page). It is a US rule; the closing card says "OSHA" and the caption says "in the US".
 - The model (typical values chosen for the picture; none is stated on screen): a W8x31 column; a base plate 14 in. square and 1 in. thick; four 3/4 in. galvanized anchor rods 11 in. apart, cast 12 in. into the pier, each with a heavy hex nut on its lower end; a heavy hex leveling nut and washer under the plate; a plate washer and nut on top; 1 3/4 in. of grout; a pier 24 in. square. These are not a design.
 - The pictures are simplified. A notch is cut out of the near corner of the pier and of the grout so one rod shows. Not drawn: the pier's own bars and ties (a real pier has them, and the rods go inside them), the footing under the pier, and the holes in the plate, which the washers cover.
+
+==============================
+NIGHT VIDEO (pm-reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: What holds a deck to the house? (wrong and right: a ledger that is only nailed pulls off the house; 1/2 in. lag screws or bolts, and flashing over the ledger)
+==============================
+Why did this deck fall off the house? One board held it there, and it was only nailed.
+
+That board is the ledger. It is fixed to the house, and one end of every deck joist hangs from it. When the ledger lets go, that whole side of the deck comes down.
+
+Nails are the wrong fastener for it. Loads pull a deck away from the house as well as down, and a smooth nail slides back out the way it went in. The International Residential Code says a deck must be positively anchored to the house, and not by toenails or nails subject to withdrawal (R507.8).
+
+What the code asks for: 1/2 in. lag screws or bolts with washers, galvanized or stainless, through the ledger and into the house's band joist, in two staggered rows. The tip of a lag screw has to come out past the inside face of the band joist. How far apart depends on the deck: the code table gives 15 in. for joists that span 10 to 12 ft, for example.
+
+Then flashing over the ledger, so rain cannot reach the band joist. Wet wood rots, and rotten wood lets go of screws too.
+
+So look under your own deck. If the ledger is only nailed, get it checked.
+
+A typical detail, simplified. A real deck follows the code tables or an engineer's design, and local code may ask for more, such as hold-down connectors.
+
+Save this and send it to someone with a deck. Follow @the_section_cut for a new construction detail every day.
+
+#construction #deck #deckbuilding #carpentry #homeinspection #buildingcode #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Why did this deck fall off the house?"), about 1 second in (a house with grey lap siding and a sliding door, cut open at the near end, in daylight; its wood deck has dropped away from the wall and slopes down from its beam to the lawn, guard and all, and a bare strip on the wall shows where the board that held it was; a red tag, "ONLY NAILED", points at that board on the ground; the cut ground below, with the foundation wall and its footing in section).
+
+YOUTUBE SHORT (same file)
+Title: Why did this deck fall off the house?
+Description:
+One board holds a deck to the house: the ledger. This one was only nailed, and nails pull straight out. The residential code asks for 1/2 in. lag screws or bolts through the ledger and into the house's band joist, in two staggered rows, and flashing over the ledger to keep water out of the wall. A typical detail, simplified. A real deck follows the code tables or an engineer's design.
+
+Subscribe for a new construction detail every day.
+
+#construction #deck #carpentry #Shorts
+
+TIKTOK (same file)
+Why did this deck fall off the house? One board held it there, and it was only nailed.
+
+That board is the ledger. Every joist hangs from it at one end.
+
+Loads pull a deck away from the house, and a smooth nail slides straight back out. The residential code does not allow nails alone here.
+
+It asks for 1/2 in. lag screws or bolts, through the ledger and into the house's band joist, in two staggered rows. And flashing over the ledger, to keep water out of the wall.
+
+So look under your own deck. If the ledger is only nailed, get it checked. A real deck follows the code tables or an engineer's design.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#construction #deck #deckbuilding #carpentry #homeinspection #buildingcode #howitsbuilt #sectioncut
+
+FACTS CHECKED, NIGHT VIDEO (not for posting)
+Read on December 29, 2026.
+- Nails: "Where supported by attachment to an exterior wall, decks shall be positively anchored to the primary structure" and "Such attachment shall not be accomplished by the use of toenails or nails subject to withdrawal": 2021 IRC, R507.8, as reproduced in the Town of Easton's deck packet (eastonmd.gov/DocumentCenter/View/1806/Deck-Packet---2021-IRC); the same two sentences are R507.1 in the 2015 IRC (a copy of its deck section on the City of Richmond, Kentucky's site). The IRC "has long prohibited the use of nails subject to withdrawal as the sole method of attachment"; the ledger "should be positively connected to the floor structure of the main building with bolts or lag screws, not nails"; "deck collapses most often result from the failure of deck ledger connections that were constructed with nails": Woeste, Ross and Coats, "Is your deck safely connected to your house?", ICC Building Safety Journal, July 13, 2020 (iccsafe.org/building-safety-journal/bsj-technical/is-your-deck-safely-connected-to-your-house). That article says its evidence is media reports, photos and videos, not a count, so the video gives no figure. Ledgers "that have been nailed to the framing" are "prohibited by both DCA 6-15 and the IRC": Barker, "Common Deck Defects", JLC, August 2019 (jlconline.com/deck-builder/common-deck-defects_o).
+- "Loads pull a deck away from the house": every edition of the IRC since 2000 "has required that decks be positively anchored to the structure to resist both vertical and lateral loads" (the ICC article); the code's lateral connection is R507.9.2: hold-down tension devices "in not less than two locations per deck", each of "not less than 1,500 pounds", or four of 750 pounds (Easton packet). The hold-downs are not drawn; the caption names them.
+- The ledger: "Deck ledgers shall be a minimum 2-inch by 8-inch (51 mm by 203 mm) nominal, pressure-preservative-treated Southern pine" and "shall not be supported on stone or masonry veneer": 2021 IRC R507.9.1.1 (Easton packet). The model's ledger is a treated 2x8.
+- Lag screws or bolts: "1/2 inch (13 mm) diameter lag screws or through bolts with washers": ICC's draft of the deck section ("IRC Section 507 Deck Strawman", iccsafe.org); fasteners "shall be hot-dipped galvanized or stainless steel": 2021 IRC R507.9.1.3; "The tip of the lag screw shall fully extend beyond the inside face of the band joist": Table R507.9.1.3(1), note d (Easton packet); "Lag screws and bolts shall be staggered": American Wood Council, DCA 6, "Prescriptive Residential Wood Deck Construction Guide", Table 5 notes (read as the copy on franklintn.gov); "Ideally these should be staggered in two rows" (the ICC article). Placement: 2 in. from the top edge of the ledger, 3/4 in. from the bottom, 2 in. from the ends (2015 IRC placement table, Richmond copy; the same figures in Simpson Strong-Tie's "Decks done right", May 2025). The model's rows are 2 in. from the top and 2 in. from the bottom.
+- "15 in. apart for joists that span 12 ft": 2015 IRC Table R507.2, 1/2 in. lag screw with 1/2 in. maximum sheathing: 15 in. on center for joist spans of 10 ft 1 in. to 12 ft, 13 in. for 12 ft 1 in. to 14 ft, for a 40 psf live load and 10 psf dead load (Richmond copy); DCA 6 Table 5 gives the same figures. The table in the 2021 edition could not be read, so the card says "IRC table" and the caption "for example". The model's joists span 11 ft and its lag screws are 15 in. apart.
+- Flashing: "Ledgers shall be flashed in accordance with Section R703.4 to prevent water from contacting the house band joist": 2021 IRC Table R507.9.1.3(1), note b (Easton packet); "House siding or the exterior finish system must be removed prior to installation of the ledger board" and "Approved corrosion resistant flashing is required at any ledger board connection to a wall of wood framed construction": DCA 6. "The bolts or screws may withdraw from water-damaged wood, and if this occurs, the deck will collapse": Barker, JLC.
+- The model (typical values chosen for the picture; only the 1/2 in. and the 15 in. are stated on screen): a concrete foundation wall with a treated 2x6 sill plate and a 2x10 band joist; 7/16 in. wall sheathing (the table allows up to 1/2 in. between ledger and band joist), with the siding left off behind the ledger; a treated 2x8 ledger; 2x8 deck joists 16 in. apart on galvanized joist hangers, spanning 11 ft to a beam of two 2x10s on 6x6 posts; 5/4 x 6 decking; the deck about 4 ft above the ground with a 36 in. guard. Wrong: pairs of 16d nails. Right: 1/2 in. x 4 in. lag screws with washers, and metal flashing up the wall behind the siding, over the top of the ledger and down its face. These are not a design.
+- The pictures are simplified. The fall is drawn as the deck turning down about the top of its beam until the ledger reaches the ground; a real collapse is messier, and the posts would not stay upright. Not drawn: house wrap, the hold-down connectors, the nails or screws in the joist hangers (shown as dots), stairs, and the guard on the cut side. The step with the two staggered rows shows the ledger before the joists go on, so that its whole face can be seen.
