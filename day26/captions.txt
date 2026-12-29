@@ -2,6 +2,8 @@ THE SECTION CUT - DAY 26 CAPTIONS (two videos: morning and night)
 
 December 29, 2026. Both videos are photoreal 3D renders, under the owner's rule of December 27, 2026 (`pipeline/README.md`, "The look"): one "Can you name every part of ...?" video about structure in the morning and one photoreal "why" at night (`pipeline/BENCHMARKS.md`, "House rules"). They are topics 3 and 4 of the Backlog as re-ranked on December 27.
 
+Posting, December 29, 2026: the morning video is scheduled for 9:00 AM on Instagram (reel, and story at 9:05 AM) and on TikTok. The night video is scheduled for 7:00 PM on Instagram (reel, and story at 7:05 PM) and on TikTok. Buffer refused both YouTube Shorts when they were scheduled, with a message not seen before: "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan." The routine did not switch to reminders or to another route. The owner was told at 6:40 AM; the YouTube blocks below are ready if he wants to post the Shorts himself.
+
 ==============================
 MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
 Topic: Parts of a steel column base (base plate, weld, anchor rods, nuts and washers, leveling nuts, grout, pier)
