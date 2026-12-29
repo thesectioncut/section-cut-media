@@ -33,6 +33,7 @@ CARD_X, CARD_Y, CARD_W = 60, 250, 960
 FOCUS_Y = 1040            # where a part's centre sits on screen (clear of the card and of Instagram's buttons)
 HOOK_Z = spec.get("hook_zoom", 1.0)     # zoom on the hero still during the hook. Above 1, the hero can be framed
 OUT_Z = spec.get("outro_zoom", 1.06)    # smaller and lower in its still, so the recap card does not cover its top in the outro
+HERO_FX, HERO_FY = spec.get("hero_fx", 0.5), spec.get("hero_fy", 0.62)   # the point of the hero still that a zoom holds in place: move it when the object is off-centre, to keep it clear of the pill
 SAFE_BOTTOM = 1470
 HANDLE = "@the_section_cut"                    # the same handle on all three pages
 PAGES = "Instagram \u00b7 TikTok \u00b7 YouTube"       # every video names them: on the pill and on the closing card
@@ -121,7 +122,7 @@ def cam_at(p, u):
     tx = float(np.clip(W / 2 - s * cx, W - s * ws, 0)); ty = float(np.clip(FOCUS_Y - s * cy, H - s * hs, 0))
     return s, tx, ty
 
-def hero_cam(u, ws, hs, zoom0=1.0, dz=0.06, fx=0.5, fy=0.62):
+def hero_cam(u, ws, hs, zoom0=1.0, dz=0.06, fx=HERO_FX, fy=HERO_FY):
     s = max(W / ws, H / hs) * (zoom0 + dz * u)
     tx = float(np.clip(W / 2 - s * ws * fx, W - s * ws, 0)); ty = float(np.clip(H * 0.60 - s * hs * fy, H - s * hs, 0))
     return s, tx, ty

@@ -1,0 +1,36 @@
+{
+ "key": "day26am",
+ "title": "Parts of a Steel Column Base",
+ "segments": [
+  ["hook", "Can you name every part of a steel column base?"],
+  ["p1", "The base plate. It spreads the column's load."],
+  ["p2", "The weld. It joins the column to the plate."],
+  ["p3", "The anchor rods. Cast into the concrete."],
+  ["p4", "The nuts and washers. They hold the plate down."],
+  ["p5", "The leveling nuts. They set the height."],
+  ["p6", "The grout. It fills the gap, and takes the load."],
+  ["p7", "And the pier. Concrete that carries it all down."],
+  ["out1", "Seven parts. And Osha requires at least four anchor rods on every column."],
+  ["out2", "Save this, and send it to an ironworker."]
+ ],
+ "hero": "hero",
+ "hook_lines": ["Can you name every part", "of a steel column base?"],
+ "hook_hint": "There are 7 here. Count the ones you know.",
+ "hook_zoom": 1.18,
+ "hero_fx": 0.52,
+ "hero_fy": 0.64,
+ "outro_zoom": 1.05,
+ "recap_title": "OSHA: at least 4 anchor rods per column",
+ "cta": "Save + send to an ironworker",
+ "gaps": {"part": 0.14, "hook": 0.25, "out": 0.25, "tail": 0.5},
+ "parts": [
+  {"key": "p1", "part": "plate", "shot": "plate", "name": "Base plate", "def": "A steel plate under the column. It spreads the column's load over a larger area of concrete.", "fact": "More area means less pressure on the concrete", "label": "below"},
+  {"key": "p2", "part": "weld", "shot": "weld", "name": "Weld", "def": "Fillet welds join the foot of the column to the base plate.", "fact": "Usually welded in the shop, before delivery", "label": "below", "label_dx": -330, "label_dy": 10},
+  {"key": "p3", "part": "rods", "shot": "cut", "name": "Anchor rods", "def": "Threaded steel rods cast into the concrete. They hold the column in place.", "fact": "A nut or a head on the buried end anchors each rod", "label": "right", "min_area": 1500},
+  {"key": "p4", "part": "nuts", "shot": "top", "name": "Nuts + washers", "def": "A nut on each rod holds the plate down. A heavy plate washer sits under it.", "fact": "The washer covers an oversized hole in the plate", "label": "below", "label_gap": 150, "recap": "Nuts, washers"},
+  {"key": "p5", "part": "level", "shot": "gap", "name": "Leveling nuts", "def": "Nuts under the plate. Turned up or down, they set the column's height before the grout goes in.", "fact": "Stacks of steel shims can do the same job", "label": "below"},
+  {"key": "p6", "part": "grout", "shot": "gap", "name": "Grout", "def": "Non-shrink grout fills the space under the plate and passes the load to the concrete.", "fact": "Placed after the column is set", "label": "below"},
+  {"key": "p7", "part": "pier", "shot": "cut", "name": "Pier", "def": "The concrete under it all. It carries the load down to the footing.", "fact": "Its own rebar is left out here, to show the rod", "label": "left"}
+ ],
+ "note": "segments is read aloud by ../tts.py; parts is what is shown. 'Osha' is spelled that way for the voice."
+}

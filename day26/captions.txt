@@ -1,0 +1,65 @@
+THE SECTION CUT - DAY 26 CAPTIONS (two videos: morning and night)
+
+December 29, 2026. Both videos are photoreal 3D renders, under the owner's rule of December 27, 2026 (`pipeline/README.md`, "The look"): one "Can you name every part of ...?" video about structure in the morning and one photoreal "why" at night (`pipeline/BENCHMARKS.md`, "House rules"). They are topics 3 and 4 of the Backlog as re-ranked on December 27.
+
+==============================
+MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: Parts of a steel column base (base plate, weld, anchor rods, nuts and washers, leveling nuts, grout, pier)
+==============================
+Can you name every part of a steel column base? There are 7 here.
+
+1. Base plate: a steel plate under the column. It spreads the column's load over a larger area, so the pressure is low enough for the concrete to take.
+2. Weld: fillet welds join the foot of the column to the plate. This is usually done in the shop, so the column arrives with its plate on.
+3. Anchor rods: threaded steel rods cast into the concrete, also called anchor bolts. A nut or a head on the buried end anchors each one. They hold the column in place while the frame goes up, and they resist uplift.
+4. Nuts and washers: a nut on each rod holds the plate down. The holes in the plate are oversized, so a heavy plate washer goes over each one.
+5. Leveling nuts: nuts under the plate, turned up or down to set the column's height before the grout goes in. Stacks of steel shims can do the same job.
+6. Grout: non-shrink grout fills the space between the plate and the concrete, and passes the load to the foundation. It goes in after the column is set.
+7. Pier: the concrete under it all. It carries the load down to the footing.
+
+One to keep: in the US, OSHA requires at least 4 anchor rods on every column (29 CFR 1926.755), so that a column is stable while the frame is being erected.
+
+A typical base for a light column, simplified. Plate, rods, welds and grout come from the engineer's drawings and local code. The pier's own rebar is left out of the picture so the anchor rod can be seen.
+
+Save this and send it to an ironworker. Follow @the_section_cut for a new construction detail every day.
+
+#construction #steel #structuralengineering #civilengineering #ironworker #steelconstruction #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Can you name every part of a steel column base?"), about 1 second in (a red-primed steel column on a building site in daylight, standing on a square concrete pier; the near corner of the pier is cut away, so one galvanized anchor rod shows for its whole length, with the nut on its buried end; a pale bed of grout between the pier and the red base plate, and a plate washer and nut on each rod; a wet floor slab around it, more steel columns and a concrete frame behind).
+
+YOUTUBE SHORT (same file)
+Title: Can you name every part of a steel column base?
+Description:
+The 7 parts of a steel column base: base plate, weld, anchor rods, nuts and washers, leveling nuts, grout and pier. The plate spreads the column's load, the rods hold it to the concrete, the leveling nuts set its height, and the grout fills the gap and takes the load. In the US, OSHA requires at least 4 anchor rods on every column. A typical base, simplified. The engineer's drawings and local code set the real one.
+
+Subscribe for a new construction detail every day.
+
+#construction #steel #structuralengineering #Shorts
+
+TIKTOK (same file)
+Can you name every part of a steel column base? There are 7 here.
+
+Base plate: it spreads the column's load over the concrete. Weld: it joins the column to the plate. Anchor rods: threaded steel rods cast into the concrete. Nuts and washers: they hold the plate down.
+
+Leveling nuts: under the plate, they set the column's height. Grout: it fills the gap and takes the load. Pier: the concrete that carries it all down to the footing.
+
+And in the US, OSHA requires at least 4 anchor rods on every column.
+
+A typical base, simplified. The engineer's drawings and local code set the real one.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#construction #steel #structuralengineering #civilengineering #ironworker #steelconstruction #howitsbuilt #sectioncut
+
+FACTS CHECKED, MORNING VIDEO (not for posting)
+Read on December 29, 2026.
+- The parts: a column base is "a steel column, base plate, anchor rods, grout, and concrete foundation": AISC, Modern Steel Construction, SteelWise, June 2010, on base plates (aisc.org/globalassets/modern-steel/archives/2010/06/2010v06_base_plates.pdf).
+- Base plate: base plates "transfer the vertical forces of a column to the foundation over a larger area", "reducing the pressure to a level that the concrete can withstand": Practical Engineering, "What's the deal with base plates?" (practical.engineering/blog/2024/12/3/whats-the-deal-with-base-plates). "The base plate must be large enough so that the area of the concrete beneath it is sufficient to support the loads": Structural Steel Educational Council, Steel Tips, "Practical design and detailing of steel column base plates" (read as a copy on slideshare.net).
+- Weld: "it is recommended that fillet welds be used whenever possible for the base plate to column connection" and "Base plates usually are attached to the column during the fabrication of the structural steel": the same SteelWise of June 2010. "A typical gravity column only requires a fillet weld at the flange": AISC SteelWise, December 2004, on anchor rods (aisc.org/globalassets/modern-steel/steelwise/30736_anchor_rods.pdf). The model has a 5/16 in. fillet along the outside of each flange and down both sides of the web.
+- Anchor rods: "ASTM F1554 is the usual material for anchor rods" (SteelWise, June 2010); "Use rods that are headed or threaded at the end with a nut for anchorage" (SteelWise, December 2004); "Anchor bolts are primarily a tension device" and "Anchor bolt and anchor rod mean the same thing": Ricker, "Some practical aspects of column base selection", AISC Engineering Journal (ej.aisc.org); they "allow the column to stand as a temporary vertical cantilever after the lifting line is released": Steel Tips. The caption's "hold the column in place while the frame goes up, and resist uplift" is these three.
+- Nuts and washers: "Oversize holes in base plates should be used whenever possible" (Steel Tips); "A heavy plate washer should be used over the holes" (Ricker); "Make sure to use a heavy plate washer over the hole" (SteelWise, December 2004). The hole and washer sizes in the model (a 1 5/16 in. hole and a 2 in. square, 1/4 in. washer for a 3/4 in. rod) are from memory of AISC's table and could not be read, so no size is given on screen or in the caption.
+- Leveling nuts: columns are set on "Leveling nuts and washers on anchor rods beneath the base plate", on "Shim stacks between the base plate and the supporting foundation", on leveling screws or on leveling plates (SteelWise, June 2010); "By adjusting these nuts up or down ... I can get it to the exact right elevation too" (Practical Engineering); "Columns shall be set on level finished floors, pre-grouted leveling plates, leveling nuts, or shim packs": OSHA, 29 CFR 1926.755(a)(3) (osha.gov/laws-regs/regulations/standardnumber/1926/1926.755).
+- Grout: "the general contractor places the non-shrink grout between the base plate and the foundation" (SteelWise, June 2010); "When it hardens, the grout can transfer and distribute the loads into the foundation" (Practical Engineering); "If grout is not in place before the column is loaded, the shim stacks or leveling nuts will have to support the column": AISC SteelWise, September 2016, "Addressing anchors" (aisc.org/globalassets/modern-steel/archives/2016/09/steelwise_1.pdf). "An inch and a half would be a minimum space" for grout (Ricker); the model's bed is 1 3/4 in.
+- Pier: "Place anchor rods inside the reinforcing steel in a concrete pier or wall": AISC SteelWise, August 2015 (aisc.org/globalassets/modern-steel/archives/2015/08/steelwise.pdf). A base sits on "a square or rectangular footing, pile cap, a narrow wall, a pier or a pilaster" (Ricker).
+- OSHA: "All columns shall be anchored by a minimum of 4 anchor rods (anchor bolts)": 29 CFR 1926.755(a)(1), under "General requirements for erection stability" (osha.gov, same page). It is a US rule; the closing card says "OSHA" and the caption says "in the US".
+- The model (typical values chosen for the picture; none is stated on screen): a W8x31 column; a base plate 14 in. square and 1 in. thick; four 3/4 in. galvanized anchor rods 11 in. apart, cast 12 in. into the pier, each with a heavy hex nut on its lower end; a heavy hex leveling nut and washer under the plate; a plate washer and nut on top; 1 3/4 in. of grout; a pier 24 in. square. These are not a design.
+- The pictures are simplified. A notch is cut out of the near corner of the pier and of the grout so one rod shows. Not drawn: the pier's own bars and ties (a real pier has them, and the rods go inside them), the footing under the pier, and the holes in the plate, which the washers cover.
