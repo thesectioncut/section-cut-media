@@ -1,0 +1,36 @@
+{
+ "key": "day27am",
+ "title": "Parts of a Rafter Roof",
+ "segments": [
+  ["hook", "Can you name every part of a rafter roof?"],
+  ["p1", "The ridge board. The rafters meet at it."],
+  ["p2", "The rafters. They carry the roof, down to the walls."],
+  ["p3", "Collar ties. They hold the rafters together."],
+  ["p4", "Ceiling joists. They stop the walls from spreading."],
+  ["p5", "The top plate. The roof sits on it."],
+  ["p6", "The bird's mouth. The notch that seats a rafter."],
+  ["p7", "The rafter tail. It makes the overhang."],
+  ["p8", "And the hurricane tie. It holds the roof down."],
+  ["out1", "And a bird's mouth? No deeper than a quarter of the rafter."],
+  ["out2", "Save this, and send it to a carpenter."]
+ ],
+ "hero": "hero",
+ "hook_lines": ["Can you name every part", "of a rafter roof?"],
+ "hook_hint": "There are 8 here. Count the ones you know.",
+ "hook_zoom": 1.2,
+ "outro_zoom": 1.05,
+ "recap_title": "Birdsmouth: max ¼ of the rafter's depth",
+ "cta": "Save + send to a carpenter",
+ "gaps": {"part": 0.14, "hook": 0.25, "out": 0.25, "tail": 0.6},
+ "parts": [
+  {"key": "p1", "part": "ridge", "shot": "peak", "name": "Ridge board", "def": "The board along the peak. The rafters from both sides meet at it, in opposite pairs.", "fact": "No shallower than the rafter's cut end", "label": "below", "anchor": [0.97, 0.8], "label_dx": -40},
+  {"key": "p2", "part": "rafters", "shot": "peak", "name": "Rafters", "def": "The sloped boards that carry the roof, from the ridge down to the walls.", "fact": "Typically 16 or 24 in. apart", "label": "below", "label_dy": -70},
+  {"key": "p3", "part": "collar", "shot": "peak", "name": "Collar ties", "def": "They join each pair of rafters near the ridge, so wind cannot pull the pair apart.", "fact": "In the upper third of the attic, max 4 ft apart", "label": "above", "zoom": 1.0},
+  {"key": "p4", "part": "joists", "shot": "attic", "name": "Ceiling joists", "def": "They tie the two walls together, so the rafters cannot push them outward.", "fact": "Without them, the ridge needs a beam", "label": "below", "thin": false, "glow": 0.6, "label_dy": -70},
+  {"key": "p5", "part": "plate", "shot": "eave", "name": "Top plate", "def": "The top of the wall frame. The rafters and the ceiling joists sit on it.", "fact": "Usually doubled: two boards", "label": "right"},
+  {"key": "p6", "part": "birdsmouth", "shot": "eave", "name": "Birdsmouth", "def": "The notch where a rafter sits on the wall: a level seat cut and a plumb heel cut.", "fact": "At least 1 1/2 in. of bearing on the plate", "label": "above"},
+  {"key": "p7", "part": "tail", "shot": "eave", "name": "Rafter tail", "def": "The part of the rafter that runs past the wall. It carries the overhang.", "fact": "Here: 16 in. past the wall", "label": "below", "label_dy": -700},
+  {"key": "p8", "part": "tie", "shot": "tie", "name": "Hurricane tie", "def": "A steel connector from the rafter to the top plate. It resists wind uplift.", "fact": "Galvanized steel, nailed to both", "label": "left"}
+ ],
+ "note": "segments is read aloud by ../tts.py; parts is what is shown. In segments the word is spelled \"bird's mouth\": the voice reads \"birdsmouth\" as \"birdsmuth\"."
+}

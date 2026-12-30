@@ -1,0 +1,68 @@
+THE SECTION CUT - DAY 27 CAPTIONS (two videos: morning and night)
+
+December 30, 2026. Both videos are photoreal 3D renders, under the owner's rule of December 27, 2026 (`pipeline/README.md`, "The look"): one "Can you name every part of ...?" video about structure in the morning and one photoreal "why" at night (`pipeline/BENCHMARKS.md`, "House rules"). They are topics 5 and 6 of the Backlog as re-ranked on December 27.
+
+==============================
+MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: Parts of a rafter roof (ridge board, rafters, collar ties, ceiling joists, top plate, birdsmouth, rafter tail, hurricane tie)
+==============================
+Can you name every part of a rafter roof? There are 8 here.
+
+1. Ridge board: the board along the peak. The rafters from both sides meet at it, in opposite pairs. It is no shallower than the cut end of the rafter.
+2. Rafters: the sloped boards that carry the roof, from the ridge down to the walls. Typically 16 or 24 in. apart.
+3. Collar ties: they join each pair of rafters near the ridge, in the upper third of the attic, no more than 4 ft apart. They keep wind from pulling the pair apart at the ridge. They do not stop the walls from spreading.
+4. Ceiling joists: they do that job. They tie the two walls together, so the rafters cannot push the walls outward. Where there are none, the ridge has to be a beam, held up at each end.
+5. Top plate: the top of the wall frame, usually two boards. The rafters and the ceiling joists sit on it.
+6. Birdsmouth: the notch where a rafter sits on the wall, a level seat cut and a plumb heel cut. The rafter needs at least 1 1/2 in. of bearing on the plate.
+7. Rafter tail: the part of the rafter that runs past the wall. It carries the overhang.
+8. Hurricane tie: a steel connector from the rafter to the top plate. It resists wind uplift.
+
+One to keep: a birdsmouth is cut no deeper than a quarter of the rafter's depth.
+
+A typical rafter roof under the International Residential Code, simplified. Sizes, spans and connections vary with snow, wind and local code.
+
+Save this and send it to a carpenter. Follow @the_section_cut for a new construction detail every day.
+
+#construction #framing #carpentry #roofframing #rafters #buildingcode #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Can you name every part of a rafter roof?"), about 1 second in (the frame of a small house in daylight, cut open across the front: a gable roof of bare rafters meeting at a ridge board, with collar ties near the peak and a row of ceiling joists from wall to wall; stud walls on a concrete slab, the slab and the ground below it in section; the back of the roof already sheathed, lawn, a tree line and hills behind).
+
+YOUTUBE SHORT (same file)
+Title: Can you name every part of a rafter roof?
+Description:
+The 8 parts of a rafter roof: ridge board, rafters, collar ties, ceiling joists, top plate, birdsmouth, rafter tail and hurricane tie. The rafters meet at the ridge board and sit on the top plate in a notch called a birdsmouth. Ceiling joists tie the walls together so the roof cannot push them apart, collar ties hold each pair of rafters together near the ridge, and hurricane ties hold the roof down in wind. A birdsmouth is cut no deeper than a quarter of the rafter. A typical roof, simplified. Local code sets the real one.
+
+Subscribe for a new construction detail every day.
+
+#construction #framing #carpentry #Shorts
+
+TIKTOK (same file)
+Can you name every part of a rafter roof? There are 8 here.
+
+Ridge board: the rafters meet at it. Rafters: they carry the roof down to the walls. Collar ties: they hold each pair of rafters together near the ridge.
+
+Ceiling joists: they tie the walls together, so the roof cannot push them apart. Top plate: the top of the wall, where the roof sits.
+
+Birdsmouth: the notch that seats a rafter on the wall. Rafter tail: the part past the wall, which makes the overhang. Hurricane tie: a steel connector that holds the roof down in wind.
+
+And a birdsmouth is cut no deeper than a quarter of the rafter.
+
+A typical roof, simplified. Local code sets the real one.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#construction #framing #carpentry #roofframing #rafters #buildingcode #howitsbuilt #sectioncut
+
+FACTS CHECKED, MORNING VIDEO (not for posting)
+Read on December 30, 2026.
+- Ridge board: "A ridge board used to connect opposing rafters shall be not less than 1 inch (25 mm) nominal thickness" and "not less in depth than the cut end of the rafter": International Residential Code R802.3, read in the 2018 Seattle Residential Code, chapter 8 (seattle.gov/Documents/Departments/SDCI/Codes/SeattleResidentialCode/2018SRCChapter8.pdf). "Rafters are placed directly opposite each other across the ridge", and the ridge board is "a non-structural wood member": American Wood Council, "Ridge boards" (awc.org/resources/wood-products/roof/lumber-ridge-boards). The model's rafters are 2x8s at 8 in 12, whose cut end is about 8 3/4 in. deep, so its ridge board is a 2x10 (9 1/4 in.).
+- Rafters: the code's span tables are for rafters 12, 16, 19.2 and 24 in. apart: Table R802.4.1(1), "Rafter spans for common lumber species", same Seattle chapter. The card says "Typically 16 or 24 in. apart"; the model's are 16 in.
+- Collar ties: where used, "they shall be located in the upper third of the attic space", "not less than 1 inch by 4 inches (25 mm x 102 mm) nominal", "spaced not more than 4 feet (1220 mm) on center": IRC R802.4.6, as the page reader reported it from the same Seattle chapter (that part of the file was read as a summary, not word for word; the three figures match InterNACHI's page). They are "intended to resist rafter separation from the ridge beam during periods of unbalanced loads", "Collar ties, contrary to popular belief, do not prevent walls from spreading" and "Ridge straps are permitted to replace collar ties": InterNACHI, "Collar ties vs. rafter ties" (nachi.org/collar-rafter-ties.htm). The card's "so wind cannot pull the pair apart" is the commonest of those unbalanced loads; a page on the 2021 code (jaspector.com) says they are "used for uplift resistance". The model's are 2x4s on every third pair of rafters, 4 ft apart, 70% of the way up the attic.
+- Ceiling joists: "The roof and ceiling assembly shall provide continuous ties across the structure to prevent roof thrust" (R802.2) and "Where ceiling joist or rafter ties do not provide continuous ties across the structure, a ridge beam shall be provided" and "supported on each end by a wall or girder" (R802.3), both word for word from the Seattle chapter. "In most homes, the ceiling joists also serve as the rafter ties": InterNACHI, same page.
+- Top plate: "Wood stud walls shall be capped with a double top plate": R602.3.2, read in the 2018 Seattle Residential Code, chapter 6 (seattle.gov/documents/Departments/SDCI/Codes/SeattleResidentialCode/2018SRCChapter6.pdf); the same section allows a single top plate under set conditions, so the card says "usually".
+- Birdsmouth: a "seat cut", whose face rests on the top plate, and a "heel cut" or "plumb cut", whose face lies parallel to the wall: Wikipedia, "Birdsmouth joint". Rafters and ceiling joists "need to have at least 1-1/2 inches of bearing when supported by wood or metal" (IRC R802.6) and "the IRC allows the ends of rafters to be notched as much as one-fourth their depth (R802.7.1)"; for a 2x12 that is a notch no deeper than 2 13/16 in., and the article recommends a seat cut of 2 1/2 to 3 1/2 in.: JLC, "Sizing the birdsmouth" (jlconline.com/how-to/framing/sizing-the-birdsmouth_o). Wikipedia's page gives one third as a rule of thumb; the video uses the code's quarter. The model's seat cut is 3 in., which makes the notch 1 5/8 in. deep in a 7 1/4 in. rafter (a quarter is 1 13/16 in.).
+- Rafter tail: "the part of the rafter that extends beyond the exterior wall": Carroll, "Framing eaves and rakes", JLC, 2016 (jlconline.com/how-to/framing/framing-eaves-and-rakes_o); "the portion of the rafter that projects beyond the exterior wall": Homewyse's definitions. The model's tails run 16 in. past the wall; the card says "Here: 16 in.".
+- Hurricane tie: hurricane ties are used for "attaching roof framing members to the supporting wall top plate(s)" and "are most commonly used to resist uplift forces"; most come in a galvanized finish: Simpson Strong-Tie's engineering blog, "How to select a connector: hurricane tie", 2016 (seblog.strongtie.com). The code's own rule is R802.11 (roof assemblies need uplift resistance; where it applies and how much depends on wind and roof size), which was read only as a summary, so the video gives no number. The connector in the model is a plain bent strap drawn for the picture, not any maker's product.
+- The model (typical values chosen for the picture; only the 16 in. tail is stated on screen): a house 16 ft wide; 2x4 studs 16 in. apart on a treated bottom plate, with a double top plate; an 8 in 12 gable roof of 2x8 rafters 16 in. apart on a 2x10 ridge board; a 2x6 ceiling joist beside each pair of rafters, from wall to wall; 2x4 collar ties 4 ft apart; 7/16 in. sheathing; a 4 in. slab with thickened edges. These are not a design: real sizes come from the code's span tables for the snow and wind of the place.
+- The pictures are simplified. Everything is cut off on one plane at the first pair of rafters, so the ends of the two top plates fill that rafter's birdsmouth. Not drawn: nails (except in the hurricane ties), the gable-end wall and its overhang at the front, blocking between the rafters at the wall, a fascia, anchor bolts in the bottom plate, and the roofing. The first rafter has no hurricane tie, so that its birdsmouth shows.
+
