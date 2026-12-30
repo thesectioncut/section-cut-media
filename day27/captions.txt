@@ -66,3 +66,62 @@ Read on December 30, 2026.
 - The model (typical values chosen for the picture; only the 16 in. tail is stated on screen): a house 16 ft wide; 2x4 studs 16 in. apart on a treated bottom plate, with a double top plate; an 8 in 12 gable roof of 2x8 rafters 16 in. apart on a 2x10 ridge board; a 2x6 ceiling joist beside each pair of rafters, from wall to wall; 2x4 collar ties 4 ft apart; 7/16 in. sheathing; a 4 in. slab with thickened edges. These are not a design: real sizes come from the code's span tables for the snow and wind of the place.
 - The pictures are simplified. Everything is cut off on one plane at the first pair of rafters, so the ends of the two top plates fill that rafter's birdsmouth. Not drawn: nails (except in the hurricane ties), the gable-end wall and its overhang at the front, blocking between the rafters at the wall, a fascia, anchor bolts in the bottom plate, and the roofing. The first rafter has no hurricane tie, so that its birdsmouth shows.
 
+==============================
+NIGHT VIDEO (pm-reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: One-way or two-way: which way does a slab carry its load? (A against B: the same slab and the same load on two beams and on four; where the load goes, and which way the main bars run)
+==============================
+Same slab, same load. On 2 beams or on 4: which carries more?
+
+On two beams, a slab bends one way, like a plank between two supports. That is a one-way slab. All of the load goes to those two beams, so the main bars run that way, from beam to beam. The thinner bars laid across them do not carry the floor: they control cracks from shrinkage and temperature, and they are never more than 18 in. apart.
+
+On four beams, the slab bends two ways, like a dish. That is a two-way slab. The load goes to all four beams, so it gets main bars in both directions, one layer across the other. In a square panel, each direction carries half of the load.
+
+So the same slab can carry more load when it is supported on four sides: it bends less and sags less.
+
+One catch: shape matters too. If a panel is more than twice as long as it is wide, almost all of the load goes the short way, and it works as a one-way slab even on four beams.
+
+A typical comparison, simplified. Thickness, bars and spacing come from the engineer's design under ACI 318 or the local code.
+
+Save this and send it to an engineer. Follow @the_section_cut for a new construction detail every day.
+
+#construction #concrete #structuralengineering #civilengineering #rebar #slab #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Same slab, same load: 2 beams or 4?"), about 1 second in (two square concrete floor panels on a building site in daylight, one behind the other, each a storey up on four columns with the same pallet of concrete block on it; a window is sawn out of each slab, so the bars inside show against the shadow below; the near panel has beams along two sides only and is tagged "2 BEAMS", the far one has a beam on every side and is tagged "4 BEAMS"; a wet floor slab below, the site fence and a concrete frame going up behind).
+
+YOUTUBE SHORT (same file)
+Title: Same slab, same load: 2 beams or 4?
+Description:
+On two beams a concrete slab bends one way, like a plank, so its main bars run from beam to beam, and the thin bars across them only control cracks. On four beams it bends two ways, like a dish, so it gets main bars in both directions, and in a square panel each direction carries half of the load. That is why the same slab carries more on four beams. A typical comparison, simplified. The engineer's design and local code set the real one.
+
+Subscribe for a new construction detail every day.
+
+#construction #concrete #structuralengineering #Shorts
+
+TIKTOK (same file)
+Same slab, same load. On 2 beams or on 4: which carries more?
+
+On two beams, the slab bends one way, like a plank. So the main bars run that way, from beam to beam. The thin bars across them only control cracks.
+
+On four beams, it bends two ways, like a dish. So it gets main bars in both directions. In a square panel, each direction carries half of the load.
+
+That is why the same slab carries more on four beams. But if a panel is more than twice as long as it is wide, it works one-way again.
+
+A typical comparison, simplified. The engineer's design and local code set the real one.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#construction #concrete #structuralengineering #civilengineering #rebar #slab #howitsbuilt #sectioncut
+
+FACTS CHECKED, NIGHT VIDEO (not for posting)
+Read on December 30, 2026.
+- One way on two beams: "If the slab is supported only along two parallel edges it bends in one direction and it is called a 'one way slab'": Virginia Tech, SAFAS, "Slab" (setareh.arch.vt.edu/safas/007_fdmtl_01_slab.html). "When a slab is supported on two opposite sides, they are referred to as one-way slabs": Structville, "Simple proofs why shorter spans are more critical in slab design" (structville.com, 2018). A one-way slab's deflected shape is "cylindrical": JK Cement, "Difference between one-way slab and two-way slab". "Like a plank" is the video's own comparison for that shape.
+- Two ways on four beams: "If the slab is supported along all edges or the corners, it bends in both directions" and "slab takes the form of a dish under the load" (Virginia Tech, same page); "In two-way construction, load transfer is by bending in two directions": Structure magazine, "Recommended details for reinforced concrete construction" (structuremag.org).
+- Main bars of a one-way slab: "The main reinforcements are placed perpendicular to the supports of the slab": The Constructor, "Design of one-way slab" (theconstructor.org); "Design principal flexural reinforcement for short span": Lehigh University, CE 160 notes, "Slab design" (lehigh.edu/~cjn3/Courses/CE160/slab-design.pdf).
+- The thin bars across: bars are placed "in the other direction to control shrinkage and temperature cracking"; "According to ACI 318-19 section 24.4, the minimum temperature and shrinkage reinforcement" is 0.0018 of the section (The Constructor, same page); their spacing "does not exceed the lesser of 5h and 18 in.": ACI 318-19 24.4.3.3, as given by ideCAD's page on one-way slab reinforcement limits and by the Lehigh notes ("less than the min(5h, 18 in.)"). The card says "never more than 18 in. apart".
+- Main bars both ways: in a two-way slab "main steel reinforcement of equal size and spacing is run in both directions": RMIT, BuildRight, "Concrete slabs" (learninglab.rmit.edu.au); "provisions for main steel reinforcement are necessary in both directions": Virtual Labs, College of Engineering Pune, "Design of reinforced concrete slab".
+- Half each way: "Square panel (1:1): each direction carries 50% of the load", and the share of each direction falls with the fourth power of its span: learnarchitecture.net, "One way vs two way slab"; Structville derives the same ratio from two crossing strips that must deflect equally. It is the simple strip model, not an exact analysis.
+- Carries more on four beams: "the same slab can carry more load when supported on four sides" and "The bending moments and deflections in such slabs are less than those in one-way slabs": Mustansiriyah University, reinforced concrete design lecture on two-way slabs (uomustansiriyah.edu.iq). The video gives no figure for how much more.
+- Twice as long as wide: where "the ratio of the long side to the short side is equal to or greater than 2", the load "is carried in the short direction, and one-way action is considered for all practical purposes" (Mustansiriyah lecture); two-way action needs "the ratio of the long to the short side of a slab panel" to be "2 or less" (Structure magazine); at 2 to 1 "the short direction carries about 94%" (learnarchitecture.net). Sources differ on whether exactly 2 counts, so the card and the caption say "over twice" and "more than twice".
+- The model (typical values chosen for the picture; none is stated on screen): two panels 14 ft square and 7 in. thick, a storey up on 16 in. columns, with edge beams 12 in. wide and 20 in. deep; 7 in. is a twentieth of the 11 ft 6 in. clear span, the least thickness ACI 318 gives for a simply supported one-way slab unless deflection is calculated (the Lehigh notes: "Simply supported, l/20"). One-way panel: No. 5 main bars 6 in. apart from beam to beam and No. 3 bars 8 in. apart across them (0.0018 of the section needs a No. 3 about every 8 3/4 in.). Two-way panel: No. 4 bars 8 in. apart in both directions. 3/4 in. of cover under the bottom bars. These are not a design.
+- The pictures are simplified. A window is sawn out of each slab so the bars show. Not drawn: the bars and stirrups inside the beams and columns, top bars over the supports, corner bars in the two-way panel, tie wire and bar supports. The arrows show where the load goes; they are not to scale. A real slab on beams is usually part of a floor that runs on over several bays.
+

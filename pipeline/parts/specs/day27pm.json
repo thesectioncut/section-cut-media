@@ -1,0 +1,30 @@
+{
+ "key": "day27pm",
+ "title": "Same slab, same load: 2 beams or 4?",
+ "segments": [
+  ["hook", "Same slab, same load. Two beams, or four: which carries more?"],
+  ["s1", "On two beams, it bends one way, like a plank."],
+  ["s2a", "So the main bars run that way, beam to beam."],
+  ["s2b", "The thin bars across only control cracks."],
+  ["s3", "On four beams, it bends two ways, like a dish."],
+  ["s4", "So it gets main bars in both directions."],
+  ["s5", "In a square panel, each direction carries half."],
+  ["out1", "So the same slab carries more on four beams."],
+  ["out2", "Save this, and send it to an engineer."]
+ ],
+ "hook_lines": ["Same slab, same load:", "2 beams or 4?"],
+ "hook_hint": "Which one carries more? Watch the load.",
+ "steps": [
+  {"title": "Two beams: one way", "line": "The slab bends like a plank, and all of the load goes to the two beams."},
+  {"title": "Main bars, beam to beam", "line": "They run the way the slab bends. The thin bars across only control cracks.", "fact": "Crack-control bars: never more than 18 in. apart"},
+  {"title": "Four beams: two ways", "line": "The slab bends like a dish, and the load goes to all four beams."},
+  {"title": "Main bars, both ways", "line": "Two layers of the same bar, one across the other."},
+  {"title": "Half the load each way", "line": "In a square panel, the two directions share the load equally.", "fact": "Over twice as long as wide: one-way again"}
+ ],
+ "payoff": ["4 beams carry more.", "One way on 2 beams. Two ways on 4."],
+ "cta": "Save + send to an engineer",
+ "tags": {"a": [920, 965], "b": [250, 665]},
+ "tag_at": {"a": "a_rf", "b": "b_b"},
+ "hero_anchor": [700, 1500],
+ "note": "segments is read aloud by ../tts.py; steps, hook_lines, payoff and cta are what is shown. compose_slab.py reads the rest: tags and tag_at place the two tags on the hero picture (screen px, and the point each one points at), hero_anchor is the point a zoom holds in place."
+}
