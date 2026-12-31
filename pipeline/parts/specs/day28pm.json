@@ -1,0 +1,91 @@
+{
+ "key": "day28pm",
+ "title": "What happens when a footing is too shallow?",
+ "segments": [
+  [
+   "hook",
+   "Twelve inches deep, or four feet. Why did one wall crack?"
+  ],
+  [
+   "s1",
+   "Same wall, same soil. Only the footing depth differs."
+  ],
+  [
+   "s2",
+   "In winter, the ground freezes from the top down, to the frost line."
+  ],
+  [
+   "s3",
+   "Water in it freezes into layers of ice. They grow, and lift the footing."
+  ],
+  [
+   "s4",
+   "Never evenly. So the wall cracks."
+  ],
+  [
+   "s5",
+   "Below the frost line, nothing freezes. This footing stays put."
+  ],
+  [
+   "out1",
+   "So footings go below it: inches deep in Florida, over six feet in the far north."
+  ],
+  [
+   "out2",
+   "Save this, and send it to a builder."
+  ]
+ ],
+ "hook_lines": [
+  "12 inches deep or 4 feet:",
+  "why did one crack?"
+ ],
+ "hook_hint": "Same wall, same soil, same winter.",
+ "steps": [
+  {
+   "title": "Same wall, two footings",
+   "line": "One footing sits 12 in. below the ground. The other goes 4 ft down."
+  },
+  {
+   "title": "The ground freezes",
+   "line": "In winter it freezes from the top down. The frost line is how deep the frost goes.",
+   "fact": "Set locally: ask your building department"
+  },
+  {
+   "title": "Ice lifts the footing",
+   "line": "Water in the soil is drawn up toward the cold and freezes into layers of ice. They grow and push up.",
+   "fact": "Frost heave can lift the ground a foot or more"
+  },
+  {
+   "title": "The wall cracks",
+   "line": "The lift is never even, so the wall breaks. When the ground thaws, it settles back crooked."
+  },
+  {
+   "title": "Deep enough, it stays",
+   "line": "This footing sits below the frost line, on soil that does not freeze. Nothing lifts it.",
+   "fact": "IRC: below the frost line, and at least 12 in. deep"
+  }
+ ],
+ "payoff": [
+  "Footings go below the frost line",
+  "A few inches in Florida. Over 6 ft in the far north."
+ ],
+ "cta": "Save + send to a builder",
+ "note": "segments is read aloud by ../tts.py; steps and payoff are what is shown. view: for a picture (hook, s1 to s5, out), the zoom (1 = the whole width of a still rendered at scale 0.9) and the point of the still, as fractions, that is put at the screen's centre.",
+ "gaps": {
+  "hook": 0.22,
+  "s1": 0.2,
+  "s2": 0.2,
+  "s3": 0.18,
+  "s4": 0.26,
+  "s5": 0.26,
+  "out1": 0.24,
+  "out2": 0.5
+ },
+ "view": {
+  "s3": {
+   "zoom": 0.9,
+   "fx": 0.48,
+   "fy": 0.5
+  }
+ }
+}

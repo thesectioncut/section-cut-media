@@ -67,3 +67,70 @@ Read on December 31, 2026.
 - Dowels: "The dowels are set in the footing prior to casting the footing concrete and are subsequently spliced to the longitudinal bars in the column or wall" and "The dowel bars are usually hooked and extend to the level of the flexural reinforcement in the footing": Fanella and Mota, "Recommended details for reinforced concrete construction, part 5: foundations", Structure magazine, October 2019 (structuremag.org). "The dowels should extend into the column a distance equal to that required for compression lapping of column bars" and "At least four dowels should be used": The Constructor, "Stresses transferred from columns to footings" (theconstructor.org, 2019). The least area of steel across the joint (0.005 of the column's area in ACI 318) could not be read with its section number, so the video does not state it.
 - The model (typical values chosen for the picture; only the cover is stated on screen): an 18 in. square column on a pad footing 4 ft square and 16 in. thick; eight No. 8 vertical bars (6.32 sq in., 1.95% of the column's 324 sq in.); No. 3 ties 10 in. apart with 135-degree hooks; 1 1/2 in. of cover to the ties; eight No. 8 dowels with 90-degree hooks, lapped 30 in. (30 bar diameters) with the column bars; a mat of No. 5 bars under them, 3 in. off the ground on small concrete blocks; plastic wheel spacers; orange safety caps on the bar ends. These are not a design.
 - The pictures are simplified. The concrete of the column is shown stopped 4 ft above the footing with the cage running on, and a little more than the near quarter of the column and of the footing is cut away, so the steel can be seen; in a real column all of it is inside the concrete. The footing stands on a ground slab here; in a building it is cast in an excavation and buried. Not drawn: the next floor, the forms, and the footing's top bars, if it has any.
+
+==============================
+NIGHT VIDEO (pm-reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: What happens when a footing is too shallow? (wrong and right: a footing above the frost line is lifted when the ground freezes; one below it stays)
+==============================
+12 inches deep or 4 feet: why did one wall crack?
+
+Same wall, same soil, same winter. Only the depth of the footing is different: one sits 12 in. below the ground, the other goes 4 ft down.
+
+In winter the ground freezes from the top down. The frost line is how deep the frost goes where you live.
+
+Above that line, water in the soil is drawn up toward the cold and freezes into layers of ice, called ice lenses. They grow, and they push the soil up with anything that rests on it. That is frost heave, and it can lift the ground a foot or more.
+
+The lift is never even, so the wall breaks. When the ground thaws, it settles back crooked.
+
+The deep footing sits below the frost line, on soil that does not freeze. Nothing lifts it.
+
+That is why footings go below the frost line: a few inches down in Florida, more than 6 ft in the far north. For a house, the International Residential Code asks for footings at least 12 in. below the ground and protected from frost. Your building department sets the frost depth for your area.
+
+A typical comparison, simplified. Frost heave also needs water and a soil that holds it, such as silt or clay; depths and details vary with soil, climate and local code.
+
+Save this and send it to a builder. Follow @the_section_cut for a new construction detail every day.
+
+#construction #foundation #footing #frostline #concrete #buildingcode #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("12 inches deep or 4 feet: why did one crack?"), about 1 second in (two concrete block walls in snow, in daylight, with the ground cut open in front of them; the left one stands on a footing just under the surface, tagged "12 IN. DEEP", and is lifted and broken along a stepped crack through its joints; the right one goes down through the pale frozen soil to a footing in the brown soil below, tagged "4 FT DEEP", and stands straight; a tree line and hills behind).
+
+YOUTUBE SHORT (same file)
+Title: 12 inches deep or 4 feet: why did one wall crack?
+Description:
+Two walls, the same, in the same soil. One footing is 12 in. deep, the other 4 ft. In winter the ground freezes from the top down, as far as the frost line. Water in that soil freezes into layers of ice that grow and lift whatever sits on them. That is frost heave. The lift is uneven, so the wall cracks. A footing below the frost line stays put: a few inches down in Florida, more than 6 ft in the far north. A typical comparison, simplified. Local code sets the real depth.
+
+Subscribe for a new construction detail every day.
+
+#construction #foundation #frostline #Shorts
+
+TIKTOK (same file)
+12 inches deep or 4 feet: why did one wall crack?
+
+Same wall, same soil, same winter. Only the depth of the footing is different.
+
+In winter the ground freezes from the top down, as far as the frost line. Water in that soil freezes into layers of ice. They grow, and they lift the footing. That is frost heave.
+
+The lift is never even, so the wall cracks.
+
+The deep footing sits below the frost line, on soil that does not freeze. It stays put.
+
+That is why footings go below the frost line: a few inches down in Florida, more than 6 ft in the far north.
+
+A typical comparison, simplified. Local code sets the real depth.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#construction #foundation #footing #frostline #concrete #buildingcode #howitsbuilt #sectioncut
+
+FACTS CHECKED, NIGHT VIDEO (not for posting)
+Read on December 31, 2026.
+- What frost heave needs: "Frost-susceptible soil, fine-grained, moist soil in certain climates, is the first prerequisite for frost heave" and "Water is another requirement, as are subfreezing temperatures that penetrate beneath the surface": Fine Homebuilding, "How it works: frost heave", 2013 (finehomebuilding.com/project-guides/decks/how-it-works-frost-heave). "Besides freezing temperatures, it only requires the right kind of soil and an abundant, readily available water supply": Lorraine Manz, "Frost heave", North Dakota Geological Survey, Geo News, July 2011 (dmr.nd.gov/ndgs/documents/newsletter/2011Summer/FrostHeave.pdf). The video says "water in the soil"; the caption names the soil.
+- Layers of ice that grow and lift: unfrozen water is drawn "from below the frost front through capillary action and vapor diffusion", and "the ice lenses continue to grow in the direction of the heat loss, that is, toward the surface, lifting soil and structures along the way" (Fine Homebuilding). "It was not expansion, but rather the formation of ice lenses by segregation of water from the soil as the ground freezes that is the principal cause of frost heave" (Manz, on Taber's experiments). "Ice lenses form and grow at or slightly above the freezing front and cause great uplifting forces": Karen Henry, "A review of the thermodynamics of frost heave", US Army Cold Regions Research and Engineering Laboratory, TR-00-16, 2000 (apps.dtic.mil). So the video says the ice lifts the footing, not that freezing water swells.
+- How much: "the force of one or more growing ice lenses is sufficient to lift a layer of soil, as much as 1 foot (0.30 metres) or more": Wikipedia, "Frost heaving". A street in Bismarck was "lifted ... about 18 inches" (Manz). The card says "Frost heave can lift the ground a foot or more". The model's footing is lifted about 1 1/2 to 2 1/2 in.
+- Uneven lift, cracks, and the thaw: "Most frost damage is caused by non-uniform or differential heave" and "Shallow footings and foundations can crack under the influence of differential frost heave" (Manz). "Structures raised by the frost heave slide back down, often resting askew" (Fine Homebuilding). The soil movement "can lift, tilt, crack, or rotate shallow supports": Jaspector's page on the 2021 IRC, "Footing depth and frost line requirements" (jaspector.com).
+- Frost line: "The depth to which freezing temperatures penetrate the ground is referred to as the freezing plane or frost front. The depth to which they can potentially extend in any given region is the frost line" and "Frost lines range from a few inches in Florida to more than 6 ft. in the northern United States" (Fine Homebuilding). The payoff card and the closing line use this range.
+- The fix, and the code: "Code mandates that support structures either extend below the local frost line or be protected by insulation so that the bearing soil is not subject to freezing and, thus, heaving" (Fine Homebuilding). International Residential Code R403.1.4.1, read word for word in Minnesota's adopted text (Minnesota Rules 1309.0403, revisor.mn.gov): "Foundation walls, piers, and other permanent supports of buildings and structures not otherwise protected from frost shall be protected by one or more of the following methods: Extended below the frost line specified in Table R301.2(1); Constructing in accordance with section R403.3; Constructing in accordance with ASCE 32; Erected on solid rock", and "Footings shall not bear on frozen soil" (Minnesota adds a fifth method of its own). R403.1.4, as given by Jaspector: "exterior footings must be placed not less than 12 inches below the undisturbed ground surface"; InterNACHI, "Inspecting footings" (nachi.org/foundation-footings.htm), gives the same 12 in. The base text of the IRC itself was not read, only these copies and summaries, so the card says no more than "IRC: below the frost line, and at least 12 in. deep".
+- Set locally: "The IRC expects the local jurisdiction to complete climatic and geographic design criteria, including frost line information in Table R301.2" (Jaspector); "The local building department determines the frost line depth for your area" (InterNACHI). The card says "Set locally: ask your building department".
+- What the code covers: R403 is about buildings. Some small detached accessory buildings and decks that are not held up by a house are excepted (Jaspector; Minnesota's text). The two walls in the video are a demonstration, not a building: the same wall built twice, with only the footing depth changed.
+- The model (typical values chosen for the picture; the two depths are stated on screen): two walls of 8 in. concrete block, 4 ft long and five courses above the ground, each on a plain concrete footing 16 in. wide and 8 in. thick; the underside of one footing is 12 in. down and of the other 48 in.; the frost line in the picture is 36 in. down; the shallow wall is lifted about 1 1/2 in. at its ends and 2 1/2 in. in the middle and has broken along its joints. These are not a design.
+- The pictures are simplified. The ground is cut away in front of the walls so the footings and the soil show; the ice lenses are drawn thicker and fewer than they are; the frost line is drawn level. Not drawn: reinforcement, drainage and backfill, and the way frozen soil can also grip the side of a wall and lift it.
