@@ -1,0 +1,69 @@
+THE SECTION CUT - DAY 28 CAPTIONS (two videos: morning and night)
+
+December 31, 2026. Both videos are photoreal 3D renders, under the owner's rule of December 27, 2026 (`pipeline/README.md`, "The look"): one "Can you name every part of ...?" video about structure in the morning and one photoreal "why" at night (`pipeline/BENCHMARKS.md`, "House rules"). They are topics 7 and 8 of the Backlog as re-ranked on December 27.
+
+==============================
+MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: Parts of a concrete column (vertical bars, ties, hooks, spacers, cover, lap splice, dowels)
+==============================
+Can you name every part of a concrete column? There are 7 here.
+
+1. Vertical bars: the main steel, up the height of the column. It carries load with the concrete and resists bending. A tied column has at least 4.
+2. Ties: closed loops around the vertical bars. They hold the bars in place and stop them buckling outward. ACI 318 allows no more than 16 bar diameters between them.
+3. Hooks: the bent ends of a tie. They wrap a vertical bar and turn into the core, so the loop stays closed.
+4. Spacers: plastic wheels clipped on the ties. Their rims touch the form and hold the cage the right distance from it.
+5. Cover: the concrete between the surface and the nearest steel. It keeps water and air off the bars. ACI 318 asks for at least 1 1/2 in. on a column that is not exposed to weather.
+6. Lap splice: where a dowel and a column bar overlap, side by side. The concrete around them passes the force from one to the other. It usually sits just above the footing, or just above a floor.
+7. Dowels: bars set in the footing before it is cast. They come up into the column and tie the two together. They are usually hooked, down at the footing's own bars.
+
+One to keep: at least 1% of a column's cross-section is steel. ACI 318 asks for vertical bars of 1% to 8% of the column's area.
+
+A typical cast-in-place column on a pad footing, simplified. Bar sizes, tie spacing, laps and cover come from the engineer's drawings and local code.
+
+Save this and send it to a civil engineer. Follow @the_section_cut for a new construction detail every day.
+
+#construction #concrete #rebar #civilengineering #structuralengineering #column #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Can you name every part of a concrete column?"), about 1 second in (a square concrete column on a pad footing on a building site in daylight; the near corner of the column and of the footing is cut away, so three rusty vertical bars show for their whole height, with the ties crossing the cut and the footing's dowels beside them, hooked at the bottom onto a mat of bars; above the concrete the cage runs on bare, with white wheel spacers and orange safety caps; more footings with their dowels and a concrete frame going up behind).
+
+YOUTUBE SHORT (same file)
+Title: Can you name every part of a concrete column?
+Description:
+The 7 parts of a reinforced concrete column: vertical bars, ties, hooks, spacers, cover, lap splice and dowels. The vertical bars carry load with the concrete, the ties stop them buckling outward, and the cover keeps water and air off the steel. Dowels set in the footing lap with the column bars and tie the column to its footing. At least 1% of a column's cross-section is steel. A typical column, simplified. The engineer's drawings and local code set the real one.
+
+Subscribe for a new construction detail every day.
+
+#construction #concrete #rebar #Shorts
+
+TIKTOK (same file)
+Can you name every part of a concrete column? There are 7 here.
+
+Vertical bars: they carry load, with the concrete. Ties: loops that stop the bars from buckling. Hooks: they keep each tie closed.
+
+Spacers: they hold the cage off the form. Cover: the concrete that protects the steel.
+
+Lap splice: two bars overlap and act as one. Dowels: bars set in the footing that tie the column to it.
+
+And at least 1% of a column's cross-section is steel.
+
+A typical column, simplified. The engineer's drawings and local code set the real one.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#construction #concrete #rebar #civilengineering #structuralengineering #column #howitsbuilt #sectioncut
+
+FACTS CHECKED, MORNING VIDEO (not for posting)
+Read on December 31, 2026.
+- Vertical bars, 1% to 8%: "Section 10.6.1.1 generally sets A_st between 0.01Ag and 0.08Ag": Open Exam Prep, ICC reinforced concrete inspector study guide, "Columns, ties, spirals and compression member detailing" (open-exam-prep.com; a study guide, updated November 2026). "Minimum longitudinal reinforcement area is 0.01Ag" and "maximum longitudinal reinforcement area is 0.08Ag": ideCAD's ACI 318-19 page, "Column reinforcement limits" (help.idecad.com). "Minimum reinforcing to insure ductile failure: 1%. Maximum reinforcing to prevent blockage: 8%", citing ACI 318-19 section 10.6.1: University of Michigan, Arch 324 lecture, "Concrete columns" (structures.tcaup.umich.edu). The video's closing line is this lower limit.
+- What the vertical bars do: the strength of a tied column is given as "Pn = 0.80 [0.85f'c (Ag-As) + fy As]", the concrete's share plus the steel's (University of Michigan, same lecture, slide "Axial strength calculation"); the least steel, 0.01 of the area, "provides resistance against bending moments not accounted for in the analysis": The Constructor, "Design of reinforced concrete column" (theconstructor.org). The card says the bars carry load with the concrete and resist bending.
+- At least 4 bars: "Section 10.7.3.1 requires at least three bars within triangular ties, four within rectangular or circular ties and six enclosed by spirals" (Open Exam Prep, same page); "minimum for square columns is 4" (University of Michigan, same lecture). The card says "At least 4 bars in a tied column"; the model's column is square with rectangular ties.
+- Ties, what they do: "The ties restrain the expansion of the core concrete and the outward buckling of the longitudinal bars" (University of Michigan); "Ties hold the bars in place and provide lateral restraint" (Open Exam Prep).
+- Ties, how far apart: "Ordinary tie spacing is limited to the least of 16 longitudinal bar diameters, 48 tie bar diameters and the least column dimension" (Open Exam Prep, citing section 25.7.2); "tie spacing is the least of: 48 x tie diameter, 16 x longitudinal bar diameter, least width column" (University of Michigan). The card gives the first of the three: "No more than 16 bar diameters apart". Tie size: "a No. 3 minimum tie around No. 10 and smaller longitudinal bars" (Open Exam Prep). The model's ties are No. 3, 10 in. apart, around No. 8 bars, where the three limits are 16 in., 18 in. and 18 in.
+- Corner bars in the corner of a tie: "a corner of a rectilinear tie with included angle at most 135 degrees must laterally support every corner and alternate bar", and an unsupported bar must be within 6 in. clear of a supported one (Open Exam Prep, section 25.7.2.3; Structure magazine, "Recommended details for reinforced concrete construction, part 3: columns", structuremag.org, says the same of the 6 in.). In the model the bars at the middle of each face are about 5 5/8 in. clear of the corner bars, so one tie around all eight is enough.
+- Hooks: "standard hook dimensions for ties are given in ACI Section 25.3.2" (Structure magazine, same article; it gives no angle). "Stirrup typically 90° or 135° bend" and "closed ties with 135° hooks": read for the concrete beam video on December 27, 2026 (University of Colorado, CVEN 4555, chapter 8; an ACI webinar slide deck; see bonus-concretebeam/captions.txt). The card says "Tie hooks are bent 90 or 135 degrees". The model's are 135 degrees with a 3 in. straight end, at a different corner on each tie.
+- Spacers: side-form spacers are "chairing devices" used "to positively position vertical reinforcing steel at the required clearance from the face of concrete (surface of forms)": Iowa DOT Construction Manual 11.40, read on December 27, 2026 for the concrete beam video. The card says "Also called side-form spacers".
+- Cover: ACI 318-19 Table 20.5.1.3.1, as reproduced by ideCAD's ACI 318-19 detailing page: not exposed to weather or in contact with ground, "Beams, columns, pedestals: primary reinforcement, stirrups, ties, spirals and hoops: 1-1/2"; concrete cast against and permanently in contact with ground, 3. Read on December 27, 2026 for the concrete beam video. The card says "At least 1 1/2 in. on a column kept dry".
+- Lap splice, where: for ordinary and intermediate frames "lap splices of the longitudinal bars are permitted to occur immediately above the top of the slab, which is the preferred location for ease of construction"; in special moment frames (high seismic design categories) they "must be tension lap splices and located within the center half of the column length": Structure magazine, part 3, columns. The card says "Usually just above the footing, or above a floor". What a lap is, and that the concrete passes the force across: CRSI, "Lap splices", read on December 27, 2026.
+- Dowels: "The dowels are set in the footing prior to casting the footing concrete and are subsequently spliced to the longitudinal bars in the column or wall" and "The dowel bars are usually hooked and extend to the level of the flexural reinforcement in the footing": Fanella and Mota, "Recommended details for reinforced concrete construction, part 5: foundations", Structure magazine, October 2019 (structuremag.org). "The dowels should extend into the column a distance equal to that required for compression lapping of column bars" and "At least four dowels should be used": The Constructor, "Stresses transferred from columns to footings" (theconstructor.org, 2019). The least area of steel across the joint (0.005 of the column's area in ACI 318) could not be read with its section number, so the video does not state it.
+- The model (typical values chosen for the picture; only the cover is stated on screen): an 18 in. square column on a pad footing 4 ft square and 16 in. thick; eight No. 8 vertical bars (6.32 sq in., 1.95% of the column's 324 sq in.); No. 3 ties 10 in. apart with 135-degree hooks; 1 1/2 in. of cover to the ties; eight No. 8 dowels with 90-degree hooks, lapped 30 in. (30 bar diameters) with the column bars; a mat of No. 5 bars under them, 3 in. off the ground on small concrete blocks; plastic wheel spacers; orange safety caps on the bar ends. These are not a design.
+- The pictures are simplified. The concrete of the column is shown stopped 4 ft above the footing with the cage running on, and a little more than the near quarter of the column and of the footing is cut away, so the steel can be seen; in a real column all of it is inside the concrete. The footing stands on a ground slab here; in a building it is cast in an excavation and buried. Not drawn: the next floor, the forms, and the footing's top bars, if it has any.

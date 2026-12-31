@@ -1,0 +1,153 @@
+{
+ "key": "day28am",
+ "title": "Parts of a Concrete Column",
+ "segments": [
+  [
+   "hook",
+   "Can you name every part of a concrete column?"
+  ],
+  [
+   "p1",
+   "The vertical bars. They carry load, with the concrete."
+  ],
+  [
+   "p2",
+   "The ties. Loops that stop the bars from buckling."
+  ],
+  [
+   "p3",
+   "The hooks. They keep each tie closed."
+  ],
+  [
+   "p4",
+   "The spacers. They hold the cage off the form."
+  ],
+  [
+   "p5",
+   "The cover. Concrete that protects the steel."
+  ],
+  [
+   "p6",
+   "The lap splice. Two bars overlap, and act as one."
+  ],
+  [
+   "p7",
+   "And the dowels. They tie the column to its footing."
+  ],
+  [
+   "out1",
+   "Seven parts. And at least one percent of a column's area is steel."
+  ],
+  [
+   "out2",
+   "Save this, and send it to a civil engineer."
+  ]
+ ],
+ "hero": "hero",
+ "hook_lines": [
+  "Can you name every part",
+  "of a concrete column?"
+ ],
+ "hook_hint": "There are 7 here. Count the ones you know.",
+ "hook_zoom": 1.35,
+ "outro_zoom": 1.03,
+ "recap_title": "At least 1% of a column's area is steel",
+ "cta": "Save + send to a civil engineer",
+ "gaps": {
+  "part": 0.14,
+  "hook": 0.25,
+  "out": 0.25,
+  "tail": 0.5
+ },
+ "parts": [
+  {
+   "key": "p1",
+   "part": "bars",
+   "shot": "cage",
+   "name": "Vertical bars",
+   "def": "The main steel, up the height of the column. It carries load with the concrete and resists bending.",
+   "fact": "At least 4 bars in a tied column (ACI 318)",
+   "label": "left",
+   "glow": 0.6,
+   "anchor": [
+    0.35,
+    0.22
+   ]
+  },
+  {
+   "key": "p2",
+   "part": "ties",
+   "shot": "cage",
+   "name": "Ties",
+   "def": "Closed loops around the vertical bars. They hold the bars in place and stop them buckling outward.",
+   "fact": "No more than 16 bar diameters apart (ACI 318)",
+   "label": "right",
+   "glow": 0.5,
+   "anchor": [
+    0.6,
+    0.3
+   ]
+  },
+  {
+   "key": "p3",
+   "part": "hooks",
+   "shot": "hook",
+   "name": "Hooks",
+   "def": "The bent ends of a tie. They wrap a vertical bar and turn into the core, so the loop stays closed.",
+   "fact": "Tie hooks are bent 90 or 135 degrees",
+   "label": "below",
+   "zoom": 1.0
+  },
+  {
+   "key": "p4",
+   "part": "spacers",
+   "shot": "spacer",
+   "name": "Spacers",
+   "def": "Plastic wheels clipped on the ties. Their rims touch the form and hold the cage the right distance from it.",
+   "fact": "Also called side-form spacers",
+   "label": "below",
+   "zoom": 1.07
+  },
+  {
+   "key": "p5",
+   "part": "cover",
+   "shot": "top",
+   "name": "Cover",
+   "def": "The concrete between the surface and the nearest steel. It keeps water and air off the bars.",
+   "fact": "At least 1 1/2 in. on a column kept dry (ACI 318)",
+   "label": "left"
+  },
+  {
+   "key": "p6",
+   "part": "lap",
+   "shot": "base",
+   "name": "Lap splice",
+   "def": "Where a dowel and a column bar overlap, side by side. The concrete around them passes the force across.",
+   "fact": "Usually just above the footing, or above a floor",
+   "label": "left",
+   "zoom": 1.0
+  },
+  {
+   "key": "p7",
+   "part": "dowels",
+   "shot": "base",
+   "mask": "dowel",
+   "name": "Dowels",
+   "def": "Bars set in the footing before it is cast. They come up into the column and tie the two together.",
+   "fact": "Usually hooked, down at the footing's own bars",
+   "label": "right",
+   "zoom": 1.0,
+   "focus": [
+    0.5,
+    0.78
+   ],
+   "anchor": [
+    0.9,
+    0.97
+   ]
+  }
+ ],
+ "note": "segments is read aloud by ../tts.py; parts is what is shown.",
+ "hero_fx": 0.5,
+ "hero_fy": 0.615
+}
