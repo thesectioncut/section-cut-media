@@ -84,6 +84,8 @@ ffmpeg -i OUT/reel.video.mp4 -i OUT/mix.wav -map 0:v -map 1:a -c:v copy -af "lou
 
 Start the real stills in the background and write the script and caption while they render. Render the masks at the same scale as the stills.
 
+Keep the finished video under 20 MB. Buffer fetches it through jsDelivr, which serves files from GitHub only up to that size and answers 403 above it (found on December 31, 2026: the frost heave video came out at 25.8 MB, because snow and grass are fine detail that costs bits). If a video is larger, encode the silent video again before adding the sound, `ffmpeg -i OUT/reel.video.mp4 -c:v libx264 -crf 21 -pix_fmt yuv420p OUT/reel.video.s.mp4`, and look at a frame of the result. Most videos come out at 10 to 18 MB and need nothing.
+
 ### A new object
 
 1. Check the part names and any numbers first (step 2 of the daily routine). Pick the 6 to 9 parts people are most likely to have heard of or to need, in an order the camera can follow.
