@@ -1,0 +1,149 @@
+{
+ "key": "day29am",
+ "title": "Parts of a Wall Form",
+ "segments": [
+  [
+   "hook",
+   "Can you name every part of a wall form?"
+  ],
+  [
+   "p1",
+   "The sheathing. Plywood that shapes the concrete."
+  ],
+  [
+   "p2",
+   "The ties. Steel rods that hold the two sides together."
+  ],
+  [
+   "p3",
+   "The studs. They back up the plywood."
+  ],
+  [
+   "p4",
+   "The wales. They back up the studs."
+  ],
+  [
+   "p5",
+   "The strongbacks. They keep the wales straight."
+  ],
+  [
+   "p6",
+   "The braces. They hold the form plumb."
+  ],
+  [
+   "p7",
+   "And the plate. It fixes the form to the slab."
+  ],
+  [
+   "out1",
+   "Seven parts. At the bottom of this wall, wet concrete can push twelve hundred pounds on every square foot."
+  ],
+  [
+   "out2",
+   "Save this, and send it to a carpenter."
+  ]
+ ],
+ "hero": "hero",
+ "hook_lines": [
+  "Can you name every part",
+  "of a wall form?"
+ ],
+ "hook_hint": "There are 7 here. Count the ones you know.",
+ "hook_zoom": 1.22,
+ "outro_zoom": 1.03,
+ "recap_title": "Wet concrete: up to 1,200 lb per sq ft here",
+ "cta": "Save + send to a carpenter",
+ "gaps": {
+  "part": 0.16,
+  "hook": 0.25,
+  "out": 0.25,
+  "tail": 0.5
+ },
+ "parts": [
+  {
+   "key": "p1",
+   "part": "sheathing",
+   "shot": "hero",
+   "name": "Sheathing",
+   "def": "The face of the form. It shapes the concrete and holds it until it sets.",
+   "fact": "Plywood is the most common choice",
+   "label": "right",
+   "zoom": 0.8,
+   "focus": [
+    0.85,
+    0.47
+   ],
+   "label_dy": -150
+  },
+  {
+   "key": "p2",
+   "part": "ties",
+   "shot": "tie",
+   "name": "Form ties",
+   "def": "Steel rods through both sides. They hold the form together against wet concrete.",
+   "fact": "Snap ties break off about 1 in. inside the wall",
+   "label": "left",
+   "glow": 0.7,
+   "anchor": [
+    0.45,
+    0.03
+   ],
+   "label_gap": 40,
+   "label_dy": 260
+  },
+  {
+   "key": "p3",
+   "part": "studs",
+   "shot": "side",
+   "name": "Studs",
+   "def": "Uprights against the sheathing. They support it, so the plywood does not bulge.",
+   "fact": "Usually 2x4 lumber",
+   "label": "below",
+   "glow": 0.6,
+   "min_area": 400,
+   "label_dx": 150
+  },
+  {
+   "key": "p4",
+   "part": "wales",
+   "shot": "side",
+   "name": "Wales",
+   "def": "Pairs of boards across the studs. They support the studs and keep the form in line.",
+   "fact": "Also called walers. The ties pass between each pair",
+   "label": "below",
+   "glow": 0.6,
+   "min_area": 400
+  },
+  {
+   "key": "p5",
+   "part": "strongbacks",
+   "shot": "side",
+   "name": "Strongbacks",
+   "def": "Uprights behind the wales. They stiffen the wales and keep the whole form straight.",
+   "label": "below",
+   "label_dx": 230
+  },
+  {
+   "key": "p6",
+   "part": "braces",
+   "shot": "brace",
+   "name": "Braces",
+   "def": "Props from the form down to the ground. They hold it upright and plumb.",
+   "fact": "The ties take the concrete's push, not the braces",
+   "label": "left",
+   "glow": 0.5
+  },
+  {
+   "key": "p7",
+   "part": "plate",
+   "shot": "foot",
+   "name": "Plate",
+   "def": "The board the studs stand on. It is nailed to the footing or slab under the form.",
+   "fact": "Also called the shoe plate",
+   "label": "below"
+  }
+ ],
+ "note": "segments is read aloud by ../tts.py; parts is what is shown.",
+ "hero_fx": 0.47,
+ "hero_fy": 0.648
+}

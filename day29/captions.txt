@@ -1,0 +1,69 @@
+THE SECTION CUT - DAY 29 CAPTIONS (two videos: morning and night)
+
+January 1, 2027. Both videos are photoreal 3D renders, under the owner's rule of December 27, 2026 (`pipeline/README.md`, "The look"): one "Can you name every part of ...?" video about structure in the morning and one photoreal "why" at night (`pipeline/BENCHMARKS.md`, "House rules"). They are topics 9 and 10 of the Backlog as re-ranked on December 27.
+
+Posting, January 1, 2027: see the note at the end of this file, added once the posts were scheduled.
+
+==============================
+MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: Parts of a wall form (sheathing, form ties, studs, wales, strongbacks, braces, plate)
+==============================
+Can you name every part of a wall form? There are 7 here.
+
+1. Sheathing: the face of the form, usually plywood. It shapes the concrete and holds it until it sets.
+2. Form ties: steel rods through both sides. They hold the sides the right distance apart against the push of wet concrete. Snap ties break off about 1 in. inside the wall when the form comes off.
+3. Studs: uprights against the sheathing, usually 2x4s. They support it, so the plywood does not bulge.
+4. Wales (or walers): pairs of boards across the studs. They support the studs and keep the form in line. The ties pass between each pair.
+5. Strongbacks: uprights behind the wales. They stiffen the wales and keep the whole form straight.
+6. Braces: props from the form down to the ground. They hold it upright and plumb. The ties take the concrete's push, not the braces.
+7. Plate: the board the studs stand on, also called the shoe plate. It is nailed to the footing or slab under the form.
+
+One to keep: wet concrete pushes on a form like a liquid. At about 150 lb per cubic foot, that is up to 150 lb per square foot for every foot of depth: up to 1,200 at the bottom of this 8 ft wall.
+
+A typical job-built wood form, simplified. A real form is designed for its pour: sizes, spacing and ties come from the form design and local code.
+
+Save this and send it to a carpenter. Follow @the_section_cut for a new construction detail every day.
+
+#construction #concrete #formwork #carpentry #civilengineering #concreteforms #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Can you name every part of a wall form?"), about 1 second in (a wood form for a concrete wall on a building site in daylight, cut off at the near end: two faces of plywood with concrete between them, placed to a little under half the height, steel ties crossing the open form above it and a mat of bars standing in the middle; the far side runs one sheet further toward the camera, with ties standing out of its face; along the near side the studs, four pairs of wales, the strongbacks and the braces down to the slab; a concrete frame going up behind).
+
+YOUTUBE SHORT (same file)
+Title: Can you name every part of a wall form?
+Description:
+The 7 parts of a wood form for a concrete wall: sheathing, form ties, studs, wales, strongbacks, braces and the plate. The plywood sheathing shapes the concrete, the studs back it up, the wales back up the studs, and the ties hold the two sides together against the push of wet concrete. Wet concrete pushes like a liquid: up to 1,200 lb per square foot at the bottom of an 8 ft wall. A typical job-built form, simplified. The form design and local code set the real one.
+
+Subscribe for a new construction detail every day.
+
+#construction #concrete #formwork #Shorts
+
+TIKTOK (same file)
+Can you name every part of a wall form? There are 7 here.
+
+Sheathing: plywood that shapes the concrete. Form ties: steel rods that hold the two sides together.
+
+Studs: they back up the plywood. Wales: they back up the studs. Strongbacks: they keep the wales straight.
+
+Braces: they hold the form plumb. Plate: the board the studs stand on, nailed to the slab.
+
+And wet concrete pushes like a liquid: up to 1,200 lb per square foot at the bottom of an 8 ft wall.
+
+A typical job-built form, simplified. The form design and local code set the real one.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#construction #concrete #formwork #carpentry #civilengineering #concreteforms #howitsbuilt #sectioncut
+
+FACTS CHECKED, MORNING VIDEO (not for posting)
+Read on January 1, 2027.
+- Sheathing: "Sheathing forms the surfaces of the concrete", and plywood "is the most widely accepted construction method": US Navy Builder training manual, wall forms (constructionmanuals.tpub.com/14043/css/Construction-178.htm; the page is a scan with small reading errors). Its job is "to shape and retain the concrete until it sets": Navy engineering basics, "Wall forms" (tpub.com/engbas/7-18.htm). The card says "Plywood is the most common choice". No source read gave a thickness, so none is on screen; the model's is 3/4 in.
+- Form ties: "Wall forms are usually reinforced against displacement by the use of TIES", which also serve "to hold the sides of the forms at the correct spacing" (tpub.com/engbas/7-18.htm); they "hold the forms securely against the lateral pressure of unhardened concrete" (Navy Builder manual); "Connect opposing form faces and resist separation in a tied system" and "the facing and framing transfer fresh concrete pressure into the ties": Open Exam Prep, ICC reinforced concrete inspector study guide, "Form ties, walers, bracing and pre-pour cleanliness" (open-exam-prep.com; a study guide, modified November 12, 2026). Snap ties: "they break off at the breaking points, located about 1 in. inside the surface of the concrete" (tpub.com/engbas/7-18.htm). The card says "Snap ties break off about 1 in. inside the wall".
+- Studs: "to form a framework and support the sheathing" (tpub.com/engbas/7-18.htm); "The weight of the plastic concrete causes sheathing to bulge if it is not reinforced" and "Studs are generally made from 2-by-4 or 3-by-6 material" (Navy Builder manual). The card says "Usually 2x4 lumber".
+- Wales: "to keep the form aligned and support the studs"; snap-tie rods go through the wales, "which are usually doubled" (tpub.com/engbas/7-18.htm). "Walers are horizontal members used to brace the form panels": Carpentry Refresher, an open textbook (pressbooks.pub/carpentryrefresher). "Double wales also serve to tie prefabricated panels together and keep them in a straight line" (Navy Builder manual). The card says "Also called walers. The ties pass between each pair".
+- Strongbacks: "Strongbacks are vertical supports that reinforce the walers and tie the form system together" (Carpentry Refresher); "Stiffen and align the framing where the formwork design uses them" (Open Exam Prep); vertical members "behind the wales" (Navy Builder manual).
+- Braces: "to hold the forms erect under lateral pressure" (tpub.com/engbas/7-18.htm); "Hold alignment and resist the loads shown in the formwork design" (Open Exam Prep); "Braces are not part of the form design and are not considered as providing any additional strength" (Navy Builder manual). The card says "The ties take the concrete's push, not the braces": in a form with two sides tied together, the ties carry the concrete's pressure and the braces keep the form upright and in line.
+- Plate: "The shoe plate is nailed into the foundation or footing" and "The studs are tied into the shoe" (Navy Builder manual). The Backlog's "kicker" was left out: no source read uses the word for this board. The card says "Also called the shoe plate".
+- The closing fact: fresh concrete "behaves as a fluid initially, exerting hydrostatic pressure", "P = w · h where h is the depth of fluid concrete", with normal-weight concrete at 150 pcf: Open Exam Prep, PE Construction study guide, "Formwork design" (modified July 2026). "For w=150 lb/ft3, a 10-ft head produces 1,500 psf", citing ACI 347R-14 section 4.2.2.1: Open Exam Prep, ICC guide, same page as above. ACI 347R-14's own notation, read in ACI's preview of the guide (concrete.org): "w = unit weight of concrete, lb/ft3", "h = depth of fluid or plastic concrete from top of placement to point of consideration in form". So the full liquid head at the bottom of an 8 ft wall is 150 x 8 = 1,200 lb per square foot. It is an upper limit ("up to"): the pressure a form is designed for also depends on how fast the concrete is placed and on its temperature, and is capped at the full liquid head (both study guides). The two study guides are exam-prep sites, not ACI; ACI 347R's chapter 4 itself is not in the free preview and was not read.
+- OSHA, 29 CFR 1926.703(a)(1) (osha.gov, read as the official text): "Formwork shall be designed, fabricated, erected, supported, braced and maintained" so that it can carry, without failure, all the vertical and lateral loads that may reasonably be expected. Not on screen; it is why the caption says a real form is designed for its pour.
+- The model (typical values chosen for the picture; none is stated on screen except "8 ft wall" in the closing line): a wall 10 in. thick; a form 8 ft tall; 3/4 in. plywood in 4 x 8 ft sheets; 2x4 studs 12 in. apart on a 2x4 plate; pairs of 2x4 wales 24 in. apart; pairs of 2x4 strongbacks every 8 ft; a 2x4 brace at 45 degrees from each strongback to a cleat on the slab; snap ties 24 in. apart each way, with a plastic cone against each sheet and a wedge on each pair of wales; No. 5 bars 12 in. apart each way in the middle of the wall. These are not a design.
+- The pictures are simplified. The near side of the form and the concrete are cut off on one plane so the inside shows, and the far side runs one sheet further so the face of the sheathing can be seen; the concrete is shown sawn off where it has been placed so far. Not drawn: nails, the bulkhead at the end of the pour, form oil, scaffold brackets and the walkway for the crew.
