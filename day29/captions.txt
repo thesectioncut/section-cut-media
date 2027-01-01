@@ -67,3 +67,64 @@ Read on January 1, 2027.
 - OSHA, 29 CFR 1926.703(a)(1) (osha.gov, read as the official text): "Formwork shall be designed, fabricated, erected, supported, braced and maintained" so that it can carry, without failure, all the vertical and lateral loads that may reasonably be expected. Not on screen; it is why the caption says a real form is designed for its pour.
 - The model (typical values chosen for the picture; none is stated on screen except "8 ft wall" in the closing line): a wall 10 in. thick; a form 8 ft tall; 3/4 in. plywood in 4 x 8 ft sheets; 2x4 studs 12 in. apart on a 2x4 plate; pairs of 2x4 wales 24 in. apart; pairs of 2x4 strongbacks every 8 ft; a 2x4 brace at 45 degrees from each strongback to a cleat on the slab; snap ties 24 in. apart each way, with a plastic cone against each sheet and a wedge on each pair of wales; No. 5 bars 12 in. apart each way in the middle of the wall. These are not a design.
 - The pictures are simplified. The near side of the form and the concrete are cut off on one plane so the inside shows, and the far side runs one sheet further so the face of the sheathing can be seen; the concrete is shown sawn off where it has been placed so far. Not drawn: nails, the bulkhead at the end of the pour, form oil, scaffold brackets and the walkway for the crew.
+
+==============================
+NIGHT VIDEO (pm-reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: What holds up a skyscraper on soft ground? (built in stages: a hole drilled through soft clay into rock, a steel cage, concrete, a pile cap over the group, then the load path)
+==============================
+40 ft of soft clay. So what holds up the tower?
+
+Not the clay. Soft clay is weak and compressible: it squeezes under a heavy load. The rock under it does not. So the building stands on piles, which carry its weight down through the weak ground to the rock.
+
+1. A hole is drilled through the clay and a few feet into the rock. Steel casing or drilling slurry keeps the hole open.
+2. A cage of steel bars is lowered in.
+3. The hole is filled with concrete. That is a pile, also called a drilled shaft or a caisson.
+4. A thick concrete mat, the pile cap, is cast on top of the group. It spreads the building's load into the piles.
+
+Now the tower's weight goes into the cap, down the piles, past the clay and into the rock. Friction along a pile's sides carries load too: friction piles carry most of their load that way.
+
+One to keep: Burj Khalifa in Dubai stands on bored concrete piles 1.5 m across and 43 m (141 ft) long, under a concrete mat 3.7 m (12 ft) thick.
+
+Typical drilled piles, simplified. How many, how wide and how deep comes from the soil report and the engineer's design.
+
+Save this and send it to an engineer. Follow @the_section_cut for a new construction detail every day.
+
+#construction #foundation #piles #civilengineering #geotechnical #structuralengineering #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("40 ft of soft clay. What holds up the tower?"), about 1 second in (the ground cut open under the first floors of a concrete tower frame on a building site in daylight: a thick concrete cap at ground level on five round concrete piles that go down through brown and blue-grey clay, lit red, into dark bedded rock; a tower crane, a frame next door and a line of trees behind).
+
+YOUTUBE SHORT (same file)
+Title: 40 ft of soft clay: what holds up the tower?
+Description:
+How piles carry a tall building on soft ground. Soft clay is weak and squeezes under load, so a hole is drilled through it into the rock, a cage of steel bars is lowered in, and the hole is filled with concrete: a pile. A thick concrete pile cap on top of the group spreads the building's load into the piles, and the load goes down them, past the clay, into the rock. Burj Khalifa stands on piles 43 m (141 ft) long. Typical drilled piles, simplified. The soil report and the engineer's design set the real ones.
+
+Subscribe for a new construction detail every day.
+
+#construction #foundation #engineering #Shorts
+
+TIKTOK (same file)
+40 ft of soft clay. So what holds up the tower?
+
+Not the clay. It is weak and squeezes under load. The rock under it does not.
+
+So a hole is drilled through the clay, into the rock. A cage of steel bars goes in, then concrete. That is a pile.
+
+A group of piles gets a thick concrete cap. The tower's weight goes into the cap, down the piles, past the clay, into the rock.
+
+Burj Khalifa stands on piles 43 m (141 ft) long.
+
+Typical drilled piles, simplified. The soil report and the engineer's design set the real ones.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#construction #foundation #piles #civilengineering #geotechnical #structuralengineering #howitsbuilt #sectioncut
+
+FACTS CHECKED, NIGHT VIDEO (not for posting)
+Read on January 1, 2027.
+- What a pile is for: deep foundations "transfer building loads through weak or unstable ground to stronger, more stable soil or rock layers below" and are "Ideal for sites with soft, compressible, or variable soils": Wikipedia, "Piling" (the deep foundation article). Pile foundations are "principally used to transfer the loads from superstructures, through weak, compressible strata or water onto stronger, more compact, less compressible and stiffer" soil or rock at depth, and are "typically used for large structures": Designing Buildings, "Piled foundations" (designingbuildings.co.uk). The card says "Soft clay is weak and squeezes under load. The rock below it does not".
+- End bearing and friction: end-bearing piles "develop most of their friction at the toe of the pile, bearing on a hard layer"; friction (or floating) piles "develop most of the pile-bearing capacity by shear stresses along the sides of the pile"; piles "may be classified by their basic design function (end-bearing, friction or a combination)" (Designing Buildings). "For end-bearing piles, drilling continues until the borehole has extended a sufficient depth (socketing)" (Wikipedia). The card says "Friction along a pile's sides carries load too". The video shows end-bearing piles socketed into rock.
+- How a drilled pile is made: "a borehole is drilled into the ground, then concrete (and often some sort of reinforcing) is placed"; other names are "caissons, drilled shafts, drilled piers, cast-in-drilled-hole piles (CIDH piles) or cast-in-situ piles"; "Casing is often used when the sides of the borehole are likely to slough off before concrete is poured" (Wikipedia). New York State DOT, "Drilled shaft inspector's guidelines" (GEM-18, 2015; dot.ny.gov): the dry method is "drilling the shaft, removing the water and material from the excavation, placing the reinforcing cage", then concreting; the casing method is "advancing and cleaning a cased hole, placing the reinforcing cage, and concreting the shaft"; slurry is "a mixture of water and bentonite, or water and polymers, which provides hydrostatic pressure that supports the sides and bottom of the hole". The cards say "Casing or drilling slurry keeps the hole open" and "Also called a drilled shaft or caisson". The NYSDOT guide is written for bridges; the method is the same.
+- Pile cap: "A pile cap is a thick concrete mat that rests on concrete or timber piles" and "The cast concrete pile cap distributes the load of the building into the piles": Wikipedia, "Pile cap". Piles in a group are joined by "a large concrete block into which the heads of the piles are embedded" (Wikipedia, "Piling"). The card says "A thick concrete mat on top of the piles. It spreads the building's load into them".
+- The closing fact: the tower is "supported by a perfectly designed foundation made of a large reinforced concrete mat, which is in turn supported by bored reinforced concrete piles"; "The piles are 1.5 metres in diameter and 43 metres in length"; "The reinforced concrete mat is 3.7 meters thick": Burj Khalifa's own site, "Structures" (burjkhalifa.ae; the building's operator, not an independent engineering source). 43 m is 141 ft; 3.7 m is 12 ft. The page does not give the number of piles, so the video does not.
+- The model (typical values chosen for the picture; only "40 ft" and "4 ft wide" are stated on screen): made ground 1.5 m deep, then soft clay down to rock 12.5 m (41 ft) below the ground; 25 piles 1.2 m (4 ft) across, 3.6 m (three diameters) apart, 2.2 m into the rock; a cage of sixteen No. 11 bars in a No. 4 spiral; a pile cap 16.8 m square and 2.4 m (8 ft) thick with its top at ground level; a concrete frame on the cap. These are not a design.
+- The pictures are simplified. The ground is cut away in front of the first row of piles, so half of each pile shows. The hole is shown standing open on its own; in soft clay it would be held by casing or slurry, which the card says. Not drawn: the drill rig, the casing, the basement, and the tower above its first floors. In the closing picture the piles are lit red for the load coming down and the rock blue for what holds it.

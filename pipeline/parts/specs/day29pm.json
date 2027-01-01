@@ -1,0 +1,116 @@
+{
+ "key": "day29pm",
+ "title": "What holds up a tower on soft ground?",
+ "segments": [
+  [
+   "hook",
+   "Forty feet of soft clay. So what holds up the tower?"
+  ],
+  [
+   "s1",
+   "Not the clay. The rock under it."
+  ],
+  [
+   "s2",
+   "So a hole is drilled through the clay, into the rock."
+  ],
+  [
+   "s3",
+   "A cage of steel goes in. Then concrete. That is a pile."
+  ],
+  [
+   "s4",
+   "A group of piles gets a thick concrete cap."
+  ],
+  [
+   "s5",
+   "Now the tower's weight goes into the cap, down the piles, past the clay, into the rock."
+  ],
+  [
+   "out1",
+   "Burj Kha-leefa stands on piles forty-three meters long."
+  ],
+  [
+   "out2",
+   "Save this, and send it to an engineer."
+  ]
+ ],
+ "hook_lines": [
+  "40 ft of soft clay.",
+  "What holds up the tower?"
+ ],
+ "hook_hint": "Not the clay. Look 40 ft down.",
+ "steps": [
+  {
+   "title": "Soft clay cannot carry it",
+   "line": "Soft clay is weak and squeezes under load. The rock below it does not.",
+   "fact": "Here the rock is 40 ft down"
+  },
+  {
+   "title": "Drill down to the rock",
+   "line": "A hole 4 ft wide, through the clay and a few feet into the rock.",
+   "fact": "Casing or drilling slurry keeps the hole open"
+  },
+  {
+   "title": "Steel cage, then concrete",
+   "line": "A cage of bars is lowered in, and the hole is filled with concrete.",
+   "fact": "A pile. Also called a drilled shaft or caisson"
+  },
+  {
+   "title": "Cap the group of piles",
+   "line": "A thick concrete mat on top of the piles. It spreads the building's load into them.",
+   "fact": "It is called a pile cap"
+  },
+  {
+   "title": "Follow the load",
+   "line": "Into the cap, down the piles, past the clay, and into the rock.",
+   "fact": "Friction along a pile's sides carries load too"
+  }
+ ],
+ "payoff": [
+  "Piles 43 m (141 ft) long",
+  "hold up Burj Khalifa, under a mat 3.7 m thick"
+ ],
+ "cta": "Save + send to an engineer",
+ "note": "segments is read aloud by ../tts.py; steps, hook_lines, payoff and cta are what is shown. compose_piles.py reads the rest: at (where in a line a thing happens), view (camera and label places, in metres of the model). In segments the name is spelled \"Kha-leefa\": the voice stresses \"Khalifa\" on the first syllable.",
+ "gaps": {
+  "hook": 0.3,
+  "s1": 0.6,
+  "s2": 0.4,
+  "s3": 0.4,
+  "s4": 0.45,
+  "s5": 0.45,
+  "out1": 0.3,
+  "out2": 0.6
+ },
+ "regions": {
+  "B": [
+   620,
+   820,
+   1020,
+   1850
+  ],
+  "E": [
+   150,
+   1290,
+   815,
+   1165
+  ]
+ },
+ "at": {
+  "rock": 0.5,
+  "concrete": 0.42,
+  "pile": 0.72,
+  "cap": 0.45,
+  "down": 0.4,
+  "hold": 0.78
+ },
+ "view": {
+  "s5": {
+   "rock_label": [
+    8.3,
+    -15.9
+   ]
+  }
+ }
+}
