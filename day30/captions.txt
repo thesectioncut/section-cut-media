@@ -1,0 +1,69 @@
+THE SECTION CUT - DAY 30 CAPTIONS (two videos: morning and night)
+
+January 2, 2027. Both videos are photoreal 3D renders, under the owner's rule of December 27, 2026 (`pipeline/README.md`, "The look"): one "Can you name every part of ...?" video about structure in the morning and one photoreal "why" at night (`pipeline/BENCHMARKS.md`, "House rules"). They are topics 11 and 12 of the Backlog as re-ranked on December 27.
+
+Posting, January 2, 2027: filled in by the commit that follows the scheduling of each video.
+
+==============================
+MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: Parts of a block wall (block, mortar joints, joint reinforcement, vertical bars, grout, bond beam, control joint)
+==============================
+Can you name every part of a block wall? There are 7 here.
+
+1. Block: a hollow concrete masonry unit (CMU). The two openings in it are called cells.
+2. Mortar joints: bed joints are the level ones, under each block. Head joints are the upright ones, between blocks. Each is 3/8 in. thick.
+3. Joint reinforcement: steel wire laid in the bed joints (the ladder type is shown). It keeps shrinkage cracks from widening. Typically every 16 in., which is every other course.
+4. Vertical bars: rebar that stands in the cells, from the footing to the top of the wall, set in the centre of the cell.
+5. Grout: a fluid mix poured or pumped into the cells that hold bars. It encases the steel. Grout is not mortar: it is poured, not spread.
+6. Bond beam: a course of special blocks with bars along it, poured solid with grout. A beam built into the wall, usually at the top.
+7. Control joint: an upright joint from top to bottom, sealed with flexible caulk. Block shrinks, and the wall cracks here, not at random. Typically no more than 25 ft apart.
+
+One to keep: an "8 inch" block is really 7 5/8 in. The 3/8 in. mortar joint is the rest, so block and joint together come to 8.
+
+A typical reinforced block wall, simplified. Bar sizes, spacing and which cells are grouted come from the engineer's design and local code.
+
+Save this and send it to a mason. Follow @the_section_cut for a new construction detail every day.
+
+#construction #masonry #blockwall #cmu #concreteblock #civilengineering #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Can you name every part of a block wall?"), about 1 second in (a concrete block wall going up in a field in daylight, the ground cut open in front of it so its footing shows in section: the wall runs off to the left, and its near end is stepped back a half block a course, so each step shows the open cell of a block; two steel bars with orange caps stand up out of grouted cells, ladder wire lies on every other step, and two bars run out of the channel of the top course; a pallet of block and a line of trees behind).
+
+YOUTUBE SHORT (same file)
+Title: Can you name every part of a block wall?
+Description:
+The 7 parts of a reinforced concrete block wall: block, mortar joints, joint reinforcement, vertical bars, grout, bond beam and control joint. Wire in the bed joints keeps shrinkage cracks from widening, grout locks the vertical bars into their cells, the bond beam is a grouted course with bars along it, and the control joint decides where the wall cracks. And an "8 inch" block is really 7 5/8 in.: the 3/8 in. mortar joint is the rest. A typical wall, simplified. The engineer's design and local code set the real one.
+
+Subscribe for a new construction detail every day.
+
+#construction #masonry #engineering #Shorts
+
+TIKTOK (same file)
+Can you name every part of a block wall? There are 7 here.
+
+Block: hollow concrete, with two cells. Mortar joints: bed joints are level, head joints are upright.
+
+Joint reinforcement: steel wire in the bed joints. Vertical bars: rebar standing in the cells. Grout: it fills those cells and locks the bars in.
+
+Bond beam: a grouted course with bars along it. Control joint: it decides where the wall cracks.
+
+And an "8 inch" block is really 7 5/8 in. The 3/8 in. mortar joint is the rest.
+
+A typical wall, simplified. The engineer's design and local code set the real one.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#construction #masonry #blockwall #cmu #concreteblock #civilengineering #howitsbuilt #sectioncut
+
+FACTS CHECKED, MORNING VIDEO (not for posting)
+Read on January 2, 2027.
+- Block, and its real size: "Specified dimensions of concrete masonry units are typically 3/8 in. (9.5 mm) less than nominal dimensions", and the page shows a nominal 8 x 8 x 16 in. unit: Concrete Masonry and Hardscapes Association (CMHA), CMU-TEC-001, "Typical sizes and shapes of concrete masonry units" (cmha.org/resource/cmu-tec-001). Nominal dimensions "are equal to the specified dimensions plus the thickness of the mortar joint": Angelus Block, "CMU basics and glossary" (angelusblock.com; a block maker's glossary). "Actual CMU sizes are slightly less than the listed nominal sizes to account for a 3/8 in. mortar joint thickness": Mason Contractors Association of America (MCAA), masonry glossary (masoncontractors.org/glossary). So a nominal 8 x 8 x 16 in. block is 7 5/8 x 7 5/8 x 15 5/8 in.; that subtraction is ours, the pages give the 3/8 in. The card says "Nominal size: 8 x 8 x 16 in." and the closing card "An 8 in. block is really 7 5/8 in."
+- Cells: "Cell (core): the molded open space in a concrete masonry unit"; face shell: "The side wall of a hollow concrete masonry unit"; web: "An interior solid portion of a hollow masonry unit as placed in masonry" (Angelus glossary). The card says "The two openings in it are called cells".
+- Mortar joints: bed joint, "The mortar joint that is horizontal at the time the masonry units are placed"; head joint, "The mortar joint between units in the same wythe, usually vertical" (Angelus glossary). The card says "Each is 3/8 in. thick" (CMHA, above).
+- Joint reinforcement: "Steel wire, bar or prefabricated reinforcement which is placed in mortar bed joints" (Angelus glossary); a "factory fabricated welded wire assembly consisting of two or more longitudinal wires", of the ladder or the truss type, which "can be used to provide crack control, horizontal reinforcement"; "Typical joint reinforcement spacing is 16 in. (406 mm) on center"; for 8 in. walls, W1.7 (9 gauge) wire "every other course"; the truss type "should not be used in reinforced or grouted walls": CMHA TEK 12-02B, "Joint reinforcement for concrete masonry" (cmha.org/resource/tek-12-02b). It "will help to limit the growth or widening of cracks" and "will not prevent shrinkage cracks from occurring": MCAA glossary, "Joint reinforcement". The card says "It keeps shrinkage cracks from widening" and "Ladder type shown. Typically every 16 in."
+- Vertical bars: codes and drawings "typically call for the vertical bar to be placed in the center of block cells": MCAA, "Joint reinforcement: less is more" (masoncontractors.org, January 22, 2016). The card says "Set in the centre of the cell". No source read gave a spacing for the bars, so none is on screen; the model's is 32 in.
+- Grout: "poured or pumped into the vertical cells and bond beams"; "Grout encases the reinforcing steel and adds to the strength and fire rating of a block wall" (Angelus glossary). The card says "A fluid mix poured or pumped into the cells that hold bars. It encases the steel" and "Poured or pumped in, not spread like mortar".
+- Bond beam: "One or more courses of masonry units poured solid and reinforced with longitudinal reinforcing bars"; a bond beam unit is "A hollow unit with portions of end and cross webs formed to permit a continuous channel" (Angelus glossary); "a horizontally reinforced element in a masonry wall", "usually seen at the top of foundation walls, tops of walls, and at each floor diaphragm connection" (MCAA glossary, "Bond beam"); bond beam units are made "either with reduced webs or with knock-out webs" (CMHA CMU-TEC-001). The card says "Usually at the top of the wall".
+- Control joint: "vertical weak planes intentionally built or cut into masonry to control where cracking occurs"; "Since cementitious masonry products shrink over time, they WILL crack"; "the primary number to remember is 25 feet", with a length-to-height limit of 1 1/2 to 1; joints are "detailed with joint sealant (caulk) that is flexible enough to stretch": MCAA, "Joints: control joints" (masoncontractors.org/technical-talks/control-joints), which gives NCMA TEK 10-2C as its source. The card says "Typically no more than 25 ft apart".
+- Left out: the lintel on the Backlog list. The wall in the picture has no opening, and the pages read define the lintel unit, not the lintel ("Lintel units are similar to bond beam units except the bottom of the unit is solid to confine grout to the lintel", CMHA CMU-TEC-001). Bed and head joints are one part, "Mortar joints".
+- The model (typical values chosen for the picture; only the block's size, the 3/8 in. joint, "every 16 in." and "25 ft" are stated on screen): 8 in. block in running bond with 3/8 in. joints, two courses below the ground and eight above it, the top one a bond beam; a footing 16 in. wide and 8 in. thick with two No. 4 bars; No. 5 vertical bars 32 in. apart, with orange safety caps where they stand free; ladder wire of 9 gauge in every other bed joint; two No. 5 bars in the bond beam; a control joint about 10 ft from the end of the wall. These are not a design.
+- The pictures are simplified. The near end of the wall is stepped back a half block a course, as a mason leaves a lead, so the cells show from above; the grout in the bond beam stops short of the end so the channel and its bars show; the ground is cut away in front of the footing. Not drawn: the dowels from the footing into the first bars, the mesh that keeps grout out of the cells below the bond beam, cleanout openings, the preformed gasket some control joints have, and the webs a real block has at its ends (the blocks here are plain at the ends).

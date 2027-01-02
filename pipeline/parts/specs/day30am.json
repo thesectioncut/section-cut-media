@@ -1,0 +1,135 @@
+{
+ "key": "day30am",
+ "title": "Parts of a Block Wall",
+ "segments": [
+  [
+   "hook",
+   "Can you name every part of a block wall?"
+  ],
+  [
+   "p1",
+   "The block. Hollow, with two cells."
+  ],
+  [
+   "p2",
+   "The mortar joints. Bed joints level, head joints upright."
+  ],
+  [
+   "p3",
+   "The joint reinforcement. Wire in the bed joints."
+  ],
+  [
+   "p4",
+   "The vertical bars. Reebar in the cells."
+  ],
+  [
+   "p5",
+   "The grout. It locks those bars in."
+  ],
+  [
+   "p6",
+   "The bond beam. A grouted course, with bars in it."
+  ],
+  [
+   "p7",
+   "The control joint. It decides where the wall cracks."
+  ],
+  [
+   "out1",
+   "Seven parts. An eight inch block is really seven and five eighths. The joint is the rest."
+  ],
+  [
+   "out2",
+   "Save this, and send it to a mason."
+  ]
+ ],
+ "hero": "hero",
+ "hook_lines": [
+  "Can you name every part",
+  "of a block wall?"
+ ],
+ "hook_hint": "There are 7 here. Count the ones you know.",
+ "hook_zoom": 1.25,
+ "outro_zoom": 1.0,
+ "hero_fx": 0.5,
+ "hero_fy": 0.645,
+ "recap_title": "An 8 in. block is really 7 5/8 in.",
+ "cta": "Save + send to a mason",
+ "gaps": {
+  "lead": 0.12,
+  "part": 0.09,
+  "hook": 0.2,
+  "fin": 0.28,
+  "out": 0.2,
+  "tail": 0.4
+ },
+ "parts": [
+  {
+   "key": "p1",
+   "part": "block",
+   "shot": "step",
+   "name": "Block",
+   "def": "A hollow concrete masonry unit. The two openings in it are called cells.",
+   "fact": "Nominal size: 8 x 8 x 16 in.",
+   "label": "right"
+  },
+  {
+   "key": "p2",
+   "part": "joints",
+   "shot": "step",
+   "name": "Mortar joints",
+   "def": "Bed joints are the level ones, under each block. Head joints are the upright ones, between blocks.",
+   "fact": "Each is 3/8 in. thick",
+   "label": "below"
+  },
+  {
+   "key": "p3",
+   "part": "wire",
+   "shot": "step",
+   "name": "Joint reinforcement",
+   "def": "Steel wire laid in the bed joints. It keeps shrinkage cracks from widening.",
+   "fact": "Ladder type shown. Typically every 16 in.",
+   "label": "below",
+   "label_dx": 70
+  },
+  {
+   "key": "p4",
+   "part": "vbars",
+   "shot": "hero",
+   "name": "Vertical bars",
+   "def": "Rebar that stands in the cells, from the footing to the top of the wall.",
+   "fact": "Set in the centre of the cell",
+   "label": "right"
+  },
+  {
+   "key": "p5",
+   "part": "grout",
+   "shot": "step",
+   "mask": "step_b",
+   "name": "Grout",
+   "def": "A fluid mix poured or pumped into the cells that hold bars. It encases the steel.",
+   "fact": "Poured or pumped in, not spread like mortar",
+   "label": "right"
+  },
+  {
+   "key": "p6",
+   "part": "bond",
+   "shot": "top",
+   "name": "Bond beam",
+   "def": "A course of special blocks with bars along it, poured solid with grout: a beam built into the wall.",
+   "fact": "Usually at the top of the wall",
+   "label": "below"
+  },
+  {
+   "key": "p7",
+   "part": "cj",
+   "shot": "face",
+   "name": "Control joint",
+   "def": "An upright joint, top to bottom, sealed with flexible caulk. The block shrinks, and the wall cracks here, not at random.",
+   "fact": "Typically no more than 25 ft apart",
+   "label": "right"
+  }
+ ],
+ "note": "segments is read aloud by ../tts.py; parts is what is shown.",
+ "outro_fy": 0.6
+}

@@ -34,6 +34,7 @@ FOCUS_Y = 1040            # where a part's centre sits on screen (clear of the c
 HOOK_Z = spec.get("hook_zoom", 1.0)     # zoom on the hero still during the hook. Above 1, the hero can be framed
 OUT_Z = spec.get("outro_zoom", 1.06)    # smaller and lower in its still, so the recap card does not cover its top in the outro
 HERO_FX, HERO_FY = spec.get("hero_fx", 0.5), spec.get("hero_fy", 0.62)   # the point of the hero still that a zoom holds in place: move it when the object is off-centre, to keep it clear of the pill
+OUT_FY = spec.get("outro_fy", HERO_FY)      # the same for the outro, when the hook zooms in on a tall object: the recap card is taller than the title card, so the object has to sit lower
 SAFE_BOTTOM = 1470
 HANDLE = "@the_section_cut"                    # the same handle on all three pages
 PAGES = "Instagram \u00b7 TikTok \u00b7 YouTube"       # every video names them: on the pill and on the closing card
@@ -209,9 +210,12 @@ def draw_part_card(c, k, tau):
     # header row: number, name, counter
     bx, by = CARD_X + 48 + 38, CARD_Y + 56 + 36
     badge(c, bx, by + dy, 38, str(k + 1), a)
-    font(c, 68, "bold"); c.set_source_rgba(1, 1, 1, a); c.move_to(bx + 38 + 26, by + 25 + dy); c.show_text(p["name"])
-    cnt = f"{k + 1} / {len(parts)}"; font(c, 34, "semi")
-    c.set_source_rgba(*HINT, 0.95 * a); c.move_to(CARD_X + CARD_W - 48 - tw(c, cnt), by + 13); c.show_text(cnt)
+    cnt = f"{k + 1} / {len(parts)}"; font(c, 34, "semi"); wc = tw(c, cnt)
+    size = 68; font(c, size, "bold")
+    while tw(c, p["name"]) > CARD_X + CARD_W - 48 - wc - 28 - (bx + 38 + 26) and size > 44:   # a long name is set smaller, so it stays clear of the counter
+        size -= 2; font(c, size, "bold")
+    c.set_source_rgba(1, 1, 1, a); c.move_to(bx + 38 + 26, by + 25 + dy - (68 - size) * 0.18); c.show_text(p["name"])
+    font(c, 34, "semi"); c.set_source_rgba(*HINT, 0.95 * a); c.move_to(CARD_X + CARD_W - 48 - wc, by + 13); c.show_text(cnt)
     y = CARD_Y + 56 + 76 + 22 + 40
     font(c, 40, "medium"); c.set_source_rgba(1, 1, 1, a)
     for ln in lines:
@@ -234,7 +238,11 @@ def draw_recap(c, tau):
         ai = a * ease((tau - 0.10 - 0.05 * i) / 0.2)
         x = CARD_X + 64 + col * (CARD_W / 2 - 14); y = CARD_Y + 64 + 70 + 26 + row * 84 + 40
         badge(c, x + 30, y, 30, str(i + 1), ai)
-        font(c, 44, "semi"); c.set_source_rgba(1, 1, 1, ai); c.move_to(x + 30 + 30 + 20, y + 16); c.show_text(p.get("recap", p["name"]))   # "recap": a shorter name for this list, when the full one does not fit its column
+        nm = p.get("recap", p["name"]); size = 44; font(c, size, "semi")                                  # "recap": a shorter name for this list, when the full one does not fit its column
+        lim = (CARD_W / 2 - 14) - 80 - 34 if col == 0 else CARD_X + CARD_W - 40 - (x + 80)
+        while tw(c, nm) > lim and size > 30:                 # and a name that is still too wide is set smaller
+            size -= 1; font(c, size, "semi")
+        c.set_source_rgba(1, 1, 1, ai); c.move_to(x + 30 + 30 + 20, y + 16 - (44 - size) * 0.3); c.show_text(nm)
     c.restore()
 
 def draw_cta(c, tau):
@@ -364,7 +372,7 @@ def frame(t):
         draw_part_card(c, k, tau)
     else:                                                  # outro: recap, then save/send + follow
         tau = t - S_OUT
-        img = warp(hero, hero_cam(min(1.0, tau / (LEN - S_OUT)), hw, hh, zoom0=OUT_Z, dz=1.0 - OUT_Z))
+        img = warp(hero, hero_cam(min(1.0, tau / (LEN - S_OUT)), hw, hh, zoom0=OUT_Z, dz=1.0 - OUT_Z, fy=OUT_FY))
         if tau < 0.2:
             old = warp(still(parts[-1]["shot"]), cam_at(parts[-1], 1.0)); img = cv2.addWeighted(old, 1 - tau / 0.2, img, tau / 0.2, 0)
         draw_recap(c, tau)
