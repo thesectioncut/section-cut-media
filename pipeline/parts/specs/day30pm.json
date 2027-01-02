@@ -1,0 +1,38 @@
+{
+ "key": "day30pm",
+ "title": "How a concrete floor is squeezed to make it stronger",
+ "segments": [
+  ["hook", "Every cable in this floor is pulled to thirty-three thousand pounds. Why?"],
+  ["s1", "First, steel cables go in the form, each in a greased plastic sheath."],
+  ["s2", "The concrete is poured. Once it is strong enough, a jack pulls each cable."],
+  ["s3", "The steel stretches, and two wedges lock it there."],
+  ["s4", "Now it squeezes the slab. Squeezed concrete cracks less, so the floor can be thinner, and span farther."],
+  ["out1", "So never drill one before you find the cables."],
+  ["out2", "Save this, and send it to a builder."]
+ ],
+ "hook_lines": ["Why is every cable here", "pulled to 33,000 lb?"],
+ "hook_hint": "A post-tensioned slab, in 4 steps.",
+ "force": "33,000 LB",
+ "gain": "THINNER, LONGER SPANS",
+ "steps": [
+  {"title": "Lay the tendons",
+   "line": "Steel strands, each greased and in a plastic sheath, so the concrete cannot grip them.",
+   "fact": "Low at midspan, high over the columns"},
+  {"title": "Pour, wait, pull",
+   "line": "The slab is cast around them. When it is strong enough, a jack pulls each strand to 33,000 lb.",
+   "fact": "Typically not before the concrete reaches 3,000 psi"},
+  {"title": "Wedges lock it",
+   "line": "The strand stretches. Two steel wedges grip it in the anchor, so it cannot spring back.",
+   "fact": "An 80 ft tendon stretches about 6 1/2 in."},
+  {"title": "The slab is squeezed",
+   "line": "The stretched steel pushes on both ends of the slab. Squeezed concrete cracks less.",
+   "fact": "So the floor can be thinner and span farther"}
+ ],
+ "payoff": ["Find the cables first", "Never drill or cut this slab blind"],
+ "cta": "Save + send to a builder",
+ "lead": 0.12,
+ "gaps": {"hook": 0.25, "s1": 0.22, "s2": 0.22, "s3": 0.22, "s4": 0.28, "out1": 0.25, "out2": 0.50},
+ "at": {"jack": 0.52, "wedge": 0.45, "thin": 0.55},
+ "view": {},
+ "note": "segments is read aloud by ../tts.py; steps is what is shown."
+}

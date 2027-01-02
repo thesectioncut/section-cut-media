@@ -67,3 +67,66 @@ Read on January 2, 2027.
 - Left out: the lintel on the Backlog list. The wall in the picture has no opening, and the pages read define the lintel unit, not the lintel ("Lintel units are similar to bond beam units except the bottom of the unit is solid to confine grout to the lintel", CMHA CMU-TEC-001). Bed and head joints are one part, "Mortar joints".
 - The model (typical values chosen for the picture; only the block's size, the 3/8 in. joint, "every 16 in." and "25 ft" are stated on screen): 8 in. block in running bond with 3/8 in. joints, two courses below the ground and eight above it, the top one a bond beam; a footing 16 in. wide and 8 in. thick with two No. 4 bars; No. 5 vertical bars 32 in. apart, with orange safety caps where they stand free; ladder wire of 9 gauge in every other bed joint; two No. 5 bars in the bond beam; a control joint about 10 ft from the end of the wall. These are not a design.
 - The pictures are simplified. The near end of the wall is stepped back a half block a course, as a mason leaves a lead, so the cells show from above; the grout in the bond beam stops short of the end so the channel and its bars show; the ground is cut away in front of the footing. Not drawn: the dowels from the footing into the first bars, the mesh that keeps grout out of the cells below the bond beam, cleanout openings, the preformed gasket some control joints have, and the webs a real block has at its ends (the blocks here are plain at the ends).
+
+==============================
+NIGHT VIDEO (pm-reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
+Topic: How is a concrete floor squeezed to make it stronger? (a post-tensioned slab, built in stages: tendons laid in the form, the pour, the jack, the wedges, the squeezed slab)
+==============================
+Why is every cable in this floor pulled to 33,000 lb?
+
+This is a post-tensioned slab: the steel in it is stretched tight, so that it squeezes the concrete.
+
+1. Before the pour, steel strands called tendons are laid in the form. Each one is greased and in a plastic sheath, so the concrete cannot grip it. They run low in the middle of a span and high over the columns.
+2. The slab is cast around them. When the concrete is strong enough, typically 3,000 psi, a hydraulic jack pulls each strand to about 33,000 lb.
+3. The strand stretches: an 80 ft tendon by about 6 1/2 in. Two steel wedges grip it in its anchor, so it cannot spring back. Then the tail is cut off and the pocket is filled with grout.
+4. The stretched steel pushes on both ends of the slab. Squeezed concrete cracks less, so the floor can be thinner and span farther.
+
+One to keep: never drill, core or cut a post-tensioned slab before the tendons in it have been located.
+
+A typical unbonded post-tensioned slab, simplified. The tendon layout, the forces and the stressing come from the engineer's design and the post-tensioning supplier.
+
+Save this and send it to a builder. Follow @the_section_cut for a new construction detail every day.
+
+#construction #concrete #posttension #posttensioning #civilengineering #structuralengineering #howitsbuilt #sectioncut
+
+Cover frame: the opening title card ("Why is every cable here pulled to 33,000 lb?"), about 1 second in (the corner of a concrete floor slab one storey up on a building site in daylight, cut open along a tendon: a blue sheathed strand runs through the sawn concrete to an anchor at the slab's edge, and a yellow hydraulic jack hangs on the strand's tail, with hoses up to a pump on the slab; plywood, joists and steel shores under the slab, a column, a concrete frame and trees behind).
+
+YOUTUBE SHORT (same file)
+Title: Why is every cable in this floor pulled to 33,000 lb?
+Description:
+How a post-tensioned concrete slab is made. Steel strands in greased plastic sheaths are laid in the form, low at midspan and high over the columns. The slab is cast around them, and when the concrete is strong enough a jack pulls each strand to about 33,000 lb. Wedges lock the stretched steel in its anchor, so it squeezes the slab: squeezed concrete cracks less, and the floor can be thinner and span farther. Never drill or cut one before the tendons are located. A typical slab, simplified. The engineer's design sets the real one.
+
+Subscribe for a new construction detail every day.
+
+#construction #concrete #engineering #Shorts
+
+TIKTOK (same file)
+Why is every cable in this floor pulled to 33,000 lb?
+
+First, steel strands go in the form, each in a greased plastic sheath, so the concrete cannot grip it.
+
+The concrete is poured. Once it is strong enough, a jack pulls each strand to about 33,000 lb.
+
+The steel stretches, and two wedges lock it there. Now it squeezes the slab.
+
+Squeezed concrete cracks less, so the floor can be thinner and span farther. And never drill one before you find the cables.
+
+A typical post-tensioned slab, simplified. The engineer's design sets the real one.
+
+Follow @the_section_cut for a new construction detail every day.
+
+#construction #concrete #posttension #posttensioning #civilengineering #structuralengineering #howitsbuilt #sectioncut
+
+FACTS CHECKED, NIGHT VIDEO (not for posting)
+Read on January 2, 2027.
+- The tendon: a tendon is "A complete assembly of a prestressing element consisting of anchorages and couplers, prestressing steel, and sheathing"; strand: "High strength steel wires wound around a center wire, typically seven-wire strand"; sheathing: "an enclosure in which prestressing steel is encased to prevent bond with surrounding concrete": Post-Tensioning Institute (PTI), "Post-tensioning terminology" (PTT, November 2013; post-tensioning.org). Building slabs are "typically constructed with" "seven-wire, 0.5-in.-diameter (12.7 mm), unbonded single-strand (monostrand) tendons", which "are also greased and sheathed": Aalami and Jurgens, "Guidelines for the design of post-tensioned floors", Concrete International, March 2003 (read as the copy at engr.psu.edu). The card says "Steel strands, each greased and in a plastic sheath, so the concrete cannot grip them".
+- The profile: "Strands are at the top of the beam over the support and near the bottom at mid span": PTI, "PT introduction" slides (EDC-130; post-tensioning.org); slab tendons "shall have a parabolic drape between supports unless noted otherwise": University of Houston master specification 03 38 00, "Post-tensioned concrete" (2014; a template specification, used here as an example of typical wording). The card says "Low at midspan, high over the columns". The draped tendon also lifts the slab: it tries to straighten, "resulting in an upward lifting force, commonly referred to as the balanced load" (PTI FAQ No. 6). That is not in the video.
+- The pull: "under full tensioning load, 33 kips for 270 ksi, 1/2 in. diameter prestressing steel": PTI, Frequently Asked Questions No. 6, "Field elongation measurements" (July 2007; post-tensioning.org). A kip is 1,000 lb, so 33 kips is 33,000 lb. It is 80% of the strand's strength: 0.80 x 270 ksi x 0.153 sq in. is 33.0 kips (the multiplication is ours; the page gives the 0.80, the 270 ksi and the 0.153 sq in.). The title card and the step card say "33,000 lb".
+- When: "Do not begin the post-tensioning operations until tests or readings have indicated that the concrete" has reached "not less than 3000 psi unless otherwise specified on the Contract Drawings" (University of Houston specification). The card says "Typically not before the concrete reaches 3,000 psi". No source read gave a number of days, so none is on screen.
+- The stretch: the worked example of PTI FAQ No. 6 is an 80 ft tendon, for which "the theoretical elongation would be 6.48 in." The card says "An 80 ft tendon stretches about 6 1/2 in."
+- The wedges and the anchor: wedges are "Pieces of tapered high-strength heat-treated steel with serrations (teeth) that penetrate the prestressing steel during transfer of prestressing force", in two or three parts; an anchor is "a device that houses the wedges and transfers the prestressing force to the concrete"; a pocket former is "A device that forms a temporary recess in the concrete to allow access for stressing" (PTI PTT). The card says "Two steel wedges grip it in the anchor, so it cannot spring back".
+- After stressing: "Cut the tendon tails within 24 hours after the stressing records have been approved"; the recesses are filled "flush with a nonshrink, non-stain, chloride free grout" (University of Houston specification). In the caption and in the last pictures; not on a card.
+- What it does: the tendons "create a compressive force (prestressing) within the concrete", which "helps to minimize the formation and propagation of cracks", "allowing for the construction of buildings with thinner, longer span floor systems": PTI, buildings FAQ sheet (2024; post-tensioning.org). "compression is applied on the concrete through the bearing surface of the anchorages" (PTI FAQ No. 6). The cards say "The stretched steel pushes on both ends of the slab. Squeezed concrete cracks less" and "So the floor can be thinner and span farther".
+- The closing line: "The Contractor shall identify tendon locations on the surface of the slab if drilling or coring is to be done after concrete is placed"; "Openings shall not be cut into cast concrete without the approval of the Architect/Engineer" (University of Houston specification). The card says "Find the cables first" and "Never drill or cut this slab blind". The narration says "cable" for tendon throughout, as people do on site.
+- The model (typical values chosen for the picture; only "33,000 lb", "3,000 psi" and "80 ft ... 6 1/2 in." are stated on screen): a flat slab 8 in. thick on 18 in. columns about 25 ft apart; 1/2 in. strand in a blue sheath, 36 in. apart (the University of Houston specification limits the spacing to eight times the slab's thickness and to 54 in.), on support bars and chairs every 4 ft (its limit is 4 ft); 1 in. of concrete under the tendon at its low point and over it at its high point; two No. 4 bars along the edge behind the anchors; tails about 24 in. long; forms of 3/4 in. plywood on 4x4 joists, 4x6 stringers and steel shores. These are not a design.
+- The pictures are simplified. The slab and its forms are cut off on one plane along the first tendon, so the strand, its anchor and the two wedges show in section; the strand and its sheath stand half out of the cut. Not drawn: the tendons that run the other way, in bands over the columns; the rebar a real slab also has; the plastic sleeve and cap that seal the strand at the anchor; the crew (a jack is held by a person); and the stretch itself: the strand's tail is the same length before and after the pull.
