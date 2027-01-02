@@ -2,7 +2,7 @@ THE SECTION CUT - DAY 30 CAPTIONS (two videos: morning and night)
 
 January 2, 2027. Both videos are photoreal 3D renders, under the owner's rule of December 27, 2026 (`pipeline/README.md`, "The look"): one "Can you name every part of ...?" video about structure in the morning and one photoreal "why" at night (`pipeline/BENCHMARKS.md`, "House rules"). They are topics 11 and 12 of the Backlog as re-ranked on December 27.
 
-Posting, January 2, 2027: filled in by the commit that follows the scheduling of each video.
+Posting, January 2, 2027: the morning video was scheduled at 6:47 AM for 9:00 AM on Instagram (reel, and story at 9:05 AM) and on TikTok. No YouTube post was scheduled or tried: the note of December 31 in `pipeline/TOPICS.md` holds YouTube until the owner has put the steel beam video up himself, and when the routine read the YouTube channel's posts in Buffer at 5:44 AM its newest upload made on YouTube itself was still the one of December 26. The YouTube blocks below are ready if he wants to post the Shorts himself. The night video was scheduled at 7:58 AM for 7:00 PM on Instagram (reel, and story at 7:05 PM) and on TikTok; no YouTube post was tried for it either. The morning video came out at 19.1 MB with its sound, close to the 20 MB that jsDelivr will serve to Buffer, so its silent video was encoded once more before the sound was added (`pipeline/parts/README.md`); the file pushed is 9.1 MB. The night video needed nothing: 8.9 MB.
 
 ==============================
 MORNING VIDEO (am-reel.mp4): reel, also posted as a story with the same file, as a YouTube Short and on TikTok
